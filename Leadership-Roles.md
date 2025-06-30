@@ -1,7 +1,3 @@
-# Leadership Roles
-
----
-
 ## Producer  
 **Primary Role:**  
 Drive project momentum, coordinate disciplines, and ensure on-time delivery.
