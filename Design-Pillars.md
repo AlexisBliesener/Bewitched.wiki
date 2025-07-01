@@ -4,7 +4,7 @@ Defines the team's **core design pillars**. These pillars serve as guiding princ
 
 ---
 
-## Pillar 1: *[Insert Pillar Name]*
+## Pillar 1: *Replayablity*
 
 **Summary:**  
 _Describe this pillar in 1–2 sentences. What is its main focus?_
@@ -18,10 +18,10 @@ _Explain why this pillar is important to your game or player experience._
 
 ---
 
-## Pillar 2: *[Insert Pillar Name]*
+## Pillar 2: *Fast pace game play*
 
 **Summary:**  
-_Describe the pillar’s intention._
+The player must jump around bodies, constaly battling an endless swarm of enemies.
 
 **Why it matters:**  
 _Why did your team choose this as a core principle?_
@@ -32,10 +32,10 @@ _Why did your team choose this as a core principle?_
 
 ---
 
-## Pillar 3: *[Insert Pillar Name]*
+## Pillar 3: *Ticking clock of mortality*
 
 **Summary:**  
-_One-line description._
+Enemies decline while in them encouraging swapping.
 
 **Why it matters:**  
 _How does this pillar enhance the game’s identity or player experience?_
