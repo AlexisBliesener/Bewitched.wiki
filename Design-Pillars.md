@@ -43,6 +43,6 @@ This pillar reinforces the game's tension and identity. It pushes the player int
 **How we apply it:**  
 - Possessed bodies deteriorate rapidly, with visable and mechanical feedback
 - Dark and and sickly art style
-- Bewitched "sales pitch" 
+- Bewitched's "sales pitch" 
 
 ---
