@@ -13,8 +13,8 @@ Replayability is the games ability to stay engaging over multiple playthroughs. 
 Replayability keeps the game fresh and valuable beyond the first run. In the case of Bewitched, a portfolio peice, this makes the game memorable after one playthrough making it stick in the players mind and have then wanting to play more.
 
 **How we apply it:**  
-- [ ] Variations in level design. Core level design with slight variations to keep things fresh. 
-- [ ] Multiple character builds in the form of 2-3 rare upgrades that change the players ablities drastically.
+- Variations in level design. Core level design with slight variations to keep things fresh. 
+- Multiple character builds in the form of 2-3 rare upgrades that change the players ablities drastically.
 
 ---
 
@@ -27,8 +27,8 @@ Bewitched emphasizes constant motion and rapid decision-making. Players must mov
 Fast-paced gameplay keeps players fully engaged and creates a high-energy experience that feels urgent and intense. We chose this principle to build tension, promote flow, and differentiate the game with its aggressive, momentum-driven combat loop.
 
 **How we apply it:**  
-- [ ] Enemy decay while possessing them, forcing the player to quickly move between enemies
-- [ ] Enemy swarm in constant, enouraing the player to move fast and complete the level quickly
+- Enemy decay while possessing them, forcing the player to quickly move between enemies
+- Enemy swarm in constant, enouraing the player to move fast and complete the level quickly
 
 ---
 
@@ -41,8 +41,8 @@ A gradual deterioration of the player’s condition throughout gameplay, a const
 This pillar reinforces the game's tension and identity. It pushes the player into a high-stakes mindset where every moment counts, and survival depends on quick thinking and relentless movement. It turns the entire game into a race against time, enhancing urgency and immersion.
 
 **How we apply it:**  
-- [ ] Possessed bodies deteriorate rapidly, with visable and mechanical feedback
-- [ ] Dark and and sickly art style
-- [ ] Bewitched "sales pitch" 
+- Possessed bodies deteriorate rapidly, with visable and mechanical feedback
+- Dark and and sickly art style
+- Bewitched "sales pitch" 
 
 ---
