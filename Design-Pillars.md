@@ -7,41 +7,42 @@ Defines the team's **core design pillars**. These pillars serve as guiding princ
 ## Pillar 1: *Replayablity*
 
 **Summary:**  
-_Describe this pillar in 1–2 sentences. What is its main focus?_
+Replayability is the games ability to stay engaging over multiple playthroughs. Bewitched will offer new challenges and strageies to discover each run. This pillar aims to ensure players stay engaged and want to come back for more. 
 
 **Why it matters:**  
-_Explain why this pillar is important to your game or player experience._
+Replayability keeps the game fresh and valuable beyond the first run. In the case of Bewitched, a portfolio peice, this makes the game memorable after one playthrough making it stick in the players mind and have then wanting to play more.
 
 **How we apply it:**  
-- [ ] Example 1: *Briefly describe a mechanic, feature, or art choice aligned with this pillar.*  
-- [ ] Example 2: *Optional additional example.*
+- [ ] Variations in level design. Core level design with slight variations to keep things fresh. 
+- [ ] Multiple character builds in the form of 2-3 rare upgrades that change the players ablities drastically.
 
 ---
 
 ## Pillar 2: *Fast pace game play*
 
 **Summary:**  
-The player must jump around bodies, constaly battling an endless swarm of enemies.
+Bewitched emphasizes constant motion and rapid decision-making. Players must move quickly between enemies, navigating swarms while managing the temporary nature of possessed bodies.
 
 **Why it matters:**  
-_Why did your team choose this as a core principle?_
+Fast-paced gameplay keeps players fully engaged and creates a high-energy experience that feels urgent and intense. We chose this principle to build tension, promote flow, and differentiate the game with its aggressive, momentum-driven combat loop.
 
 **How we apply it:**  
-- [ ] Example 1  
-- [ ] Example 2
+- [ ] Enemy decay while possessing them, forcing the player to quickly move between enemies
+- [ ] Enemy swarm in constant, enouraing the player to move fast and complete the level quickly
 
 ---
 
 ## Pillar 3: *Ticking clock of mortality*
 
 **Summary:**  
-Enemies decline while in them encouraging swapping.
+A gradual deterioration of the player’s condition throughout gameplay, a constant, desperate struggle for survival. It should feel like your character is burning through every last resource, clinging to life by a thread, with death always just seconds away.
 
 **Why it matters:**  
-_How does this pillar enhance the game’s identity or player experience?_
+This pillar reinforces the game's tension and identity. It pushes the player into a high-stakes mindset where every moment counts, and survival depends on quick thinking and relentless movement. It turns the entire game into a race against time, enhancing urgency and immersion.
 
 **How we apply it:**  
-- [ ] Example 1  
-- [ ] Example 2
+- [ ] Possessed bodies deteriorate rapidly, with visable and mechanical feedback
+- [ ] Dark and and sickly art style
+- [ ] Bewitched "sales pitch" 
 
 ---
