@@ -36,7 +36,7 @@ Risk of Rain 2 effectively combines fast-paced gameplay with a progression loop 
 
 ---
 
-## 🕹️ Reference Title: *Enter the Gungeon*
+## *Enter the Gungeon*
 
 **Mechanic(s) or Feature(s) Referenced:**  
 - Fast paced gameplay
@@ -63,26 +63,32 @@ Enter the Gungeon offers a great example of how fast-paced combat can remain rea
 ## *Darkest Dungeon 1 and 2*
 
 **Mechanic(s) or Feature(s) Referenced:**  
-Art 
-Enemy art
+- Art style
+- Enemy art 
 
 **Why It’s Relevant:**  
-...
+The art direction in Darkest Dungeon is gritty, stylized, and emotionally captivating. It uses sharp lines, limited palettes, and exaggerated proportions to create a strong mood that immediately communicates the game's tone. The enemy designs are grotesque yet memorable, and each one visually conveys its role, danger level, and place in the world. This is especially relevant as we aim to build a distinctive visual identity that communicates tone and mechanics clearly through character and enemy design.
 
 **Video or Visual Link (if available):**  
 ...
 
 **Notable Details:**  
 - What works well:  
+  - Consistent and instantly recognizable visual language across all characters and enemies
+  - Enemy designs are thematically rich and reinforce gameplay mechanics
 - What could be improved:  
+  - Some designs can blend together at a glance
+  - Color palette can become visually repetitive over long sessions
 - How it inspires our design:  
+  - Bewitched will have a bold, cohesive art style that supports the tone and theme of the game
+  - Bewitched will design enemies with silhouettes and visual cues that clearly suggest behavior and threat level.
 
 ---
 
 ## *Tales of Maj'Eyal*
 
 **Mechanic or Feature Referenced:**  
-Possessor class
+- Possessor class
 
 **Why It’s Relevant:**  
 ...
@@ -100,17 +106,26 @@ Possessor class
 ## *Hades 1 and 2*
 
 **Mechanic or Feature Referenced:**  
-Enemy design
+- Enemy design
 
 **Why It’s Relevant:**  
-...
+The enemy design in Hades combines visual clarity, gameplay readability, and thematic cohesion. Each enemy has a distinct silhouette, color palette, and animation style that telegraphs its behavior and threat level, even amidst chaotic combat. This is especially important for fast-paced action games, where players must make split-second decisions. Additionally, enemy types feel like they belong to their respective biomes, reinforcing environmental storytelling.
 
 **Video or Visual Link (if available):**  
 ...
 
 **Notable Details:**  
-- What works well:  
+- What works well: 
+  - Clear visual language for each enemy type, telegraphing attacks through animation and color cues. 
+  - Balanced enemy pacing, some are aggressive, other support, others are zone based, creating layered combat.
+  - Biome-specific enemies feel thematically appropriate and mechanically unique.
 - What could be improved:  
+  - Repeated enemies over time can feel less fresh over time.
+  - Occasionally, similar color palettes across enemies and environments reduce contrast during hectic moments.
 - How it inspires our design:  
+  - Design enemies to be recognizable and readable in motion, even with multiple on screen.
+  - Assign clear roles to enemies to add strategic depth. 
+  - Focus on animations cues to communicate attack patterns.
+  - Create cohesion between level design and combat.
 
 ---
