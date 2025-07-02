@@ -38,11 +38,11 @@ _How does the player interact with it?_
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 
-Combat System – upgrades drop from defeated enemies.
-Health System – salvaging upgrades restores health.
-Player stats/abilities system – picking up upgrades adds to the player’s active abilities or stat modifiers.
-UI System – displays upgrade prompt, icon, and description.
-Run-Based Progression System – choices carry weight for the current run only.
+- Combat System: upgrades drop from defeated enemies.
+- Health System: salvaging upgrades restores health.
+- Player stats/abilities system: picking up upgrades adds to the player’s active abilities or stat modifiers.
+- UI System: displays upgrade prompt, icon, and description.
+- Run-Based Progression System: choices carry weight for the current run only.
 
 ---
 
