@@ -39,19 +39,25 @@ Risk of Rain 2 effectively combines fast-paced gameplay with a progression loop 
 ## 🕹️ Reference Title: *Enter the Gungeon*
 
 **Mechanic(s) or Feature(s) Referenced:**  
-Fast paced gameplay
+- Fast paced gameplay
 
 **Why It’s Relevant:**  
-...
+Enter the Gungeon offers a great example of how fast-paced combat can remain readable and skill-based even in a chaotic environment. The blend of twitch reflexes, movement precision, and pattern recognition fits well with our design goals. Its pacing and feel give players a satisfying feedback loop that’s both challenging and fun, which aligns with the core of what we want to achieve.
 
 **Video or Visual Link (if available):**  
 ...
 
 **Notable Details:**  
 - What works well:  
+  - High enemy variety makes encounters dynamic
+  - Enemies come in fast causing constant tension
 - What could be improved:  
+  - Too much visual clutter on the screen can impact clarity
+  - Tight rooms can feel limiting
 - How it inspires our design:  
-
+  - Bewitched will have near constant swarms of enemies to keep gameplay moving
+  - Bewitched will have noticeably different enemies to make each encounter different from the last 
+  
 ---
 
 ## *Darkest Dungeon 1 and 2*
