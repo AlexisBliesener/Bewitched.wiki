@@ -14,3 +14,11 @@ Use this doc to:
 ## Core Mechanics and Systems
 
 [Template](Core-Mechanic-Template)
+
+Possession
+In-game upgrades
+Meta achievements (Save system would be required)
+Rare build changing upgrades 2-3
+Level variation
+3rd person character controller
+AI enemies
