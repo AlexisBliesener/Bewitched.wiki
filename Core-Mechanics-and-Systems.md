@@ -15,11 +15,10 @@ Use this doc to:
 
 - [Template](Core-Mechanic-Template)
 - [In Game Upgrades](In-Game-Upgrades)
-
-Possession
-In-game upgrades
-Meta achievements (Save system would be required)
-Rare build changing upgrades 2-3
-Level variation
-3rd person character controller
-AI enemies
+- [Health System](Health-System)
+- [Possession](Possession)
+- [Meta achievements](Meta-Achievements)
+- [Rare Build Changing Upgrades](Rare-Build-Changing-Upgrades)
+- [Level Variation System](Level-Variation-System)
+- [3rd Person Character Controller](3rd-Person-Character-Controller)
+- [AI Enemies](AI-Enemies)
