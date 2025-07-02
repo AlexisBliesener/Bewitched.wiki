@@ -13,8 +13,8 @@ Use this doc to:
 
 ## Core Mechanics and Systems
 
-[Template](Core-Mechanic-Template)
-[In Game Upgrades](In-Game-Upgrades)
+- [Template](Core-Mechanic-Template)
+- [In Game Upgrades](In-Game-Upgrades)
 
 Possession
 In-game upgrades
