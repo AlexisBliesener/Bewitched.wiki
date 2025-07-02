@@ -11,3 +11,6 @@ Use this doc to:
 
 ---
 
+## Core Mechanics and Systems
+
+[Template](Core-Mechanics-and-Systems-Template)
