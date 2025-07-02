@@ -2,14 +2,12 @@
 
 ## What is this document?
 
-This document serves as a structured guide for defining, tracking, and communicating the **core gameplay mechanics and systems** in Bewitched.  
+This document serves as a structured guide for defining and communicating the **core gameplay mechanics and systems** in Bewitched.  
 It ensures that every team member understands how each mechanic works, why it exists, and how it interacts with the broader gameplay experience.
 
 Use this doc to:
 - Clearly outline mechanics and systems as they evolve.
 - Maintain alignment across design, art, and programming teams.
-- Support sprint planning and feature prioritization.
-- Document tuning parameters, references, and open design questions.
 
 ---
 
