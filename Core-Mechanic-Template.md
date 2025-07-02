@@ -1,12 +1,4 @@
-
-## Core Mechanic Name: *[e.g. Wall Jumping, Dialogue System, Inventory Management]*
-
-**Type:**  
-- [ ] Core mechanic  
-- [ ] Supporting mechanic  
-- [ ] System (e.g., AI, progression, physics)
-
-**Status:**  
+### Status: 
 - [ ] Concept  
 - [ ] In development  
 - [ ] Playable  
@@ -49,11 +41,5 @@ List what a "good" implementation looks like:
 - Intuitive for players to use  
 - Supports level design goals  
 - Balances well with other mechanics  
-
----
-
-### Notes & Open Questions  
-- Are there edge cases we’re worried about?  
-- Anything we’re unsure about or need to prototype?
 
 ---
