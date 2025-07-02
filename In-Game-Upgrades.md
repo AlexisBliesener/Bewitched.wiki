@@ -1,0 +1,58 @@
+
+### Status:
+- [x] Concept  
+- [ ] In development  
+- [ ] Playable  
+- [ ] Finalized  
+
+---
+
+### Description  
+_What is the mechanic or system?_  
+
+In-game upgrades are collectible items that drop from defeated enemies during a run. When the player walks over an upgrade, a prompt appears showing a brief description and icon of the upgrade. The player can choose to either:
+- Pick up the upgrade by pressing a button, integrating it into their build.
+- Salvage the upgrade (if they don't want it), which returns a small portion of their decaying health as a reward for passing it up.
+
+---
+
+### Design Intent  
+_What purpose does it serve?_  
+
+This system introduces meaningful, moment-to-moment choices that affect the player’s build and survivability. It creates a balance between power progression and health management, encouraging strategy and adaptability. The mechanic supports replayability by introducing varied upgrade opportunities and consequences based on the player's current state and long-term goals within the run.
+
+---
+
+### Controls & Input  
+_How does the player interact with it?_  
+
+- When an enemy dies their is a chance for them to drop an upgrade.
+- Walk over an upgrade to trigger the pickup prompt.
+- Press E to pick up the upgrade.
+- Once picked up the upgrade will begin affecting the player immediately.
+- Picked up upgrades will appear in the upgrades UI.
+- Press F to salvage the upgrade and regain a portion of health.
+
+---
+
+### System Interaction  
+_What other mechanics or systems does this connect to?_  
+
+Combat System – upgrades drop from defeated enemies.
+Health System – salvaging upgrades restores health.
+Player stats/abilities system – picking up upgrades adds to the player’s active abilities or stat modifiers.
+UI System – displays upgrade prompt, icon, and description.
+Run-Based Progression System – choices carry weight for the current run only.
+
+---
+
+### Success Criteria  
+_How do we know it’s working?_  
+
+- Feels smooth and responsive when engaging with the upgrade prompt.
+- Players immediately understand their options (pick up vs. salvage).
+- Adds strategic depth and variety to each run.
+- Upgrade choices are meaningful and support diverse builds.
+- Salvage mechanic feels like a fair trade-off, not a punishment.
+
+---
