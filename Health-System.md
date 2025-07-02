@@ -1,6 +1,6 @@
 ### Status: 
 - [ ] Concept  
-- [ ] In development  
+- [x] In development  
 - [ ] Playable  
 - [ ] Finalized  
 
@@ -8,38 +8,48 @@
 
 ### Description  
 _What is the mechanic or system?_  
-Provide a short, clear description. Example: “Allows the player to jump off walls to gain extra height and reach new areas.”
+
+The health system governs survival during a run. The player’s health constantly decays over time, creating a built-in time pressure mechanic. If the player is possessing an enemy, that enemy’s health becomes the temporary health pool and also deteriorates over time, this is reflected in the UI and visually through degrading animations and stat changes. When the player is not possessing an enemy, their core form’s health, stats, and animations begin to break down, making them more vulnerable. Once health reaches zero, the run ends. 
 
 ---
 
 ### Design Intent  
 _What purpose does it serve?_  
-Explain why this mechanic or system exists. What player experience or design goal does it support?
+
+The health system is designed to create tension and momentum by imposing a time-based survival limit (see ticking clock of mortality [design pillar](Design-Pillars)). It pushes players to stay active, strategize possession choices, and make quick decisions. It prevents stalling and reinforces the core gameplay loop of moving from host to host. It also creates emotional weight around which enemies to possess and when to abandon them.
 
 ---
 
 ### Controls & Input  
 _How does the player interact with it?_  
 Example:  
-- Press `A` near a wall while airborne to trigger a wall jump.  
-- Hold `Shift` to sprint.
+- Passively, health will always be deteriorating.
+- In combat, the player can lose health by getting hit.
+- Through salvaging [in game upgrades](In-Game-Upgrades) the player can gain health.
+- Certain [in game upgrades](In-Game-Upgrades) can affect health stats.
 
 ---
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
-- [ ] List all systems 
 
-Briefly describe any direct interactions (e.g., “Uses stamina from the resource system” or “Triggers enemy alert AI when used”).
+- [Possession System](Possession): Determines whose health is currently decaying.
+- Animation: Reflects health decay visually.
+- [In Game Upgrade System](In-Game-Upgrades): Some upgrades may slow decay or restore health. Additionally salvaging items restores health.
+- Combat system: Damage taken removes even more health.
+- UI: Displays current health and decay rate.
+- [Enemy AI](AI-Enemies): Enemy behavior will change in regards to their health.
 
 ---
 
 ### Success Criteria  
 _How do we know it’s working?_  
-List what a "good" implementation looks like:
-- Feels responsive and fluid  
-- Intuitive for players to use  
-- Supports level design goals  
-- Balances well with other mechanics  
+
+- Players feel a growing urgency as health deteriorates.
+- System encourages constant movement and decision-making.
+- Visual and UI feedback clearly communicates health state.
+- Players understand the risk/reward of staying in a host for too long.
+- Health feels like a meaningful mechanic rather than a hidden timer.
+- Balanced well to reward skill without punishing loss to quickly.
 
 ---
