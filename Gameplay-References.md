@@ -22,17 +22,17 @@ Risk of Rain 2 effectively combines fast-paced gameplay with a progression loop 
 
 **Notable Details:**  
 - What works well:  
- - The upgrade system is simple but highly impactful, players quickly feel stronger as items begin to stack.
- - Randomized levels keep playthroughs from feeling repetitive.
- - The character controller is fluid, responsive, and well tuned for movement and combat.
+  - The upgrade system is simple but highly impactful, players quickly feel stronger as items begin to stack.
+  - Randomized levels keep playthroughs from feeling repetitive.
+  - The character controller is fluid, responsive, and well tuned for movement and combat.
 - What could be improved:  
- - Difficulty scaling can get too challenging fast
- - Upgrade randomness can feel unfair depending on your luck during the run
- - The lack of mid-run build changes leaves the players build feeling stagnate once selected at the start.
+  - Difficulty scaling can get too challenging fast
+  - Upgrade randomness can feel unfair depending on your luck during the run
+  - The lack of mid-run build changes leaves the players build feeling stagnate once selected at the start.
 - How it inspires our design:  
- - Bewitched will incorporate variations to levels to mimic randomness.
- - Bewitched will incorporate an upgrade system where stacking plays a large role.
- - Bewitched will prioritize a tight, responsive feel in our player controller to support fluid movement and combat.
+  - Bewitched will incorporate variations to levels to mimic randomness.
+  - Bewitched will incorporate an upgrade system where stacking plays a large role.
+  - Bewitched will prioritize a tight, responsive feel in our player controller to support fluid movement and combat.
 
 ---
 
