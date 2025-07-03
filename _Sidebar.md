@@ -8,9 +8,10 @@
 ## Design
 - [[Design-Pillars]]
 - [[Gameplay-References]]
+- [[Core-Mechanics-and-Systems-Design-Focused]]
 
 ## Development
-- [[Core-Mechanics-and-Systems]]
+
 
 ## Art
 
