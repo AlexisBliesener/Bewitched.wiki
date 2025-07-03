@@ -15,9 +15,23 @@
 - [ ] Solidify meta progression
 - [ ] Solidify all core mechanics
 - [ ] Create meeting layout
+- [ ] Make large sprint plan
+- [ ] Create design plan
+  - [ ] Make all foreseen design task cards
+  - [ ] Estimate hours 
+  - [ ] Set priority
 - [ ] Create programming plan
+  - [ ] Make all foreseen programming task cards
+  - [ ] Estimate hours 
+  - [ ] Set priority
 - [ ] Create art plan
+  - [ ] Make all foreseen art task cards
+  - [ ] Estimate hours 
+  - [ ] Set priority
 - [ ] Create audio plan
+  - [ ] Make all foreseen audio task cards
+  - [ ] Estimate hours 
+  - [ ] Set priority
 - [x] Create design pillars
 - [x] Create gameplay references doc
 - [ ] Create log line
