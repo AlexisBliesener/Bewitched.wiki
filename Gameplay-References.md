@@ -10,9 +10,9 @@ It serves as a **shared design vocabulary** and reference point for discussions,
 ## *Risk of Rain 2*
 
 **Mechanic(s) or Feature(s) Referenced:**  
-- Upgrade system
-- Random level selection (variations of level)
-- Character controller
+- [Upgrade system](In-Game-Upgrades)
+- [Random level selection (variations of level)](Level-Variation-System)
+- [Character controller](3rd-Person-Character-Controller)
 
 **Why It’s Relevant:**  
 Risk of Rain 2 effectively combines fast-paced gameplay with a progression loop that feels rewarding and unpredictable. The way it handles upgrades and level variation keeps each run fresh, and the responsive character controller supports high-speed, chaotic combat—something we're aiming to replicate or build upon in Bewitched.
@@ -106,7 +106,7 @@ The art direction in Darkest Dungeon is gritty, stylized, and emotionally captiv
 ## *Hades 1 and 2*
 
 **Mechanic or Feature Referenced:**  
-- Enemy design
+- [Enemy design](AI-Enemies)
 
 **Why It’s Relevant:**  
 The enemy design in Hades combines visual clarity, gameplay readability, and thematic cohesion. Each enemy has a distinct silhouette, color palette, and animation style that telegraphs its behavior and threat level, even amidst chaotic combat. This is especially important for fast-paced action games, where players must make split-second decisions. Additionally, enemy types feel like they belong to their respective biomes, reinforcing environmental storytelling.
