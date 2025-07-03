@@ -1,7 +1,7 @@
 ## Production
 - [[Leadership-Roles]]
 - [[Finished-Asset-Catalog]]
-- [[July-Planning]]
+- [[July-Planning-Checklist]]
 
 ## Design
 - [[Design-Pillars]]
