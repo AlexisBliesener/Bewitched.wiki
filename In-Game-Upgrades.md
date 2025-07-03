@@ -42,7 +42,7 @@ _What other mechanics or systems does this connect to?_
 - [Health System](Health-System): salvaging upgrades restores health.
 - [Player stats/abilities](3rd-Person-Character-Controller): picking up upgrades adds to the player’s active abilities or stat modifiers.
 - UI System: displays upgrade prompt, icon, and description.
-- Run-Based Progression System: choices carry weight for the current run only.
+- [Level Loading System](Level-Variation): choices carry weight for the current run only.
 
 ---
 
