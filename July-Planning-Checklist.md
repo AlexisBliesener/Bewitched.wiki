@@ -1,4 +1,39 @@
-- [ ] Create a discord
-- [ ] 
-- [ ] 
-- [ ] 
+- [x] Create a discord
+- [ ] Expand discord with all needed channels
+- [x] Collect goal info
+- [ ] Collect info on how much everyone is willing to work in August
+- [ ] Create pre-production plan for all disciplines 
+- [x] Move project to Github
+- [x] Set up GitHub wiki
+- [ ] Set GitHub project boards
+- [ ] Create build pipeline
+- [ ] Make art mood boards
+- [ ] Make color palates
+- [ ] Create 3D model optimization expectations doc
+- [ ] Solidify level theme
+- [ ] Solidify amount of levels and variations
+- [ ] Solidify meta progression
+- [ ] Solidify all core mechanics
+- [ ] Create meeting layout
+- [ ] Create programming plan
+- [ ] Create art plan
+- [ ] Create audio plan
+- [x] Create design pillars
+- [x] Create gameplay references doc
+- [ ] Create log line
+- [ ] Create Git use doc
+- [ ] Create code style doc
+- [ ] Get access to bewitched itch to update weekly
+- [ ] Send out form to collect schedules and hours of work (must be at least what is expected of 3 credits)
+- [ ] Create on boarding requirements for each discipline/person
+- [ ] Announce large game changed end of July
+- [ ] Set up team bonding right before the semester begins
+- [ ] Establish working norms
+- [ ] Establish playtesting norms
+- [ ] Establish note taking system
+- [x] Define leadership responsibilities
+- [ ] Catalogue all art
+- [ ] Catalogue all audio
+- [ ] Catalogue all design
+- [ ] Catalogue all programming
+- [ ] Create system design (dev sense) template
