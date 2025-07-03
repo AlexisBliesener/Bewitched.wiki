@@ -5,7 +5,7 @@
 ## Design
 - [[Design-Pillars]]
 - [[Gameplay-References]]
-- [[Core-Mechanics-and-Systems-Design-Focused]]
+- [[Core-Mechanics-and-Systems]]
 
 ## Development
 
