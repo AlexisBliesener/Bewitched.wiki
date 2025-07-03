@@ -32,8 +32,6 @@ Example:
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 
-- Level loading system: Loading into different levels of the run will be randomized. 
-
 ---
 
 ### Success Criteria  
