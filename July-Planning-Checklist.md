@@ -5,7 +5,7 @@
 - [ ] Create pre-production plan for all disciplines 
 - [x] Move project to Github
 - [x] Set up GitHub wiki
-- [ ] Set GitHub project boards
+- [x] Set GitHub project boards
 - [ ] Create build pipeline
 - [ ] Make art mood boards
 - [ ] Make color palates
