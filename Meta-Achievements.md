@@ -35,7 +35,7 @@ _What other mechanics or systems does this connect to?_
 - [Rare build changing upgrades](Rare-Build-Changing-Upgrades): Finding and using these can cause unlocks.
 - [Save System](Save-System): All progress will be tracked in the save system.
 - Combat System: Enemies killed must be sent to the save system for tracking.
-- (Level Loader)[Level-Loader]: Loaded levels must be sent to the save system for tracking. Additionally, if the player makes it to the end of the run.
+- [Level Variation System](Level-Variation-System): Loaded levels must be sent to the save system for tracking. Additionally, if the player makes it to the end of the run.
 - UI: Progress will be shown from the main menu on achievements, end of run summaries will show new achievements or unlocks.
 
 ---
