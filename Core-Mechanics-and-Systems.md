@@ -13,7 +13,8 @@ Use this doc to:
 
 ## Core Mechanics and Systems
 
-- [Template](Core-Mechanic-Template)
+[Template](Core-Mechanic-Template)
+
 - [In Game Upgrades](In-Game-Upgrades)
 - [Health System](Health-System)
 - [Possession](Possession)
