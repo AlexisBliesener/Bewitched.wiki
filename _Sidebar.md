@@ -1,6 +1,3 @@
-# Wiki Navigation
-- [[Home]]
-
 ## Production
 - [[Leadership-Roles]]
 - [[Finished-Asset-Catalog]]
