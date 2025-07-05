@@ -45,6 +45,7 @@
 | HealthBar | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/HealthBar.cs | Andy |  |  |
 | MiniHealthBar | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/MiniHealthBar.cs | Andy |  |  |
 | PauseManager | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/PauseManager.cs | Andy |  |  |
+| PlayerControls | C# Monobehavior Script |  | Controller/PlayerControls.cs | Andy |  |  |
 
 ---
 
