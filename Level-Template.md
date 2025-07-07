@@ -7,6 +7,8 @@
 - **Biome**:   
 - **Estimated Time to Clear**:  
 
+### Description
+
 ---
 
 ## Variants
