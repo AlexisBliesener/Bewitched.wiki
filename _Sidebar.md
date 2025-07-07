@@ -13,6 +13,7 @@
 
 
 ## Art
+- [[Color-Palettes]]
 
 ## Audio
 
