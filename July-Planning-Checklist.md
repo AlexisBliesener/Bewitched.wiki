@@ -8,7 +8,7 @@
 - [x] Set GitHub project boards
 - [ ] Create build pipeline
 - [ ] Make art mood boards
-- [ ] Make color palates
+- [ ] Make color palettes
 - [ ] Create 3D model optimization expectations doc
 - [ ] Solidify level theme
 - [ ] Solidify amount of levels and variations
