@@ -9,7 +9,7 @@
 ### Description  
 _What is the mechanic or system?_  
 
-The health system governs survival during a run. The player’s health constantly decays over time, creating a built-in time pressure mechanic. If the player is possessing an enemy, that enemy’s health becomes the temporary health pool and also deteriorates over time, this is reflected in the UI and visually through degrading animations and stat changes. When the player is not possessing an enemy, their core form’s health, stats, and animations begin to break down, making them more vulnerable. Once health reaches zero, the run ends. 
+The health system governs survival during a run. The player’s health constantly decays over time, creating a built-in time pressure mechanic. If the player is possessing an enemy, that enemy’s health becomes the temporary health pool and also deteriorates over time, this is reflected in the UI and visually through degrading animations and stat changes. Once health reaches zero, the run ends. 
 
 ---
 
@@ -23,7 +23,7 @@ The health system is designed to create tension and momentum by imposing a time-
 ### Controls & Input  
 _How does the player interact with it?_  
 Example:  
-- Passively, health will always be deteriorating.
+- Passively, health will always be deteriorating when possessing enemies.
 - In combat, the player can lose health by getting hit.
 - Through salvaging [in game upgrades](In-Game-Upgrades) the player can gain health.
 - Certain [in game upgrades](In-Game-Upgrades) can affect health stats.
