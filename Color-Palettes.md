@@ -1,0 +1,1 @@
+[Template](Color-Palette-Template)
