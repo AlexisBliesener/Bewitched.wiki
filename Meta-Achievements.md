@@ -1,5 +1,6 @@
 ### Status: 
-- [x] Concept  
+- [x] Cut for now
+- [ ] Concept  
 - [ ] In development  
 - [ ] Playable  
 - [ ] Finalized  
