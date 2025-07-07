@@ -12,6 +12,7 @@ _What is the mechanic or system?_
 
 In-game upgrades are collectible items that drop from defeated enemies during a run. When the player walks over an upgrade, a prompt appears showing a brief description and icon of the upgrade. The player can choose to either:
 - Pick up the upgrade by pressing a button, integrating it into their build.
+  - Two options of upgrades
 - Salvage the upgrade (if they don't want it), which returns a small portion of their decaying health as a reward for passing it up.
 
 ---
