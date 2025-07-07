@@ -1,11 +1,11 @@
-# Level Name
+# Ritual site
 
 ## Overview
 
 - **Level Name**:    
-- **Stage Number**: 
-- **Biome**:   
-- **Estimated Time to Clear**:  
+- **Stage Number**: 3
+- **Biome**: Underground, dark dingy rooms, mystic, laybrithish, lightest
+- **Estimated Time to Clear**: 
 
 ### Description
 
@@ -56,7 +56,7 @@
 - **Biome Inspiration**: 
 - **Color Palette**:  
 - **Weather Effects**:  
-- **Landmarks**:  
+- **Landmarks**:  Ritual circle/chambor, final way out (boss)
 
 ### Soundscape
 
