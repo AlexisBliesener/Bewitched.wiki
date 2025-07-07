@@ -2,6 +2,7 @@
 - [[Leadership-Roles]]
 - [[Finished-Asset-Catalog]]
 - [[July-Planning-Checklist]]
+- [[Meeting-Slides]]
 
 ## Design
 - [[Design-Pillars]]
