@@ -18,7 +18,6 @@ Use this doc to:
 - [In Game Upgrades](In-Game-Upgrades)
 - [Health System](Health-System)
 - [Possession](Possession)
-- [Meta achievements](Meta-Achievements)
 - [Rare Build Changing Upgrades](Rare-Build-Changing-Upgrades)
 - [Level Variation System](Level-Variation-System)
 - [3rd Person Character Controller](3rd-Person-Character-Controller)
