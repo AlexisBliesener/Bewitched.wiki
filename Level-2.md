@@ -1,10 +1,10 @@
-# Level Name
+# Greenery Cavern
 
 ## Overview
 
 - **Level Name**:    
-- **Stage Number**: 
-- **Biome**:   
+- **Stage Number**: 2
+- **Biome**: Underground, dark dingy rooms, free form, natural, spare mystic, medium lighting
 - **Estimated Time to Clear**:  
 
 ### Description
@@ -56,7 +56,9 @@
 - **Biome Inspiration**: 
 - **Color Palette**:  
 - **Weather Effects**:  
-- **Landmarks**:  
+- **Landmarks**:  Big root system 
+
+lakes, roots, mineshaft
 
 ### Soundscape
 
