@@ -1,10 +1,10 @@
-# Level Name
+# Prision Break
 
 ## Overview
 
 - **Level Name**:    
-- **Stage Number**: 
-- **Biome**:   
+- **Stage Number**: 1
+- **Biome**: Underground, dark dingy rooms, rectangular, darkest 
 - **Estimated Time to Clear**:  
 
 ### Description
@@ -56,7 +56,7 @@
 - **Biome Inspiration**: 
 - **Color Palette**:  
 - **Weather Effects**:  
-- **Landmarks**:  
+- **Landmarks**: Gladatorial ring
 
 ### Soundscape
 
