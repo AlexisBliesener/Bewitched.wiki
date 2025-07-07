@@ -28,6 +28,7 @@ This system adds high-impact variety and surprise to runs. It encourages experim
 _How does the player interact with it?_  
 
 - See [in game upgrades](In-Game-Upgrades) for details on how these drop and get picked up. The only difference is they are more rare and have bigger effects.
+- Player is allowed to get more than one of these, but it will be very rare.
 
 ---
 
