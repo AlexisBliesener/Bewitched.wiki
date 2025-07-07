@@ -11,6 +11,9 @@ _What is the mechanic or system?_
 
 There will be 2–3 rare, build-changing upgrades that dramatically shift how a player approaches a run. These upgrades grant entirely new abilities or mechanics, effectively redefining the playstyle for the rest of the session.
 
+ideas:
+- players health always detorating even outside of possession, other big benifits to combat that
+
 ---
 
 ### Design Intent  
