@@ -36,7 +36,7 @@ After making your branch go to the card with your task that you are making this 
 Now your branch is all set up to push changes like normal. Make sure you are on your branch while working. 
 
 ---
-# Rebasing
+### Rebasing
 
 Rebasing often will save you from large merge conflicts later on. Frequently, click the branch tab, then click rebase current branch. Click main. Then click rebase. Solve any merge conflicts that occur. 
 
