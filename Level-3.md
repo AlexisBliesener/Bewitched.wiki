@@ -1,11 +1,10 @@
-# Ritual site
+# Ritual Temple
 
 ## Overview
 
-- **Level Name**:    
+- **Level Name**: Ritual Temple
 - **Stage Number**: 3
-- **Biome**: Underground, dark dingy rooms, mystic, laybrithish, lightest
-- **Estimated Time to Clear**: 
+- **Estimated Time to Clear**:  
 
 ### Description
 
@@ -13,25 +12,27 @@
 
 ## Variants
 
+2 variants (link here)
+
 ---
 
 ## Combat Design
 
 ### Scaling and Intensity
 
-- **Wave Behavior**:  
+- **Details**: When the player enter a room they will be locked in, they must defeat all enemies before they can move on.
 
 ### Enemy Composition
 
-| Enemy         | Spawn Weight |
-|---------------|--------|
+| Enemy | Room | Number |
+|--|--|
 | | |
 | | | 
 | | | 
 
 ### Special Events
 
-- **Environmental Hazards**:  
+- **Landmark Room**: Player tries to win the run by exiting through the ritual circle, instead a boss spawns exploding them backwards that they must fight to escape.
   
 ---
 
@@ -39,8 +40,8 @@
 
 ### Upgrade Distribution
 
-| Item Type        | Spawns from   | Rarity                          |
-|------------------|----------------|--------------------------------|
+| Item Type | Spawns from | Rarity |
+|--|--|--|
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -53,10 +54,10 @@
 
 ### Visual Theme
 
-- **Biome Inspiration**: 
-- **Color Palette**:  
-- **Weather Effects**:  
-- **Landmarks**:  Ritual circle/chambor, final way out (boss)
+- **Biome Inspiration**: Underground, mystic, labyrinth, scientific in a mad scientist kind of way, clean, sharp (link mood board here)
+- **Color Palette**: (link color palette here)
+- **Weather Effects**: Lightest cracks of sun light
+- **Landmarks**: Ritual circle
 
 ### Soundscape
 
