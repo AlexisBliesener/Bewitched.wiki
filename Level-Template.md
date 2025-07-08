@@ -2,9 +2,8 @@
 
 ## Overview
 
-- **Level Name**:    
-- **Stage Number**: 
-- **Biome**:   
+- **Level Name**: 
+- **Stage Number**:  
 - **Estimated Time to Clear**:  
 
 ### Description
@@ -13,25 +12,26 @@
 
 ## Variants
 
+
 ---
 
 ## Combat Design
 
 ### Scaling and Intensity
 
-- **Wave Behavior**:  
+- **Details**: 
 
 ### Enemy Composition
 
-| Enemy         | Spawn Weight |
-|---------------|--------|
+| Enemy | Room | Number |
+|--|--|
 | | |
 | | | 
 | | | 
 
 ### Special Events
 
-- **Environmental Hazards**:  
+- **Landmark Room**:
   
 ---
 
@@ -39,8 +39,8 @@
 
 ### Upgrade Distribution
 
-| Item Type        | Spawns from   | Rarity                          |
-|------------------|----------------|--------------------------------|
+| Item Type | Spawns from | Rarity |
+|--|--|--|
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -53,10 +53,10 @@
 
 ### Visual Theme
 
-- **Biome Inspiration**: 
-- **Color Palette**:  
-- **Weather Effects**:  
-- **Landmarks**:  
+- **Biome Inspiration**:
+- **Color Palette**:
+- **Weather Effects**:
+- **Landmarks**:
 
 ### Soundscape
 
