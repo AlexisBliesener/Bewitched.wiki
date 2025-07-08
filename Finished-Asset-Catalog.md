@@ -54,9 +54,9 @@
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
 |--|--|--|--|--|--|--|
 | Witch blink ability | SFX |  |  | Garrett |  |  |
-| Possession orb | SFX |  |  |  | Garrett |  |
+| Possession orb | SFX |  |  | Garrett |  |  |
 | Leaving a possessed body | SFX |  |  | Garrett |  |  |
-| Witch knockback ability | SFX |  |  |  | Garrett |  |
+| Witch knockback ability | SFX |  |  | Garrett |  |  |
 
 ---
 
