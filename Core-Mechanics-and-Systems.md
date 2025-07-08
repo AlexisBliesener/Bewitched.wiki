@@ -19,6 +19,7 @@ Use this doc to:
 - [Health System](Health-System)
 - [Possession](Possession)
 - [Rare Build Changing Upgrades](Rare-Build-Changing-Upgrades)
+- [Room System](Room-System)
 - [Level Variation System](Level-Variation-System)
 - [3rd Person Character Controller](3rd-Person-Character-Controller)
 - [AI Enemies](AI-Enemies)
