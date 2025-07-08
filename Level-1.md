@@ -1,10 +1,9 @@
-# Prision Break
+# Prison Break
 
 ## Overview
 
-- **Level Name**:    
-- **Stage Number**: 1
-- **Biome**: Underground, dark dingy rooms, rectangular, darkest 
+- **Level Name**: Prison Break
+- **Stage Number**: 1 
 - **Estimated Time to Clear**:  
 
 ### Description
@@ -13,25 +12,27 @@
 
 ## Variants
 
+Two variants (link here later)
+
 ---
 
 ## Combat Design
 
 ### Scaling and Intensity
 
-- **Wave Behavior**:  
+- **Details**: When a player enters a room it will lock, the player will then have to defeat all enemies in the room to escape.
 
 ### Enemy Composition
 
-| Enemy         | Spawn Weight |
-|---------------|--------|
+| Enemy | Room | Number |
+|--|--|
 | | |
 | | | 
 | | | 
 
 ### Special Events
 
-- **Environmental Hazards**:  
+- **Landmark Room**: Enemies will spawn in waves in the landmark room to imitate a gladiatorial pit fit.
   
 ---
 
@@ -39,8 +40,8 @@
 
 ### Upgrade Distribution
 
-| Item Type        | Spawns from   | Rarity                          |
-|------------------|----------------|--------------------------------|
+| Item Type | Spawns from | Rarity |
+|--|--|--|
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -53,10 +54,10 @@
 
 ### Visual Theme
 
-- **Biome Inspiration**: 
-- **Color Palette**:  
-- **Weather Effects**:  
-- **Landmarks**: Gladatorial ring
+- **Biome Inspiration**: Underground, dark dingy prison, rectangular and sharp (link mood board here)
+- **Color Palette**: (link color palette here)
+- **Weather Effects**: Darkest level, deep underground, cold and damp
+- **Landmarks**: Gladiatorial ring/pit
 
 ### Soundscape
 
