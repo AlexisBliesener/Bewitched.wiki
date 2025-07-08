@@ -21,8 +21,8 @@
 | KnockbackOrb | C# Monobehavior Script |  | Scripts /AbilityStuff /Hag /KnockbackOrb.cs | Andy |  |  |
 | BasicHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /BasicHitBox.cs | Andy |  |  |
 | HitStunSpin | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /HitStunSpin.cs | Andy |  |  |
-| KnockbackCone | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /KnockbackCone.cs | Andy |  |  |
-| KnockbackControl | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /KnockbackControl.cs | Andy |  |  |
+| KnockbackCone | C# Monobehavior Script | Applies knock back force to KnockbackControl objects | Scripts /AbilityStuff /Miscellaneous /KnockbackCone.cs | Andy |  |  |
+| KnockbackControl | C# Monobehavior Script | Accepts knock back force from KnockbackCones and applies it to its gameobject | Scripts /AbilityStuff /Miscellaneous /KnockbackControl.cs | Andy |  |  |
 | ParentHitbox | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /ParentHitbox.cs | Andy |  |  |
 | PossessionOrb | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /PossessionOrb.cs | Andy |  |  |
 | SwingPivot | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /SwingPivot.cs | Andy |  |  |
