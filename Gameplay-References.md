@@ -91,15 +91,20 @@ The art direction in Darkest Dungeon is gritty, stylized, and emotionally captiv
 - Possessor class
 
 **Why It’s Relevant:**  
-...
+The Possessor class introduces a unique mechanic where the player can take control of defeated enemies, inheriting their abilities and forms. This offers a compelling take on player identity, progression, and tactical flexibility. 
 
 **Video or Visual Link (if available):**  
 ...
 
 **Notable Details:**  
 - What works well:  
+  - The diversity of enemies creates a wide range of gameplay mecahnics. 
+  - Strategic depth is increased by the player choosing which body to inhabit in different situations.
 - What could be improved:  
+  - Steep learning curve due to the sheer number of abilities can be overwhelming to new players.
+  - Visual clarity: it can be hard to track which host has which abilities.
 - How it inspires our design:  
+  - Ensure that all abilities gained are visually and mechanically distinct to maintain clarity.
 
 ---
 
