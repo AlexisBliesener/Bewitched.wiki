@@ -53,8 +53,10 @@
 
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
 |--|--|--|--|--|--|--|
-| `Jump_SFX`     | Sound Effect | Jump sound effect              | `/Assets/Audio/Jump.wav`        | Audio Lead  | [Jira SFX-102](https://...)     | Needs normalization      |
-|                |              |                                |                                 |             |                                  |                          |
+| Witch blink ability | SFX |  |  | Garrett |  |  |
+| Possession orb | SFX |  |  |  | Garrett |  |
+| Leaving a possessed body | SFX |  |  | Garrett |  |  |
+| Witch knockback ability | SFX |  |  |  | Garrett |  |
 
 ---
 
