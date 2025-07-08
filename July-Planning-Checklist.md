@@ -25,9 +25,9 @@
   - [ ] UI
 - [ ] Create 3D model optimization expectations doc
 - [ ] Solidify level theme
-- [ ] Solidify amount of levels and variations
-- [ ] Solidify meta progression
-- [ ] Solidify all core mechanics
+- [x] Solidify amount of levels and variations
+- [x] Solidify meta progression
+- [x] Solidify all core mechanics
 - [ ] Create meeting layout
 - [ ] Make large sprint plan
 - [ ] Create design plan
@@ -48,7 +48,7 @@
   - [ ] Set priority
 - [x] Create design pillars
 - [x] Create gameplay references doc
-- [ ] Create log line
+- [x] Create log line
 - [ ] Create Git use doc
 - [ ] Create code style doc
 - [ ] Get access to bewitched itch to update weekly
@@ -61,7 +61,7 @@
 - [ ] Establish note taking system
 - [x] Define leadership responsibilities
 - [ ] Catalogue all art
-- [ ] Catalogue all audio
+- [x] Catalogue all audio
 - [ ] Catalogue all design
 - [ ] Catalogue all programming
 - [ ] Create system design (dev sense) template
