@@ -1,10 +1,9 @@
-# Greenery Cavern
+# Cavern
 
 ## Overview
 
-- **Level Name**:    
+- **Level Name**: Cavern
 - **Stage Number**: 2
-- **Biome**: Underground, dark dingy rooms, free form, natural, spare mystic, medium lighting
 - **Estimated Time to Clear**:  
 
 ### Description
@@ -13,25 +12,27 @@
 
 ## Variants
 
+Two variants (link them here)
+
 ---
 
 ## Combat Design
 
 ### Scaling and Intensity
 
-- **Wave Behavior**:  
+- **Details**: The player will be locked in after entering a room and must defeat all enemies before leaving.
 
 ### Enemy Composition
 
-| Enemy         | Spawn Weight |
-|---------------|--------|
+| Enemy | Room | Number |
+|--|--|
 | | |
 | | | 
 | | | 
 
 ### Special Events
 
-- **Environmental Hazards**:  
+- **Landmark Room**: Ghost creatures spawn up through the water, must defeat them all quickly, if you do not more will spawn.
   
 ---
 
@@ -39,8 +40,8 @@
 
 ### Upgrade Distribution
 
-| Item Type        | Spawns from   | Rarity                          |
-|------------------|----------------|--------------------------------|
+| Item Type | Spawns from | Rarity |
+|--|--|--|
 |  |  |  |
 |  |  |  |
 |  |  |  |
@@ -53,12 +54,10 @@
 
 ### Visual Theme
 
-- **Biome Inspiration**: 
-- **Color Palette**:  
-- **Weather Effects**:  
-- **Landmarks**:  Big root system 
-
-lakes, roots, mineshaft
+- **Biome Inspiration**: Freeform, natural, greenery, underground, slightly mystic (link mood board here)
+- **Color Palette**: (link color palette here)
+- **Weather Effects**: Medium lighting, foggy/misty
+- **Landmarks**: Root system of a very large tree, lots of water on the ground that looks mystical
 
 ### Soundscape
 
