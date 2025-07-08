@@ -12,19 +12,20 @@
   - [ ] Level 2
   - [ ] Level 3
   - [ ] UI
-  - [ ] Enemy
-  - [ ] Enemy
-  - [ ] Enemy
-  - [ ] Enemy
-  - [ ] Enemy
-  - [ ] Enemy
+  - [ ] Enemy 1
+  - [ ] Enemy 2
+  - [ ] Enemy 3
+  - [ ] Enemy 4
+  - [ ] Enemy 5
+  - [ ] Enemy 6
+  - [ ] Boss
 - [ ] Make color palettes
   - [ ] Level 1
   - [ ] Level 2
   - [ ] Level 3
   - [ ] UI
 - [ ] Create 3D model optimization expectations doc
-- [ ] Solidify level theme
+- [x] Solidify level theme
 - [x] Solidify amount of levels and variations
 - [x] Solidify meta progression
 - [x] Solidify all core mechanics
