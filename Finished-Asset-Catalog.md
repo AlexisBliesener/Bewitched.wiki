@@ -14,10 +14,10 @@
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card(s) | Notes |
 |--|--|--|--|--|--|--|
 | Buffs | C# Monobehavior Script | Holds the buff values the player has | Scripts/AbilityStuff/Buffs.cs | Andy |  |  |
-| DashHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Goblin /DashHitBox.cs | Andy |  |  |
-| KnifeHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Golbin /KnifeHitBox.cs | Andy |  |  |
-| LanceHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Guard /LanceHitBox.cs | Andy |  |  |
-| ShieldBashHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Guard /ShieldBashHitBox.cs | Andy |  |  |
+| DashHitBox | C# Monobehavior Script | Attack area control for the Goblin dash attack | Scripts /AbilityStuff /Goblin /DashHitBox.cs | Andy |  |  |
+| KnifeHitBox | C# Monobehavior Script | Attack area control for the Goblin knife attack | Scripts /AbilityStuff /Golbin /KnifeHitBox.cs | Andy |  |  |
+| LanceHitBox | C# Monobehavior Script | Attack area control for the Guard lance hitbox attack | Scripts /AbilityStuff /Guard /LanceHitBox.cs | Andy |  |  |
+| ShieldBashHitBox | C# Monobehavior Script | Attack area control for the Guard shield bash attack | Scripts /AbilityStuff /Guard /ShieldBashHitBox.cs | Andy |  |  |
 | KnockbackOrb | C# Monobehavior Script |  | Scripts /AbilityStuff /Hag /KnockbackOrb.cs | Andy |  |  |
 | BasicHitBox | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /BasicHitBox.cs | Andy |  |  |
 | HitStunSpin | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /HitStunSpin.cs | Andy |  |  |
@@ -26,8 +26,8 @@
 | ParentHitbox | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /ParentHitbox.cs | Andy |  |  |
 | PossessionOrb | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /PossessionOrb.cs | Andy |  |  |
 | SwingPivot | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /SwingPivot.cs | Andy |  |  |
-| BatHitbox | C# Monobehavior Script |  | Scripts /AbilityStuff /Orge /BatHitbox.cs | Andy |  |  |
-| SlamHitbox | C# Monobehavior Script |  | Scripts /AbilityStuff /Orge /SlamHitbox.cs | Andy |  |  |
+| BatHitbox | C# Monobehavior Script | Attack area control for the Orge Bat attack | Scripts /AbilityStuff /Orge /BatHitbox.cs | Andy |  |  |
+| SlamHitbox | C# Monobehavior Script | Attack area control for the Orge Slam attack | Scripts /AbilityStuff /Orge /SlamHitbox.cs | Andy |  |  |
 | Character | C# Monobehavior Script | Base class for all characters | Scripts /CharacterScripts /Character.cs | Andy |  |  |
 | Hag | C# Monobehavior Script |  | Scripts /CharacterScripts /Hag.cs | Andy |  | Inherts from Character |
 | Enemy | C# Monobehavior Script | Base class for all enemies | Scripts /CharacterScripts /Enemies /Enemy.cs | Andy |  | Inherts from Character |
@@ -43,9 +43,8 @@
 | ButtonTextSizer | C# Monobehavior Script | Expands text when hovered over, used for buttons | Scripts /CharacterScripts /UI /ButtonTextSizer.cs | Andy |  |  |
 | CooldownDisplay | C# Monobehavior Script | Shows count down when ablities are on cooldown | Scripts /CharacterScripts /UI /CooldownDisplay.cs | Andy |  |  |
 | HealthBar | C# Monobehavior Script | Adjusts slider for both main health bar and secondary health bar | Scripts /CharacterScripts /UI /HealthBar.cs | Andy |  |  |
-| MiniHealthBar | C# Monobehavior Script |  | Scripts /CharacterScripts /UI /MiniHealthBar.cs | Andy |  |  |
+| MiniHealthBar | C# Monobehavior Script | Controls health bar over enemies heads | Scripts /CharacterScripts /UI /MiniHealthBar.cs | Andy |  |  |
 | PauseManager | C# Monobehavior Script | Controls the pause menu and main menu UI | Scripts /CharacterScripts /UI /PauseManager.cs | Andy |  |  |
-| PlayerControls | C# Monobehavior Script |  | Controller /PlayerControls.cs | Andy |  |  |
 
 ---
 
