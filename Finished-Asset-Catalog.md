@@ -13,7 +13,7 @@
 
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card(s) | Notes |
 |--|--|--|--|--|--|--|
-| Buffs | C# Monobehavior Script |  | Scripts/Buffs.cs | Andy |  |  |
+| Buffs | C# Monobehavior Script | Holds the buff values the player has | Scripts/AbilityStuff/Buffs.cs | Andy |  |  |
 | DashHitBox | C# Monobehavior Script |  | Scripts/AbilityStuff/Goblin/DashHitBox.cs | Andy |  |  |
 | KnifeHitBox | C# Monobehavior Script |  | Scripts/AbilityStuff/Golbin/KnifeHitBox.cs | Andy |  |  |
 | LanceHitBox | C# Monobehavior Script |  | Scripts/AbilityStuff/Guard/LanceHitBox.cs | Andy |  |  |
@@ -28,23 +28,23 @@
 | SwingPivot | C# Monobehavior Script |  | Scripts/AbilityStuff/Miscellaneous/SwingPivot.cs | Andy |  |  |
 | BatHitbox | C# Monobehavior Script |  | Scripts/AbilityStuff/Orge/BatHitbox.cs | Andy |  |  |
 | SlamHitbox | C# Monobehavior Script |  | Scripts/AbilityStuff/Orge/SlamHitbox.cs | Andy |  |  |
-| Character | C# Monobehavior Script |  | Scripts/CharacterScripts/Character.cs | Andy |  |  |
-| Hag | C# Monobehavior Script |  | Scripts/CharacterScripts/Hag.cs | Andy |  |  |
-| Enemy | C# Monobehavior Script |  | Scripts/CharacterScripts/Enemies/Enemy.cs | Andy |  |  |
-| Goblin | C# Monobehavior Script |  | Scripts/CharacterScripts/Enemies/Goblin.cs | Andy |  |  |
-| Guard | C# Monobehavior Script |  | Scripts/CharacterScripts/Enemies/Guard.cs | Andy |  |  |
-| Orge | C# Monobehavior Script |  | Scripts/CharacterScripts/Enemies/Orge.cs | Andy |  |  |
-| CameraController | C# Monobehavior Script |  | Scripts/CharacterScripts/Controllers/CameraController.cs | Andy |  |  |
-| PlayerController | C# Monobehavior Script |  | Scripts/CharacterScripts/Controllers/PlayerController.cs | Andy |  |  |
-| Lock | C# Monobehavior Script |  | Scripts/CharacterScripts/EnvironmentScripts/Lock.cs | Andy |  |  |
-| LockManager | C# Monobehavior Script |  | Scripts/CharacterScripts/EnvironmentScripts/LockManager.cs | Andy |  |  |
+| Character | C# Monobehavior Script | Base class for all characters | Scripts/CharacterScripts/Character.cs | Andy |  |  |
+| Hag | C# Monobehavior Script |  | Scripts/CharacterScripts/Hag.cs | Andy |  | Inherts from Character |
+| Enemy | C# Monobehavior Script | Base class for all enemies | Scripts/CharacterScripts/Enemies/Enemy.cs | Andy |  | Inherts from Character |
+| Goblin | C# Monobehavior Script | Handles Goblin specific enemy attacks | Scripts/CharacterScripts/Enemies/Goblin.cs | Andy |  | Inherts from enemy |
+| Guard | C# Monobehavior Script | Handles Guard specific enemy attacks | Scripts/CharacterScripts/Enemies/Guard.cs | Andy |  | Inherts from enemy |
+| Orge | C# Monobehavior Script | Handles Orge specific enemy attacks | Scripts/CharacterScripts/Enemies/Orge.cs | Andy |  | Inherts from enemy |
+| CameraController | C# Monobehavior Script | Controls the camera following the player and switching to follow possessed enemies | Scripts/CharacterScripts/Controllers/CameraController.cs | Andy |  |  |
+| PlayerController | C# Monobehavior Script | Controls the movement and attacks of all character objects | Scripts/CharacterScripts/Controllers/PlayerController.cs | Andy |  |  |
+| Lock | C# Monobehavior Script | The lock on each door, destorys door when unlocked | Scripts/CharacterScripts/EnvironmentScripts/Lock.cs | Andy |  |  |
+| LockManager | C# Monobehavior Script | Locks and unlocks doors | Scripts/CharacterScripts/EnvironmentScripts/LockManager.cs | Andy |  |  |
 | StaircaseDoor | C# Monobehavior Script |  | Scripts/CharacterScripts/EnvironmentScripts/StaircaseDoor.cs | Andy |  |  |
 | Torch | C# Monobehavior Script |  | Scripts/CharacterScripts/EnvironmentScripts/Torch.cs | Andy |  |  |
-| ButtonTextSizer | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/ButtonTextSizer.cs | Andy |  |  |
-| CooldownDisplay | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/CooldownDisplay.cs | Andy |  |  |
-| HealthBar | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/HealthBar.cs | Andy |  |  |
+| ButtonTextSizer | C# Monobehavior Script | Expands text when hovered over, used for buttons | Scripts/CharacterScripts/UI/ButtonTextSizer.cs | Andy |  |  |
+| CooldownDisplay | C# Monobehavior Script | Shows count down when ablities are on cooldown | Scripts/CharacterScripts/UI/CooldownDisplay.cs | Andy |  |  |
+| HealthBar | C# Monobehavior Script | Adjusts slider for both main health bar and secondary health bar | Scripts/CharacterScripts/UI/HealthBar.cs | Andy |  |  |
 | MiniHealthBar | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/MiniHealthBar.cs | Andy |  |  |
-| PauseManager | C# Monobehavior Script |  | Scripts/CharacterScripts/UI/PauseManager.cs | Andy |  |  |
+| PauseManager | C# Monobehavior Script | Controls the pause menu and main menu UI | Scripts/CharacterScripts/UI/PauseManager.cs | Andy |  |  |
 | PlayerControls | C# Monobehavior Script |  | Controller/PlayerControls.cs | Andy |  |  |
 
 ---
