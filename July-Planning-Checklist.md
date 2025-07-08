@@ -8,7 +8,21 @@
 - [x] Set GitHub project boards
 - [ ] Create build pipeline
 - [ ] Make art mood boards
+  - [ ] Level 1
+  - [ ] Level 2
+  - [ ] Level 3
+  - [ ] UI
+  - [ ] Enemy
+  - [ ] Enemy
+  - [ ] Enemy
+  - [ ] Enemy
+  - [ ] Enemy
+  - [ ] Enemy
 - [ ] Make color palettes
+  - [ ] Level 1
+  - [ ] Level 2
+  - [ ] Level 3
+  - [ ] UI
 - [ ] Create 3D model optimization expectations doc
 - [ ] Solidify level theme
 - [ ] Solidify amount of levels and variations
