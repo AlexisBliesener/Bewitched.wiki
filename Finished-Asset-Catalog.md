@@ -5,7 +5,22 @@
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
 |--|--|--|--|--|--|--|
 | `Player_Model`  | 3D Model     | Main character mesh + rig      | `/Assets/Models/Player.fbx`     | Art Team    | [Trello #12](https://...)       | Rigged & animated        |
-|                 |              |                                |                                 |             |                                  |                          |
+| G_Attack1 | Animation Clip | First Segment of the Goblin attack | /Assests/Animations/Goblin/G_Attack1.anim | Vale |  | Needs to be redone along with new model |
+| G_Attack2 | Animation Clip | Second Segment of the Goblin attack | /Assests/Animations/Goblin/G_Attack2.anim | Vale |  | Needs to be redone along with new model |
+| G_Windup1 | Animation Clip | Windup from neutral to the first attack | /Assests/Animations/Goblin/G_Windup1.anim | Vale |  | Needs to be redone along with new model |
+| G_Windup2 | Animation Clip | Windup from first attack to second attack | /Assests/Animations/Goblin/G_Windup2.anim | Vale |  | Needs to be redone along with new model |
+| G_Windup3 | Animation Clip | Windup from second attack to third attack | /Assests/Animations/Goblin/G_Windup3.anim | Vale |  | Needs to be redone along with new model |
+| GoblinController | Animation Controller| Controller for handling goblin animation behavior | /Assests/Animations/Goblin/GoblinController.controller| Vale | | |
+| RIG-Armature.001_G_AttackFULL| Animation Clip | Full attack animation sequence | /Assests/Animations/Goblin/RIG-Armature.001_G_AttackFULL.anim | Vale |  | Simply here for reference and testing for the full attack, not meant to be used for actual game |
+| RIG-Armature.001_G_Idle| Animation Clip | Goblin Idle animation| /Assests/Animations/Goblin/RIG-Armature.001_G_Idle.anim | Vale | | Needs to be redone along with new model |
+| RIG-Armature.001_G_Run| Animation Clip | Goblin running animation | /Assests/Animations/Goblin/RIG-Armature.001_G_Run.anim | Vale | | Needs to be redone along with new model |
+
+| RIG-Armature_Idle | Animation Clip | Idle animation for Witch player | /Assests/Animations/Witch/RIG-Armature_Idle.anim | Vale | | Needs to be redone along with new model |
+| RIG-Armature_Possess | Animation Clip | Animation for when using the Possession ability for the Witch | /Assests/Animations/Witch/RIG-Armature_Possess.anim | Vale | | Needs to be redone along with new model |
+| RIG-Armature_Run | Animation Clip | Running animation for the Witch player | /Assests/Animations/Witch/RIG-Armature_Run.anim | Vale | | Needs to be redone along with new model |
+| WitchController | Animation Controller | Controller for handling goblin animation behavior | /Assests/Animations/Witch/WitchController.controller | Vale | | |
+
+| WitchController | Animation Controller | Controller for handling goblin animation behavior | /Assests/Animations/Witch/WitchController.controller | Vale | | |
 
 ---
 
