@@ -7,7 +7,7 @@
 - **Estimated Time to Clear**:  
 
 ### Description
-
+In the caverns, there are few hints of man presence. A camp fire or two shows potential previous inhabitance, but it's sparse. Roots and other natural occurrences, such as small pools of water, and a single large root network show that this is the area underneath many trees and other natural formations. The player should feel more at ease here, though it is still dark, making it hard to see when not around a light source. Could use glowing moss or underground water to light the area.
 ---
 
 ## Variants
