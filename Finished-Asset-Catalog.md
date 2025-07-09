@@ -18,12 +18,12 @@
 | KnifeHitBox | C# Monobehavior Script | Attack area control for the Goblin knife attack | Scripts /AbilityStuff /Golbin /KnifeHitBox.cs | Andy |  |  |
 | LanceHitBox | C# Monobehavior Script | Attack area control for the Guard lance hitbox attack | Scripts /AbilityStuff /Guard /LanceHitBox.cs | Andy |  |  |
 | ShieldBashHitBox | C# Monobehavior Script | Attack area control for the Guard shield bash attack | Scripts /AbilityStuff /Guard /ShieldBashHitBox.cs | Andy |  |  |
-| KnockbackOrb | C# Monobehavior Script |  | Scripts /AbilityStuff /Hag /KnockbackOrb.cs | Andy |  |  |
+| KnockbackOrb | C# Monobehavior Script | Applies knockback to KnockbackControl objects | Scripts /AbilityStuff /Hag /KnockbackOrb.cs | Andy |  |  |
 | BasicHitBox | C# Monobehavior Script | Generalized hitbox to be used in attacks | Scripts /AbilityStuff /Miscellaneous /BasicHitBox.cs | Andy |  |  |
-| HitStunSpin | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /HitStunSpin.cs | Andy |  |  |
+| HitStunSpin | C# Monobehavior Script | Spins the character around when stunned | Scripts /AbilityStuff /Miscellaneous /HitStunSpin.cs | Andy |  |  |
 | KnockbackCone | C# Monobehavior Script | Applies knock back force to KnockbackControl objects | Scripts /AbilityStuff /Miscellaneous /KnockbackCone.cs | Andy |  |  |
-| KnockbackControl | C# Monobehavior Script | Accepts knock back force from KnockbackCones and applies it to its gameobject | Scripts /AbilityStuff /Miscellaneous /KnockbackControl.cs | Andy |  |  |
-| ParentHitbox | C# Monobehavior Script |  | Scripts /AbilityStuff /Miscellaneous /ParentHitbox.cs | Andy |  |  |
+| KnockbackControl | C# Monobehavior Script | Accepts knock back force from KnockbackCones and KnockbackOrbs and applies it to its gameobject | Scripts /AbilityStuff /Miscellaneous /KnockbackControl.cs | Andy |  |  |
+| ParentHitbox | C# Monobehavior Script | Used with BasicHitbox for generalized attacks | Scripts /AbilityStuff /Miscellaneous /ParentHitbox.cs | Andy |  |  |
 | PossessionOrb | C# Monobehavior Script | Moves forward and handles putting player into possessed enemy if it hits any | Scripts /AbilityStuff /Miscellaneous /PossessionOrb.cs | Andy |  |  |
 | SwingPivot | C# Monobehavior Script | The pivot from where BatHitBox attacks will pivot | Scripts /AbilityStuff /Miscellaneous /SwingPivot.cs | Andy |  |  |
 | BatHitbox | C# Monobehavior Script | Attack area control for the Orge Bat attack | Scripts /AbilityStuff /Orge /BatHitbox.cs | Andy |  |  |
