@@ -38,8 +38,8 @@
 | PlayerController | C# Monobehavior Script | Controls the movement and attacks of all character objects | Scripts /CharacterScripts /Controllers /PlayerController.cs | Andy |  |  |
 | Lock | C# Monobehavior Script | The lock on each door, destorys door when unlocked | Scripts /CharacterScripts /EnvironmentScripts /Lock.cs | Andy |  |  |
 | LockManager | C# Monobehavior Script | Locks and unlocks doors | Scripts /CharacterScripts /EnvironmentScripts /LockManager.cs | Andy |  |  |
-| StaircaseDoor | C# Monobehavior Script |  | Scripts /CharacterScripts /EnvironmentScripts /StaircaseDoor.cs | Andy |  |  |
-| Torch | C# Monobehavior Script |  | Scripts /CharacterScripts /EnvironmentScripts /Torch.cs | Andy |  |  |
+| StaircaseDoor | C# Monobehavior Script | Exit of the level, loads the next scene | Scripts /CharacterScripts /EnvironmentScripts /StaircaseDoor.cs | Andy |  |  |
+| Torch | C# Monobehavior Script | Controls the flickering of torches | Scripts /CharacterScripts /EnvironmentScripts /Torch.cs | Andy |  |  |
 | ButtonTextSizer | C# Monobehavior Script | Expands text when hovered over, used for buttons | Scripts /CharacterScripts /UI /ButtonTextSizer.cs | Andy |  |  |
 | CooldownDisplay | C# Monobehavior Script | Shows count down when ablities are on cooldown | Scripts /CharacterScripts /UI /CooldownDisplay.cs | Andy |  |  |
 | HealthBar | C# Monobehavior Script | Adjusts slider for both main health bar and secondary health bar | Scripts /CharacterScripts /UI /HealthBar.cs | Andy |  |  |
