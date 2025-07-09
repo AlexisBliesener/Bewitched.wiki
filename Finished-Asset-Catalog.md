@@ -4,7 +4,7 @@
 
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
 |--|--|--|--|--|--|--|
-| `Player_Model`  | 3D Model     | Main character mesh + rig      | `/Assets/Models/Player.fbx`     | Art Team    | [Trello #12](https://...)       | Rigged & animated        |
+
 | G_Attack1 | Animation Clip | First Segment of the Goblin attack | /Assests/Animations/Goblin/G_Attack1.anim | Vale |  | Needs to be redone along with new model |
 | G_Attack2 | Animation Clip | Second Segment of the Goblin attack | /Assests/Animations/Goblin/G_Attack2.anim | Vale |  | Needs to be redone along with new model |
 | G_Windup1 | Animation Clip | Windup from neutral to the first attack | /Assests/Animations/Goblin/G_Windup1.anim | Vale |  | Needs to be redone along with new model |
@@ -20,7 +20,23 @@
 | RIG-Armature_Run | Animation Clip | Running animation for the Witch player | /Assests/Animations/Witch/RIG-Armature_Run.anim | Vale | | Needs to be redone along with new model |
 | WitchController | Animation Controller | Controller for handling goblin animation behavior | /Assests/Animations/Witch/WitchController.controller | Vale | | |
 
-| WitchController | Animation Controller | Controller for handling goblin animation behavior | /Assests/Animations/Witch/WitchController.controller | Vale | | |
+| Goblin Materials | Material | Six current materials used for the Goblin enemy model | /Assests/Materials/Character Materials/Goblin | Vale | | Will be changed with new model |
+
+| Witch Materials | Material | Six current materials used for the Witch player model | /Assests/Materials/Character Materials/Witch | Vale | | Will be changed with new model |
+
+| Environmental Materials | Material | Six current materials used for various environmental models, including a skybox mat | /Assests/Materials/Environment Materials | Vale | | Some materials will be changed depending on if environmental assets change |
+
+| goblinEnemy | 3D Model | Model for the Goblin enemy | /Assests/Models/Characters/goblinEnemy.prefab | Vale | | Rigged and animated, potential to be changed in the future |
+
+| Witch | 3D Model | Model for the Witch player | /Assests/Models/Characters/Witch.prefab | Vale | | Temp model, rigged and animated, will be changed in the future |
+
+| floor2x2 | 3D Model | Model for basic floor tile | /Assests/Models/Environment/Floors/floor2x2.prefab | Vale | | |
+| column | 3D Model | Model for big stone pillar | /Assests/Models/Environment/column.prefab | Vale | | Will probably be changed |
+| WallStone | 3D Model | Model for basic stone wall | /Assests/Models/Environment/WallStone.prefab | Vale | | Will probably be changed |
+| woodenPillar | 3D Model | Model for wooden pillar | /Assests/Models/Environment/woodenPillar.prefab | Vale | | |
+
+| BasicCharacter | FBX Import | Test character model | /Assests/Models/FBX Imports/BasicCharacter.fbx | Vale | | |
+
 
 ---
 
