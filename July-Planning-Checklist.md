@@ -64,7 +64,7 @@
 - [ ] Catalogue all art
 - [x] Catalogue all audio
 - [ ] Catalogue all design
-- [ ] Catalogue all programming
+- [x] Catalogue all programming
 - [ ] Create system design (dev sense) template
 - [ ] Decide on number of enemies
 - [ ] Decide on number of in game upgrades
