@@ -3,56 +3,82 @@
 This document will guide you through the process of working with Git in our team project. It explains the steps required to contribute your work safely and efficiently by using branches and pull requests.
 
 Following this workflow ensures that:
-- Everyone works in isolation without interfering with others' progress.
+- Everyone works independently without disrupting others.
 - All code is reviewed before being added to the main project.
-- The `main` branch always remains stable and production-ready.
+- The `main` branch always remains stable and production-ready at all times.
 
 ### Here's what you'll learn:
-1. [**How to create a branch off of main**](#Creating-a-Branch-off-of-main)
-2. [**Connecting Your Branch To Your Card**](#Connecting-your-branch-to-your-card)
-2. [**How to commit and push your changes**](#How-to-commit-and-push-your-changes)
-3. [**How to open a pull request (PR)**](#How-to-open-a-pull-request-(PR))
+1. [**How to create a branch from main**](#Creating-a-Branch-From-Main)
+2. [**Connecting Your Branch To Your Card**](#Linking-Your-Branch-to-a-Task-Card)
+2. [**How to commit and push your changes**](#Committing-and-Pushing-Your-Changes)
+3. [**How to open a pull request (PR)**](#Opening-a-Pull-Request-(PR))
 4. [**Rebasing**](#Rebasing)
-4. [**How to request a review**](#How-to-request-a-review)
-5. [**How and when your work gets merged into `main`**](#How-and-when-your-work-gets-merged-into-main)
+4. [**How to request a review**](#Requesting-a-Review)
+5. [**How and when your work gets merged into `main`**](#Merging-into-Main)
 
 You should never work directly on the `main` branch. Always use a separate branch for your features, fixes, or tasks.
 
-By following this process, we keep the codebase organized, reduce merge conflicts, and maintain high code quality across the game project.
+By following this process, we keep the codebase organized, reduce merge conflicts, and maintain high code quality across the project.
 
 ---
-### Creating a Branch off of main
+### Creating a Branch From Main
 
-First make sure that you are up to date with the latest changes on main. While on the main branch click fetch origin and pull any changes. Now current on the branch tab and click new branch. Name your branch according the branch naming conventions (LINK THIS). Create your branch off of main. Click create branch and click the button that says publish your branch.
+1. Make sure you’re on the main branch and up to date:
+   - Click Fetch origin, then Pull to get the latest changes.
+2. Go to the branch dropdown and select New branch.
+3. Name your branch following our branch naming conventions (← add link here).
+4. Confirm that the branch is being created from main.
+5. Click Create branch, then Publish branch.
 
 ---
-### Connecting your branch to your card 
+### Linking Your Branch to a Task Card
  
-After making your branch go to the card with your task that you are making this branch to do. Click on your card (must click on the name text). Find the development section on the side bar. Add the branch you just created. Finally more your card to in progress on your project board.
+1. Open the task card that corresponds to your branch (click the task title to open it).
+2. On the right sidebar, locate the Development section.
+3. Link the branch you just created.
+4. Move the card to In Progress on your project board.
 
 ---
-### How to commit and push your change 
+### Committing and Pushing Your Changes
 
-Now your branch is all set up to push changes like normal. Make sure you are on your branch while working. 
+Work as usual, but make sure you're always on your own branch. Commit your changes regularly and push them to the remote branch as needed.
 
 ---
 ### Rebasing
 
-Rebasing often will save you from large merge conflicts later on. Frequently, click the branch tab, then click rebase current branch. Click main. Then click rebase. Solve any merge conflicts that occur. 
+Rebase frequently to avoid large merge conflicts later on:
+1. Open the branch tab and click Rebase current branch.
+2. Select main as the branch to rebase onto.
+3. Click Rebase.
+4. If any merge conflicts appear, resolve them immediately.
 
 ---
-### How to open a pull request (PR)
+### Opening a Pull Request (PR)
 
-Once all of your changes have been made and you are confident and have tested your work you can open a PR to begin the review process. In Github click the code tab and click on branches. Find your branch and click on it. Hit the contribute button and open a pull request. Fill out the pull request template and assign your lead as a reviewer. Finally move your card to in review on your project board. 
+When your changes are complete and tested:
+1. Go to the Code tab in GitHub, then open the Branches view.
+2. Find your branch and click it.
+3. Click the Contribute button, then choose Open pull request.
+4. Fill out the pull request template thoroughly.
+5. Assign your lead as a reviewer.
+6. Move your task card to In Review on the project board.
 
 ---
-### How to request a review
+### Requesting a Review
 
-To request review notify your lead in the request-review channel in discord. Your lead will get to reviewing as soon as they can. 
+After opening your PR:
+1. Notify your lead in the #request-review channel on Discord.
+2. Your lead will review your code as soon as they're able.
 
 --- 
-### How and when your work gets merged into main
+### Merging into Main
 
-After you lead reviews your work they will ping you saying the review was in. They will either have left comments on your pull request for you to fix and then request another review, or they will have approved your pull request. Once they approved you request you update your branch to be up to date with main in needed, or if your branch is already up to date you will click merge into main. 
+Once your lead has reviewed your work, they’ll notify you:
+- If changes are requested, address the comments and re-request a review.
+- If your PR is approved:
+  1. Rebase your branch onto the latest main (if needed).
+  2. Merge your branch into main.
+
+Congratulations! Your work is now part of the project.
 
 ---
