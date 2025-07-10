@@ -8,6 +8,7 @@
 
 ### Description
 This level is supposed to be the beginning of the game, where the player finds themself in an underground dungeon, as if awaiting execution. Plenty of cells, cages, and torture devices everywhere. The player should feel threatened in this area, and not want to stick around for too long. Blood splatters show evidence of devices being used in the past.
+
 ---
 
 ## Variants
