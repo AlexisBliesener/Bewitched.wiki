@@ -8,6 +8,7 @@
 
 ### Description
 The final level, this place should feel exciting. Science experiments and occult evidence suggest tinkering in matters that should not be, such as changing and harnessing eldritch horrors. A mix of laboratory equipment and ritualistic devices and artifacts shows this dual inhabitance. There is likely to also be a final event room with an extremely large summoning circle, where we will have a final enemy rush, with potentially a boss enemy.
+
 ---
 
 ## Variants
