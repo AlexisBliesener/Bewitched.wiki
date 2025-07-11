@@ -1,3 +1,6 @@
+## Templates
+[Meetings Notes](Meeting-Notes-Template)
+
 ## July Planning
 
 - **Planning Meeting #2 7/7/25:** [Slides](https://www.canva.com/design/DAGse416X88/b5HcY5lWYrMZ0HBdVeBw1g/edit?utm_content=DAGse416X88&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
