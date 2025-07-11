@@ -54,7 +54,6 @@
 - [ ] Create code style doc
 - [ ] Get access to bewitched itch to update weekly
 - [ ] Send out form to collect schedules and hours of work (must be at least what is expected of 3 credits)
-- [ ] Create on boarding requirements for each discipline/person
 - [ ] Announce large game changed end of July
 - [ ] Set up team bonding right before the semester begins
 - [ ] Establish working norms
