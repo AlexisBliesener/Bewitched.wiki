@@ -52,6 +52,7 @@ Define and maintain the game's visual style.
 - Create time estimates for art tasks.  
 - Create and maintain visual development materials such as:  
   - Mood boards  
-  - Style guides / art bibles  
+  - Color palletes
+  - etc.
 - Ensure art assets meet technical requirements (e.g., LODs).  
 - Maintain consistent visual language throughout the game by providing critique and feedback to the art team.  
