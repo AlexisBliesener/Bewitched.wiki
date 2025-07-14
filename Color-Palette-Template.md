@@ -13,7 +13,7 @@
 |-------|----------|-------|
 | ![#171611](https://img.shields.io/badge/--171611?style=flat-square&label=&logoColor=white&color=171611) | `#171611` | |
 | ![#171212](https://img.shields.io/badge/--171212?style=flat-square&label=&logoColor=white&color=171212) | `#171212` | |
-| ![#1A1A19](https://img.shields.io/badge/--1A1A19?style=flat-square&label=&logoColor=white&color=1A1A19) | `#1A1A19` | |
+| ![#212121](https://img.shields.io/badge/--212121?style=flat-square&label=&logoColor=white&color=212121) | `#212121` | |
 
 
 ## Secondary Colors
