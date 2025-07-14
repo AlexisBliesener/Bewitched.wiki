@@ -1,9 +1,9 @@
-# Color Palette: [Palette Name]
+# Color Palette: Lowest Level: Prison
 
 ## Overview
-- **Purpose**:
-- **Mood**: 
-- **Inspiration**: 
+- **Purpose**: Color palette for the first level of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom.
+- **Mood**: Dark, Oppressive, Cold, Forgotten
+- **Inspiration**: Torture chambers, 
 
 ---
 
