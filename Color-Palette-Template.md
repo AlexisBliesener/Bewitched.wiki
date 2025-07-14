@@ -50,8 +50,8 @@
 
 | Color | Hex Code | Usage |
 |-------|----------|-------|
-| ![#221B1E](https://img.shields.io/badge/--221B1E?style=flat-square&label=&logoColor=white&color=221B1E) | `#221B1E` | |
-| ![#B3802E](https://img.shields.io/badge/--B3802E?style=flat-square&label=&logoColor=white&color=B3802E) | `#B3802E` | |
+| ![#1B182F](https://img.shields.io/badge/--1B182F?style=flat-square&label=&logoColor=white&color=1B182F) | `#1B182F` | |
+| ![#1F1A0A](https://img.shields.io/badge/--1F1A0A?style=flat-square&label=&logoColor=white&color=1F1A0A) | `#1F1A0A` | |
 | ![#281C2B](https://img.shields.io/badge/--281C2B?style=flat-square&label=&logoColor=white&color=281C2B) | `#281C2B` | |
 
 
