@@ -108,7 +108,7 @@
 
 | Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
 |--|--|--|--|--|--|--|
-| `GameLoopDesign.md`  | Design Doc    | Core gameplay loop documentation   | `/Docs/Design/GameLoop.md`      | Designer 1  | [ClickUp Doc #Design01](https://...) | Needs team review        |
-|                      |               |                                    |                                 |             |                                  |                          |
+|  |  |  |  |  |  |  |
+
 
 ---
