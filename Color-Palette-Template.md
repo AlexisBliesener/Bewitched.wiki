@@ -75,7 +75,7 @@
 |-------|----------|-------|
 | ![#362A3C](https://img.shields.io/badge/--362A3C?style=flat-square&label=&logoColor=white&color=362A3C) | `#362A3C` | |
 | ![#818881](https://img.shields.io/badge/--818881?style=flat-square&label=&logoColor=white&color=818881) | `#818881` | |
-| ![#26191A](https://img.shields.io/badge/--26191A?style=flat-square&label=&logoColor=white&color=202617) | `#26191A` | |
+| ![#26191A](https://img.shields.io/badge/--26191A?style=flat-square&label=&logoColor=white&color=26191A) | `#26191A` | |
 
 
 ## Secondary Colors
