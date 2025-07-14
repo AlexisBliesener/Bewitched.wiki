@@ -42,8 +42,8 @@
 | Color | Hex Code | Usage |
 |-------|----------|-------|
 | ![#282B23](https://img.shields.io/badge/--282B23?style=flat-square&label=&logoColor=white&color=282B23) | `#282B23` | |
-| ![#171214](https://img.shields.io/badge/--171214?style=flat-square&label=&logoColor=white&color=171214) | `#171214` | |
-| ![#1B2321](https://img.shields.io/badge/--1B2321?style=flat-square&label=&logoColor=white&color=1B2321) | `#1B2321` | |
+| ![#1F1A0A](https://img.shields.io/badge/--1F1A0A?style=flat-square&label=&logoColor=white&color=1F1A0A) | `#1F1A0A` | |
+| ![#202617](https://img.shields.io/badge/--202617?style=flat-square&label=&logoColor=white&color=202617) | `#202617` | |
 
 
 ## Secondary Colors
