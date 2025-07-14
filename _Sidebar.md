@@ -14,6 +14,7 @@
 
 ## Development
 - [[Git-Use]]
+- [[Code-Style]]
 
 ## Art
 - [[Color-Palettes]]
