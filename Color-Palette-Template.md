@@ -82,7 +82,7 @@
 
 | Color | Hex Code | Usage |
 |-------|----------|-------|
-| ![#1B182F](https://img.shields.io/badge/--1B182F?style=flat-square&label=&logoColor=white&color=1B182F) | `#1B182F` | |
-| ![#363522](https://img.shields.io/badge/--363522?style=flat-square&label=&logoColor=white&color=363522) | `#363522` | |
-| ![#502550](https://img.shields.io/badge/--502550?style=flat-square&label=&logoColor=white&color=502550) | `#502550` | |
+| ![#6D5E6D](https://img.shields.io/badge/--6D5E6D?style=flat-square&label=&logoColor=white&color=6D5E6D) | `#6D5E6D` | |
+| ![#901122](https://img.shields.io/badge/--901122?style=flat-square&label=&logoColor=white&color=901122) | `#901122` | |
+| ![#AAAFAD](https://img.shields.io/badge/--AAAFAD?style=flat-square&label=&logoColor=white&color=AAAFAD) | `#AAAFAD` | |
 
