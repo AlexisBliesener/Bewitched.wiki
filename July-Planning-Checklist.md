@@ -58,9 +58,9 @@
 - [ ] Set up team bonding right before the semester begins
 - [ ] Establish working norms
 - [ ] Establish playtesting norms
-- [ ] Establish note taking system
+- [x] Establish note taking system
 - [x] Define leadership responsibilities
-- [ ] Catalogue all art
+- [x] Catalogue all art
 - [x] Catalogue all audio
 - [ ] Catalogue all design
 - [x] Catalogue all programming
