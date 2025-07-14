@@ -51,7 +51,7 @@
 - [x] Create gameplay references doc
 - [x] Create log line
 - [x] Create Git use doc
-- [ ] Create code style doc
+- [x] Create code style doc
 - [ ] Get access to bewitched itch to update weekly
 - [ ] Send out form to collect schedules and hours of work (must be at least what is expected of 3 credits)
 - [ ] Announce large game changed end of July
