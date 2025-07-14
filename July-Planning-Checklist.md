@@ -1,7 +1,7 @@
 - [x] Create a discord
 - [ ] Expand discord with all needed channels
 - [x] Collect goal info
-- [ ] Collect info on how much everyone is willing to work in August
+- [x] Collect info on how much everyone is willing to work in August
 - [ ] Create pre-production plan for all disciplines 
 - [x] Move project to Github
 - [x] Set up GitHub wiki
