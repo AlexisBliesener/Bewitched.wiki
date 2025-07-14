@@ -1,7 +1,7 @@
 # Color Palette: Lowest Level: Prison
 
 ## Overview
-- **Purpose**: Color palette for the first level of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom.
+- **Purpose**: Color palette for the first level of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom. Those deemed too unnatural or of little use are kept down here, left in horrible conditions, monitored by unfeeling, ruthless guards. Inmates are often called to fight each other for the guard's amusement, those deemed with a unique quality taken up to the Ritual Chambers floors above. 
 - **Mood**: Dark, Oppressive, Cold, Forgotten
 - **Inspiration**: Torture chambers, Medieval Prisons
 
@@ -63,9 +63,9 @@
 # Color Palette: Ritual Chambers
 
 ## Overview
-- **Purpose**: Color palette for the second level, being located higher than the prisons. An expanse of winding mine tunnels and caves, dug out by interred prisoners, that seep into wild, sometimes overgrown natural caves. Entrances nearest to the main prison maintain semblance of its architecture, but the farther out, the more the regular caves peak through, with vines and roots weaving through into underground lakes.
-- **Mood**: Natural, Craggy, Unknown Darkness, Humid
-- **Inspiration**: Mineshafts, caves, Deeproot Depths (Elden Ring)
+- **Purpose**: Color palette for the third level, located above the mines. Utilizing precious metals mined from the caves below, rituals and experimentation are preformed on this floor. Unlike most of the other architecture before this, these halls have clean, cut stones to help in rituals, and incorporate maze like designs in the floor plan for channeling precise flow of magic through the medium of the walls. Rooms are sometimes solely dedicated to large magical circles for incantations, others for laboratory equipment for vials and alchemical materials, experimentation on metal, crystal, and even live subjects, monster and human alike. The glow of magical light illuminates the spaces in haunting blue tones.
+- **Mood**: Geometric, Precise, Unsettling, Mystical
+- **Inspiration**: Temple Halls, Creepy Laboratories 
 
 ---
 
