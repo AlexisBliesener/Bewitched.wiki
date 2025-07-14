@@ -24,13 +24,4 @@
 | ![#B3802E](https://img.shields.io/badge/--B3802E?style=flat-square&label=&logoColor=white&color=B3802E) | `#B3802E` | |
 | ![#281C2B](https://img.shields.io/badge/--281C2B?style=flat-square&label=&logoColor=white&color=281C2B) | `#281C2B` | |
 
----
-
-## Neutral Colors
-
-| Color | Hex Code | Usage |
-|-------|----------|-------|
-| ![#FF6B00](https://img.shields.io/badge/--FF6B00?style=flat-square&label=&logoColor=white&color=FF6B00) | `#FF6B00` | |
-| ![#242424](https://img.shields.io/badge/--242424?style=flat-square&label=&logoColor=white&color=242424) | `#242424` | |
-| ![#FCECDD](https://img.shields.io/badge/--FCECDD?style=flat-square&label=&logoColor=white&color=FCECDD) | `#FCECDD` | |
 
