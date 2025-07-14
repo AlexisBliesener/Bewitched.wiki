@@ -63,7 +63,7 @@
 # Color Palette: Ritual Chambers
 
 ## Overview
-- **Purpose**: Color palette for the third level, located above the mines. Utilizing precious metals mined from the caves below, rituals and experimentation are preformed on this floor. Unlike most of the other architecture before this, these halls have clean, cut stones to help in rituals, and incorporate maze like designs in the floor plan for channeling precise flow of magic through the medium of the walls. Rooms are sometimes solely dedicated to large magical circles for incantations, others for laboratory equipment for vials and alchemical materials, experimentation on metal, crystal, and even live subjects, monster and human alike. The glow of magical light illuminates the spaces in haunting blue tones.
+- **Purpose**: Color palette for the third level, located above the mines. Utilizing precious metals mined from the caves below, rituals and experimentation are preformed on this floor. Unlike most of the other architecture before this, these halls have clean, cut stones to help in rituals, and incorporate maze like designs in the floor plan for channeling precise flow of magic through the medium of the walls. Rooms are sometimes solely dedicated to large magical circles for incantations, others for laboratory equipment for vials and alchemical materials, experimentation on metal, crystal, and even live subjects, monster and human alike. The glow of magical light illuminates the spaces in haunting scarlet tones.
 - **Mood**: Geometric, Precise, Unsettling, Mystical
 - **Inspiration**: Temple Halls, Creepy Laboratories 
 
@@ -73,9 +73,9 @@
 
 | Color | Hex Code | Usage |
 |-------|----------|-------|
-| ![#282B23](https://img.shields.io/badge/--282B23?style=flat-square&label=&logoColor=white&color=282B23) | `#282B23` | |
-| ![#1F1A0A](https://img.shields.io/badge/--1F1A0A?style=flat-square&label=&logoColor=white&color=1F1A0A) | `#1F1A0A` | |
-| ![#202617](https://img.shields.io/badge/--202617?style=flat-square&label=&logoColor=white&color=202617) | `#202617` | |
+| ![#362A3C](https://img.shields.io/badge/--362A3C?style=flat-square&label=&logoColor=white&color=362A3C) | `#362A3C` | |
+| ![#818881](https://img.shields.io/badge/--818881?style=flat-square&label=&logoColor=white&color=818881) | `#818881` | |
+| ![#26191A](https://img.shields.io/badge/--26191A?style=flat-square&label=&logoColor=white&color=202617) | `#26191A` | |
 
 
 ## Secondary Colors
