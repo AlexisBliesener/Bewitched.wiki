@@ -12,7 +12,7 @@
 | Color | Hex Code | Usage |
 |-------|----------|-------|
 | ![#111713](https://img.shields.io/badge/--111713?style=flat-square&label=&logoColor=white&color=111713) | `#111713` | |
-| ![#242424](https://img.shields.io/badge/--242424?style=flat-square&label=&logoColor=white&color=242424) | `#242424` | |
+| ![#171214](https://img.shields.io/badge/--#171214?style=flat-square&label=&logoColor=white&color=#171214) | `#171214` | |
 | ![#FCECDD](https://img.shields.io/badge/--FCECDD?style=flat-square&label=&logoColor=white&color=FCECDD) | `#FCECDD` | |
 
 
