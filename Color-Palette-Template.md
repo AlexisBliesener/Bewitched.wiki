@@ -52,7 +52,7 @@
 |-------|----------|-------|
 | ![#1B182F](https://img.shields.io/badge/--1B182F?style=flat-square&label=&logoColor=white&color=1B182F) | `#1B182F` | |
 | ![#363522](https://img.shields.io/badge/--363522?style=flat-square&label=&logoColor=white&color=363522) | `#363522` | |
-| ![#281C2B](https://img.shields.io/badge/--281C2B?style=flat-square&label=&logoColor=white&color=281C2B) | `#281C2B` | |
+| ![#502550](https://img.shields.io/badge/--502550?style=flat-square&label=&logoColor=white&color=502550) | `#502550` | |
 
 
 
