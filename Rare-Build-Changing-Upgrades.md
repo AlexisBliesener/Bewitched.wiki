@@ -12,8 +12,12 @@ _What is the mechanic or system?_
 There will be 2–3 rare, build-changing upgrades that dramatically shift how a player approaches a run. These upgrades grant entirely new abilities or mechanics, effectively redefining the playstyle for the rest of the session.
 
 ideas:
-- players health always detorating even outside of possession, other big benifits to combat that
-- Exploding out of enemies
+- Base game play rewards players for hoping around in bodies
+- Exploding out of enemies, rewards players for staying in enemies, enemies explode when exited, explosions are bigger when the health is lower, in bodies longer to get more use out of them taking more health from them. +1 +1 +1
+- Exit a body and time will freeze for a second, allowing you to possess into another body before even having the chance to get hit +1 +1
+- Environmental effects, hands spawning from wall, punting enemies into wall deals more damage, WAY HIGHER EFFECT +1 +1
+- Possession is random no matter what enemy you possess +1
+- Rewind the body a few seconds, tracer from overwatch vibes +1
 
 ---
 
