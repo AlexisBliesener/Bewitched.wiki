@@ -33,8 +33,7 @@ Guide the game’s technical direction and ensure robust, maintainable code.
 Own and maintain the creative vision and core gameplay experience.
 
 **Responsibilities:**  
-- Review and guide all design-related and UX-related work.  
-- Review audio tasks.  
+- Review and guide all design-related and UX-related work.   
 - Take notes during meetings.  
 - Estimate design work.  
 - Ensure design documents are maintained and updated frequently.  
@@ -56,3 +55,18 @@ Define and maintain the game's visual style.
   - etc.
 - Ensure art assets meet technical requirements (e.g., LODs).  
 - Maintain consistent visual language throughout the game by providing critique and feedback to the art team.  
+
+---
+
+## Audio Lead
+**Primary Role:**
+Define and maintain the game's auditory style, ensuring that the soundscapes, and music enhance the gameplay experience.
+
+**Responsibilities:**
+- Create time estimates for all audio tasks.
+- Develop and maintain audio materials and documentation such as:
+  - Audio Design and Inspiration Docs: Create comprehensive documents that outline the auditory vision for the game. This includes references, sound style, and thematic elements that should inform every audio asset created (sound effects, environment sounds, music, etc.).
+  - Implementation Guides: Produce clear documentation for how specific sounds should be triggered, and used in-game. This ensures the dev team can effectively work audio.
+  - Sound Database: Maintain a well-organized database for all audio assets, ensuring that files are properly named, versioned, and stored for easy access and readability.
+- Work in tandem with other department leads to ensure that audio assets seamlessly fit within the game's assets and mechanics.
+- Establish and manage a feedback loop between design and audio to ensure that the audio aligns with and supports the overall design vision of the game.
