@@ -94,13 +94,17 @@
 ---
 
 ## Audio Assets
+For specifics such as event parameters and implementation notes, see Audio Hit List under Audio
 
-| Asset Name | Type | Description | File Path / Link | Owner | Related Card | Notes |
-|--|--|--|--|--|--|--|
-| Witch blink ability | SFX |  |  | Garrett |  |  |
-| Possession orb | SFX |  |  | Garrett |  |  |
-| Leaving a possessed body | SFX |  |  | Garrett |  |  |
-| Witch knockback ability | SFX |  |  | Garrett |  |  |
+| Asset Name | Type | Description | File Path/Reference Name | Owner | Notes |
+|--|--|--|--|--|--|
+| AudioManager (Script) | C# Script | Contains methods for easy playback of audio and mix adjustments during runtime | Audio /AudioManager.cs| Garrett | Needs an EventRefsSO Scriptable Object to function |
+| EventRefsSO (Script) |C# Script | Defines the EventRefsSO Scriptable Object | Audio /EventRefsSO.cs | Garrett | |
+| EventRefSheet | Scriptable Object | Scriptable Object that contains references to FMOD events in serialized dictionaries |Audio /EventRefSheet| Garrett | Don't edit this unless you're Garrett |
+| Witch blink ability | SFX | Audio event for the witch's teleport | "Blink" | Garrett |  |
+| Possession orb | SFX | Audio event comprised of the firing and impact of the possession orb | "PossessionOrb" | Garrett | References "CreepyBreathing" event |
+| Leaving a possessed body | SFX | Audio event for exiting a possessed body | "LeaveBody" | Garrett |  |
+| Witch knockback ability | SFX | audio event for the witch's push ability | "WitchPush" | Garrett |  |
 
 ---
 
