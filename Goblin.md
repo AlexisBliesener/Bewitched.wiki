@@ -39,13 +39,13 @@
 
 ## Abilities & Attacks
 
-### Stab
+### Primary : Stab
 - **Type**: short range point attack
 - **Description**:  
 
-### group up
-- **Type**: combo close range area move between 2 or more goblins
-- **Description**:  
+### Secondary : Spin
+- **Type**: Close range area
+- **Description**: Can group
 
 ---
 
