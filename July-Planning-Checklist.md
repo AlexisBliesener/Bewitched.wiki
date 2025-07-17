@@ -20,9 +20,9 @@
   - [ ] Enemy 6
   - [ ] Boss
 - [ ] Make color palettes
-  - [ ] Level 1
-  - [ ] Level 2
-  - [ ] Level 3
+  - [x] Level 1
+  - [x] Level 2
+  - [x] Level 3
   - [ ] UI
 - [ ] Create 3D model optimization expectations doc
 - [x] Solidify level theme
@@ -62,9 +62,10 @@
 - [x] Define leadership responsibilities
 - [x] Catalogue all art
 - [x] Catalogue all audio
-- [ ] Catalogue all design
+- [x] Catalogue all design
+  - Note none for now
 - [x] Catalogue all programming
 - [ ] Create system design (dev sense) template
-- [ ] Decide on number of enemies
+- [x] Decide on number of enemies
 - [ ] Decide on number of in game upgrades
 - [ ] Decide on rare build changing upgrades
