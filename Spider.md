@@ -3,8 +3,8 @@
 ## Overview
 
 - **Name**: Spider
-- **Type**: 
-- **Stage Range**: 
+- **Type**: Control
+- **Stage Range**: 1, 2
 - **Threat Level**:   
 - **Biome**:  
 - **Role**:  
@@ -39,12 +39,12 @@
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
+### Primary : Bite
+- **Type**: Short range point
 - **Description**:  
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
+### Secondary : Web
+- **Type**: Hazard area fill
 - **Description**:  
 
 ---
