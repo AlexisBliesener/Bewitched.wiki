@@ -1,9 +1,9 @@
-# [Enemy Name]
+# Spider
 
 ## Overview
 
-- **Name**:  
-- **Type**:  
+- **Name**: Spider
+- **Type**: 
 - **Stage Range**: 
 - **Threat Level**:   
 - **Biome**:  
@@ -18,8 +18,8 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground / Airborne / Teleport  
-- Speed: 
+- Ground 
+- Speed: Fast
 - Pathfinding: 
 
 ---
@@ -28,12 +28,12 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
-| Attack Cooldown | 2.5s           | Time between attacks      |
-| Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Health        |  |  |
+| Damage        |  |  |
+| Armor         |  |  |
+| Attack Cooldown |  |  |
+| Range         |  |  |
+| Speed         |  |  |
 
 ---
 
@@ -51,5 +51,5 @@
 
 ## Death Behavior
 
-- **Death Effect**: (e.g., Explodes, leaves hazard, summons minions)  
+- **Death Effect**: 
 - **Item Drop Chance**: 
