@@ -2,22 +2,36 @@
 
 ## Level 1, Prison:
 - [Guard](Guard)
+  - long range
 - [Goblin](Goblin)
+  - short range
 - [Ogre](Orge) (event)
+  - mid range
 - [Bandit](Bandit) yellow light
+  - mid range
 - [Spider](Spider)
+  - control 
 
 ## Level 2, Mines:
 - [Ogre](Ogre)
+  - mid range
 - [Goblin](Goblin)
+  - short range
 - [Dryad](Dryad) yellow light
+  - long range
 - [Spider](Spider) (event)
+  - control 
 - [Serpent](Serpent)
+  - mid range
 
 ## Level 3, Ritual Chambers:
 - [Goblin](Goblin)
+  - short range
 - [Serpent](Serpent)
+  - mid range
 - [Mage](Mage)
+  - long range
 - [Slime](Slime) yellow light
+  - control
 - [Chimera](Chimera) (final boss, event) yellow light highest priority
 
