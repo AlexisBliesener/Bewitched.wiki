@@ -1,10 +1,10 @@
-# [Enemy Name]
+# Mage
 
 ## Overview
 
-- **Name**:  
-- **Type**:  
-- **Stage Range**: 
+- **Name**: Mage
+- **Type**: Long range
+- **Stage Range**: 3
 - **Threat Level**:   
 - **Biome**:  
 - **Role**:  
@@ -18,7 +18,7 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground / Airborne / Teleport  
+- Teleport, not movement, hovering, teleports away from player, large attack build up makes it vulnerable
 - Speed: 
 - Pathfinding: 
 
@@ -28,23 +28,23 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
-| Attack Cooldown | 2.5s           | Time between attacks      |
-| Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Health        |  |  |
+| Damage        |  |  |
+| Armor         |  |  |
+| Attack Cooldown |  |  |
+| Range         |  |  |
+| Speed         |  |  |
 
 ---
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
+### Primary : Elemental projectile
+- **Type**: Long range, projectile
 - **Description**:  
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
+### Secondary : Elemental shards
+- **Type**: Area, projectiles
 - **Description**:  
 
 ---
