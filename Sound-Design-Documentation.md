@@ -26,6 +26,12 @@ This document serves to give a look at the main thought process and inspiration 
 
 
 ## Music
+**Emotional Goal:** 
+- Unsettling 
+- Sinister
+- High-Energy during combat or the entire track 
+- Tense
+
 **Instrumentation**
 - The music for Bewitched will predominantly use acoustic instruments found in Western Classical Music. It is quite common for soundtracks of fantasy games to use orchestral instruments and it also happens to be my preferred style for writing music.
 - Choir will be heavily featured to further drive home the significance of the human voice in the sound design of Bewitched.
