@@ -4,7 +4,7 @@
 
 - **Name**: Serpent
 - **Type**: Mid range
-- **Stage Range**: Level 2 and 3
+- **Stage Range**: 2, 3
 - **Threat Level**:   
 - **Biome**:
 - **Role**:  
@@ -39,11 +39,11 @@
 
 ## Abilities & Attacks
 
-### Bite
+### Primary : Bite
 - **Type**: Short range, spot
 - **Description**:  
 
-### Coil
+### Secondary : Coil
 - **Type**: Mid range, area
 - **Description**:  
 
