@@ -5,7 +5,7 @@
   - long range
 - [Goblin](Goblin)
   - short range
-- [Ogre](Orge) (event)
+- [Ogre](Ogre) (event)
   - mid range
 - [Bandit](Bandit) yellow light
   - mid range
