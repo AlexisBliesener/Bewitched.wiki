@@ -1,9 +1,9 @@
-# [Enemy Name]
+# Ogre
 
 ## Overview
 
-- **Name**:  
-- **Type**:  
+- **Name**: Ogre
+- **Type**: 
 - **Stage Range**: 
 - **Threat Level**:   
 - **Biome**:  
