@@ -18,7 +18,7 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground  
+- Ground, heavily and slow, wind up into everything, screen shake
 - Speed: 
 - Pathfinding: 
 
