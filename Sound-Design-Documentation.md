@@ -19,4 +19,25 @@ This document serves to give a look at the main thought process and inspiration 
    - One of my main focuses in designing audio for this game is making sure there are recurring elements in related sound effects. This not only helps the player make associations between related changes in-game but also further bolsters the game's style and identity.
    - For example, I plan to have many magical abilities in the game make heavy use of the human voice in different interesting ways. The Witch's possession sound effects as well as her blink feature processed vocal samples.
 
-(still a work in progress)
+**Inspirations:**
+- **Hollow Knight** for its immersive yet realistic sound design as well as its extremely lush background ambience.
+- **Dead Cells:** for its usage of the human voice in some sound effects like the scroll pickup. 
+- **Darkest Dungeon:** for its eerie sound design, notably when out of combat.
+
+
+## Music
+**Instrumentation**
+- The music for Bewitched will predominantly use acoustic instruments found in Western Classical Music. It is quite common for soundtracks of fantasy games to use orchestral instruments and it also happens to be my preferred style for writing music.
+- Choir will be heavily featured to further drive home the significance of the human voice in the sound design of Bewitched.
+- Most tracks will also prominently feature percussion to create a sense of intensity in the music. 
+
+**Compositional Style**
+- **Slow-Building Tension:** My goal for each track is to have a persisting feeling of tension that either builds slowly to a climax or constantly persists for the entire track. This is to make the player feel on-edge and giving each level a sense of danger. 
+- **Discordant Drones:** Certain tracks will have underlying drones holding dissonant intervals. This creates a sense of unease for the listener which reinforces the hostility of the player's surroundings.
+- **Strong Rhythmic Pulse:** Each track should have a strong rhythm created by percussion instruments or other ostenato lines. Some tracks may have a strong rhythmic pulse for its entirety, and some might transition between heavy percussion and more loose, ambient sections.
+
+**Inspirations (currently mostly for tracks I have planned but not started)**
+- The music of Steve Reich, particularly Drumming and Eight Lines
+- The music of Elden Ring, particularly Great Underground Rivers for its use of dissonance
+- Lux Aeterna by Gyorgi Ligeti
+- The OST of Hellish Quart for its percussion 
