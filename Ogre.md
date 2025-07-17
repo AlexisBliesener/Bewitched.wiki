@@ -3,8 +3,8 @@
 ## Overview
 
 - **Name**: Ogre
-- **Type**: 
-- **Stage Range**: 
+- **Type**: Mid range
+- **Stage Range**: 1, 2
 - **Threat Level**:   
 - **Biome**:  
 - **Role**:  
@@ -18,7 +18,7 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground / Airborne / Teleport  
+- Ground  
 - Speed: 
 - Pathfinding: 
 
@@ -28,23 +28,23 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
-| Attack Cooldown | 2.5s           | Time between attacks      |
-| Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Health        |  |  |
+| Damage        |  |  |
+| Armor         |  |  |
+| Attack Cooldown |  |  |
+| Range         |  |  |
+| Speed         |  |  |
 
 ---
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
+### Primary : Club
+- **Type**: short range cone
 - **Description**:  
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
+### Secondary : Throw
+- **Type**: long range projectile
 - **Description**:  
 
 ---
