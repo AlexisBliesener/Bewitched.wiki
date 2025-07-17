@@ -18,7 +18,7 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground
+- Ground, normal walk
 - Speed: 
 - Pathfinding: 
 
