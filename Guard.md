@@ -39,13 +39,13 @@
 
 ## Abilities & Attacks
 
-### Block
-- **Type**: close range defense 
-- **Description**:  
-
-### Spear throw
+### Primary : Spear throw
 - **Type**: long range projectile attack
 - **Description**:  
+
+### Secondary : Block
+- **Type**: close range defense 
+- **Description**:   
 
 ---
 
