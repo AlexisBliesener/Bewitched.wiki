@@ -3,8 +3,8 @@
 ## Overview
 
 - **Name**: Guard
-- **Type**:  
-- **Stage Range**: 
+- **Type**: Long range
+- **Stage Range**: Level 1
 - **Threat Level**:   
 - **Biome**:  
 - **Role**:  
@@ -15,10 +15,10 @@
 
 ### Core Behavior
 - **Aggression Type**:  
-- **Attack Pattern**:  
+- **Attack Pattern**: Block if close, retreat to attack
 
 ### Movement
-- Ground / Airborne / Teleport  
+- Ground
 - Speed: 
 - Pathfinding: 
 
@@ -28,23 +28,23 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
-| Attack Cooldown | 2.5s           | Time between attacks      |
-| Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Health        |  |  |
+| Damage        |  |  |
+| Armor         |  |  |
+| Attack Cooldown |  |  |
+| Range         |  |  |
+| Speed         |  |  |
 
 ---
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
+### Block
+- **Type**: close range defense 
 - **Description**:  
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
+### Spear throw
+- **Type**: long range projectile attack
 - **Description**:  
 
 ---
