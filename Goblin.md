@@ -18,7 +18,7 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground, normal walk
+- Ground, fast and evasive, rolling for sharp turns and maneuvers 
 - Speed: 
 - Pathfinding: 
 
