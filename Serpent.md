@@ -1,12 +1,12 @@
-# [Enemy Name]
+# Serpent
 
 ## Overview
 
-- **Name**:  
-- **Type**:  
-- **Stage Range**: 
+- **Name**: Serpent
+- **Type**: Mid range
+- **Stage Range**: Level 2 and 3
 - **Threat Level**:   
-- **Biome**:  
+- **Biome**:
 - **Role**:  
 
 ---
@@ -18,8 +18,8 @@
 - **Attack Pattern**:  
 
 ### Movement
-- Ground / Airborne / Teleport  
-- Speed: 
+- Ground 
+- Speed: Medium
 - Pathfinding: 
 
 ---
@@ -28,23 +28,23 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
-| Attack Cooldown | 2.5s           | Time between attacks      |
-| Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Health        |  |  |
+| Damage        |  |  |
+| Armor         |  |  |
+| Attack Cooldown |  |  |
+| Range         |  | Mid range |
+| Speed         |  |  |
 
 ---
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
+### Bite
+- **Type**: Short range, spot
 - **Description**:  
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
+### Coil
+- **Type**: Mid range, area
 - **Description**:  
 
 ---
