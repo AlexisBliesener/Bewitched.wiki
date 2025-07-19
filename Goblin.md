@@ -52,4 +52,4 @@
 ## Death Behavior
 
 - **Death Effect**: Drops a puff of green smoke
-- **Item Drop Chance**: 
+- **Upgrade Drop Chance**: 
