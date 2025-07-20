@@ -1,5 +1,5 @@
 - [x] Create a discord
-- [ ] Expand discord with all needed channels
+- [x] Expand discord with all needed channels
 - [x] Collect goal info
 - [x] Collect info on how much everyone is willing to work in August
 - [ ] Create pre-production plan for all disciplines 
