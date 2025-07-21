@@ -17,7 +17,7 @@ After FMOD adds .bank files into the FMODAssets folder, you can start creating a
 
    - To start or stop an event instance, use the FMOD.Studio.EventInstance.start() and stop() methods respectively.
 
-   - Events need to be "released" in order for them to be destroyed after they're done playing. This can be done through the FMOD.Studio.EventInstance.release() method but it's automatically done in all AudioManager methods.
+   - Events need to be "released" in order for them to be destroyed after they're done playing. This can be done through the FMOD.Studio.EventInstance.release() method but it's automatically done in most AudioManager methods.
 
 - You can change an event's FMOD parameters through EventInstance.setParameterByName(). See Audio-Hit-List in the wiki to see the params of every event and what they do.
 
