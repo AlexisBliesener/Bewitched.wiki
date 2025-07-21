@@ -12,7 +12,7 @@
 - [Spider](Spider)
   - control 
 
-## Level 2, Mines:
+## Level 2, Caverns:
 - [Ogre](Ogre)
   - mid range
 - [Goblin](Goblin)
