@@ -7,4 +7,4 @@
 [Caverns](Level-2-Color-Palette)
 
 ## Level 3
-[Ritual Chamber](Level-3-Color-Palette)
+[Ritual Chambers](Level-3-Color-Palette)
