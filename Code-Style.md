@@ -8,7 +8,6 @@
    - [1.3 Common Design Patterns](#13-common-design-patterns)
 2. [Code Style](#2-code-style)
    - [2.1 Naming Conventions](#21-naming-conventions)
-   - [2.2 Folder & File Organization](#22-folder--file-organization)
 3. [Commenting & Documentation](#3-commenting--documentation)
    - [3.1 Inline Comments](#31-comments)
    - [3.2 XML Documentation](#32-xml-documentation)
@@ -18,7 +17,7 @@
    - [4.2 Test Coverage Goals](#42-test-coverage-goals)
 5. [JSON Data Handling](#5-json-data-handling)
    - [5.1 Serialization/Deserialization](#51-serializationdeserialization)
-   - [5.2 Schema Management](#52-schema-management)
+   - [5.2 JSON Management](#52-JSON-management)
 6. [Scene, Prefab, and Asset Management](#6-scene,-prefab,-and-asset-management)
 7. [Input Handling](#7-Input-Handling)
 8. [Performance & Optimization](#8-Performance-&-Optimization)
@@ -29,13 +28,12 @@
 
 ### 1.1 MVVM in Unity
 
-- **Model**: Game data and business logic.
-- **ViewModel**: Middle layer (non-MonoBehaviour); handles logic and communicates with View.
-- **View**: MonoBehaviour scripts/UI components. No business logic.
+- **Model**: Game data.
+- **ViewModel**: Middle layer (non-MonoBehaviour); handles logic of parsing data and communicates with View.
+- **View**: MonoBehaviour scripts/UI components.
 
 **Tips**:
 - Views only observe and interact via ViewModels.
-- Use events or UniRx for change notification.
 - Minimize coupling between View and Model.
 
 ---
@@ -83,12 +81,6 @@ We actively incorporate **common design patterns** during design time to improve
 
 ---
 
-### 2.2 Folder & File Organization
-
-Organize code and assets by **feature**, not by type. This improves project scalability, navigation, and modularity.
-
----
-
 ## 3. Commenting & Documentation
 
 ### 3.1 Comments
@@ -98,27 +90,21 @@ Organize code and assets by **feature**, not by type. This improves project scal
 - Use comments to explain *why* something is done, not just *what* is done.
 
 #### Variable Tooltips
-
 - Provide descriptive tooltips or summary comments for every variable, especially public fields or serialized private fields exposed in the Inspector.
 
-
 ### 3.2 XML Documentation
-
-- Use triple-slash comments `///` to document **public methods, classes, properties, and interfaces**.
-- Provide clear summaries describing the purpose and behavior of the member.
+- Use triple-slash comments `///` to document **methods, classes, properties, and interfaces**.
+- Provide clear summaries describing the purpose and behavior.
 - Include descriptions for method parameters, return values, exceptions thrown, and any important remarks or usage notes.
 
 ### 3.3 External Documentation
-
 - Maintain **system design documents** for major systems and features to provide high-level overviews and architectural decisions.
 - These docs should include:
-
   - System responsibilities and boundaries  
   - Key workflows and data flow diagrams  
   - Design rationale and chosen patterns  
   - Integration points with other systems  
   - Known limitations or future improvement areas  
-
 - Store design docs in the wiki system design docs section.
 - Keep documentation up to date alongside code changes to ensure accuracy and usefulness.
 
@@ -127,15 +113,10 @@ Organize code and assets by **feature**, not by type. This improves project scal
 - Use the **Unity Test Framework** (which is NUnit-compatible) for writing and running unit tests.
 - Organize tests under the `/Assets/Tests/` directory within your Unity project to keep them separate from production code.
 - Write clear, focused test cases that verify one behavior or scenario per test method.
-- Use meaningful test names that describe the expected behavior, e.g., `PlayerHealth_ReducesOnDamage`.
+- Use meaningful test names that describe the expected behavior
 
 ### 4.2 Test Coverage Goals
 - Aim to have **unit tests covering every function**
-- Prioritize testing of:
-  - **ViewModels**: since they contain core presentation and interaction logic.
-  - **Game systems**: such as health, inventory, AI, and progression.
-  - **Services**: including data management, networking, and audio.
-- Use mocking frameworks like **Moq** or **NSubstitute** to isolate dependencies and test components in isolation.
 - Focus on testing behavior and edge cases rather than implementation details.
 - Strive for a minimum of **80% coverage** on non-UI logic to ensure robustness.
 - Continuously run tests in CI pipelines to catch regressions early.
@@ -145,11 +126,9 @@ Organize code and assets by **feature**, not by type. This improves project scal
 - Use **Unity's JsonUtility** 
 - Ensure to handle errors during serialization/deserialization to avoid runtime crashes.
 
-### 5.2 Schema Management
-
-- Store all JSON schema files and related validation resources in the `/Assets/Schemas/` directory to keep them organized and easily accessible.
-- Include a **version field** in every JSON data object to track schema evolution.
-- Perform schema validation at load time when feasible to ensure data integrity and catch malformed or outdated data early.
+### 5.2 JSON Management
+- Store all JSON files and related validation resources in the `/Assets/JSON/` directory to keep them organized and easily accessible.
+- Include a **version field** in every JSON data object to track evolution.
 - Use validation results to provide meaningful error messages or fallback behavior, improving robustness.
 
 ## 6. Scene, Prefab, and Asset Management
@@ -160,14 +139,11 @@ Organize code and assets by **feature**, not by type. This improves project scal
 - Keep scene hierarchy organized using empty "section" GameObjects (e.g., `== UI ==`, `== Environment ==`).
 
 ## 7. Input Handling
-
 - Use Unity's **Input System Package** for flexibility across platforms.
-- Abstract input behind a service or manager (`IInputService`) for testability.
+- Abstract input behind a service or manager.
 - Use input action maps by context (e.g., `Gameplay`, `UI`, `Menu`).
-- Avoid querying `Input.GetKey` directly in gameplay scripts, use event-based input instead.
 
 ## 8. Performance & Optimization
-
 - Pool objects that are created/destroyed frequently (bullets, VFX).
 - Avoid `FindObjectOfType`, `GetComponentInChildren`, or `Resources.Load` in Update/loops.
 - Minimize per-frame allocations to reduce GC.
