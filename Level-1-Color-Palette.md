@@ -1,7 +1,7 @@
 # Color Palette: Lowest Level: Prison
 
 ## Overview
-- **Purpose**: Color palette for the first level of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom. Those deemed too unnatural or of little use are kept down here, left in horrible conditions, monitored by unfeeling, ruthless guards. Inmates are often called to fight each other for the guard's amusement, those deemed with a unique quality taken up to the Ritual Chambers floors above. 
+- **Purpose**: Color palette for the first level of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom. Those deemed too unnatural or of little use are kept down here, left in horrible conditions, monitored by unfeeling, ruthless guards. Inmates are often called to fight each other for the guard's amusement, those deemed with a unique quality taken up to the Ritual Chambers floors above. The player finds themself in an underground dungeon, as if awaiting execution. Plenty of cells, cages, and torture devices everywhere. The player should feel threatened in this area, and not want to stick around for too long. Blood splatters show evidence of devices being used in the past.
 - **Mood**: Dark, Oppressive, Cold, Forgotten
 - **Inspiration**: Torture chambers, Medieval Prisons
 
