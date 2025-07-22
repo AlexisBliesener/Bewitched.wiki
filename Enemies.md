@@ -2,7 +2,7 @@
 
 ## Level 1, Prison:
 - [Guard](Guard)
-  - long range
+  - mid range
 - [Goblin](Goblin)
   - short range
 - [Ogre](Ogre) (event)
