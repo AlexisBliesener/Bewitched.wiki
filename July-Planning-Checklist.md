@@ -65,7 +65,7 @@
 - [x] Catalogue all design
   - Note none for now
 - [x] Catalogue all programming
-- [ ] Create system design (dev sense) template
+- [x] Create system design (dev sense) template
 - [x] Decide on number of enemies
 - [ ] Decide on number of in game upgrades
 - [ ] Decide on rare build changing upgrades
