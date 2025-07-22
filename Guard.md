@@ -45,7 +45,8 @@
 
 ### Secondary: Block
 - **Type**: Close range defense  
-- **Description**: Raises shield to block incoming attacks when an enemy is within melee range. Reduces damage taken from the front.
+- **Description**: Raises shield to block incoming attacks when an enemy is within melee range. Reduces damage taken from the front. 
+  - Yellow light: Sheild slam to push player away so the player is in a distance. 
 
 ---
 
