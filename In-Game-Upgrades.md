@@ -58,3 +58,13 @@ _How do we know it’s working?_
 - Salvage mechanic feels like a fair trade-off, not a punishment.
 
 ---
+
+### Designed Upgrades:
+
+<img width="1961" height="1012" alt="image" src="https://github.com/user-attachments/assets/cd12d6b6-32bf-4c77-9917-631acd9f41f0" />
+
+<img width="1972" height="716" alt="image" src="https://github.com/user-attachments/assets/4b369394-6102-4219-bca7-d99464a5ccae" />
+
+
+
+
