@@ -3,6 +3,8 @@
 
 ## July Planning
 
+- **Planning Meeting #4 7/22/25:** [Slides](https://www.canva.com/design/DAGt2Vgim40/N4SvBisbQrsR6Hrdf5NAkA/edit?utm_content=DAGt2Vgim40&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 - **Planning Meeting #3 7/14/25:** [Slides](https://www.canva.com/design/DAGtJCVj49U/1xSb7LOtRhrbF267bh62Mw/edit?utm_content=DAGtJCVj49U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 - **Planning Meeting #2 7/7/25:** [Slides](https://www.canva.com/design/DAGse416X88/b5HcY5lWYrMZ0HBdVeBw1g/edit?utm_content=DAGse416X88&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
