@@ -25,6 +25,8 @@
   - mid range
 
 ## Level 3, Ritual Chambers:
+- [Guard](Guard)
+  - mid range
 - [Goblin](Goblin)
   - short range
 - [Serpent](Serpent)
