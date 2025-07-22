@@ -39,9 +39,9 @@
 
 ## Abilities & Attacks
 
-### Primary: Spear Throw
-- **Type**: Long range projectile attack  
-- **Description**: The Guard throws a steel-tipped spear in a arc. Can hit players from afar and forces ranged engagement.
+### Primary: Spear Thrust
+- **Type**: Mid range projectile attack  
+- **Description**: The Guard thrusts a steel-tipped spear forward.
 
 ### Secondary: Block
 - **Type**: Close range defense  
