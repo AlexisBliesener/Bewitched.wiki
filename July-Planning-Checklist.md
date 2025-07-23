@@ -24,7 +24,6 @@
   - [x] Level 2
   - [x] Level 3
   - [ ] UI
-- [ ] Create 3D model optimization expectations doc
 - [x] Solidify level theme
 - [x] Solidify amount of levels and variations
 - [x] Solidify meta progression
@@ -67,5 +66,5 @@
 - [x] Catalogue all programming
 - [x] Create system design (dev sense) template
 - [x] Decide on number of enemies
-- [ ] Decide on number of in game upgrades
-- [ ] Decide on rare build changing upgrades
+- [x] Decide on number of in game upgrades
+- [x] Decide on rare build changing upgrades
