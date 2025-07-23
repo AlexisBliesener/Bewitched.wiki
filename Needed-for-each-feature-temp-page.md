@@ -1,4 +1,4 @@
-### Enemies
+## Enemies
 #### Programming
 - Movement
 - Primary attack
@@ -34,8 +34,9 @@
 - Attack design
 - Place in levels
 
+---
 
-### Level
+## Level
 #### Programming (Level systems feature)
 - Room system
 - Level variation system
@@ -65,7 +66,9 @@
 - Level variation 3
 - Placement of art (design or art task?)
 
-### Player
+--- 
+
+## Player
 
 #### Programming : Movement
 (x3 iterations)
@@ -103,7 +106,9 @@
 - Primary attack design
 - Possession design
 
-### In game upgrade
+---
+
+## In game upgrade
 #### Programming : Overall system
 - Pity system + drop system
 - Choice options and applying
@@ -123,7 +128,9 @@
 - Upgrade design
 - Balancing (x3)
 
-### Rare upgrade
+---
+
+## Rare upgrade
 #### Programming
 - Additional system
 
@@ -140,7 +147,58 @@
 - Upgrade design
 - Stats (x3)
 
+---
 
+## Main Menu
+#### Programming
+- UI
+
+#### Art
+- Title
+- Background
+- Buttons
+
+#### Audio
+- track
+- button click SFX
+
+#### Design
+- Wire frame
+
+---
+
+## HUD
+#### Programming
+- Upgrades
+- Health
+- Cooldowns
+
+#### Art
+- Health bar
+- Cooldowns
+
+#### Audio
+
+#### Design
+- Wire frame
+
+---
+## Pause Menu
+#### Programming
+- UI
+
+#### Art
+- Background
+- Buttons
+
+#### Audio
+- button click SFX
+- Dampen track
+
+#### Design
+- Wire frame
+
+---
 
 
 
