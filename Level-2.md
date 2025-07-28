@@ -2,7 +2,7 @@
 
 ## Overview
 
-- **Level Name**: Cavern
+- **Level Name**: Caverns
 - **Stage Number**: 2
 - **Estimated Time to Clear**:  
 
