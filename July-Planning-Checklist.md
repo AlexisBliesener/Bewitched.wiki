@@ -12,13 +12,8 @@
   - [ ] Level 2
   - [ ] Level 3
   - [ ] UI
-  - [ ] Enemy 1
-  - [ ] Enemy 2
-  - [ ] Enemy 3
-  - [ ] Enemy 4
-  - [ ] Enemy 5
-  - [ ] Enemy 6
-  - [ ] Boss
+  - [x] Enemies
+  - [x] Boss
 - [ ] Make color palettes
   - [x] Level 1
   - [x] Level 2
@@ -54,7 +49,7 @@
 - [ ] Get access to bewitched itch to update weekly
 - [ ] Send out form to collect schedules and hours of work (must be at least what is expected of 3 credits)
 - [ ] Announce large game changed end of July
-- [ ] Set up team bonding right before the semester begins
+- [x] Set up team bonding right before the semester begins
 - [ ] Establish working norms
 - [ ] Establish playtesting norms
 - [x] Establish note taking system
