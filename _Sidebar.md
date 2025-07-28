@@ -3,6 +3,7 @@
 - [[Finished-Asset-Catalog]]
 - [[July-Planning-Checklist]]
 - [[Meeting-Materials]]
+- [[Capacity]]
 
 ## Design
 - [[Design-Pillars]]
