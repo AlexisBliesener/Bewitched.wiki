@@ -130,10 +130,12 @@
 
 #### Art
 - UI icons                 Priority: 1
+
+#### Art General
 - On ground upgrade model  Priority: 3
 - VFX                      Priority: 3
 
-#### Audio
+#### Audio General
 - Drop SFX        Priority: 1
 - Select SFX      Priority: 3
 - UI opening SFX  Priority: 3
