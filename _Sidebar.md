@@ -1,7 +1,6 @@
 ## Production
 - [[Leadership-Roles]]
 - [[Finished-Asset-Catalog]]
-- [[July-Planning-Checklist]]
 - [[Meeting-Materials]]
 - [[Capacity]]
 
