@@ -11,6 +11,7 @@
 ### Programming
 - Everything in the design section
 - Everything in the development section
+- [Understanding FMOD](Implementation-Guide)
 ### Design
 - Everything in the design section
 - [Git use](Git-Use)
