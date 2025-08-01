@@ -55,7 +55,8 @@ The final level, this place should feel exciting. Science experiments and occult
 
 ### Visual Theme
 
-- **Biome Inspiration**: Underground, mystic, labyrinth, scientific in a mad scientist kind of way, clean, sharp (link mood board here)
+- **Biome Inspiration**: Underground, mystic, labyrinth, scientific in a mad scientist kind of way, clean, sharp
+  - [Mood Board](Mood-Board)
 - **Color Palette**: [Level 3 Color Palette](Level-3-Color-Palette)
 - **Weather Effects**: Lightest cracks of sun light
 - **Landmarks**: Ritual circle
