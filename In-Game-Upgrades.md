@@ -28,11 +28,9 @@ This system introduces meaningful, moment-to-moment choices that affect the play
 _How does the player interact with it?_  
 
 - When an enemy dies their is a chance for them to drop an upgrade, the upgrade system will react to how many items have dropped.
-- Walk over an upgrade to trigger the pickup prompt.
-- Press E to pick up the upgrade.
+- Walk over an upgrade to trigger the pickup options.
 - Once picked up the upgrade will begin affecting the player immediately.
 - Picked up upgrades will appear in the upgrades UI.
-- Press F to salvage the upgrade and regain a portion of health.
 - All in game upgrades are stackable
 
 ---
