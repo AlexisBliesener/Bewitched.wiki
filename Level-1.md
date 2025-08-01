@@ -55,7 +55,8 @@ Two variants (link here later)
 
 ### Visual Theme
 
-- **Biome Inspiration**: Underground, dark dingy prison, rectangular and sharp (link mood board here)
+- **Biome Inspiration**: Underground, dark dingy prison, rectangular and sharp 
+  - [Mood Board](Mood-Board)
 - **Color Palette**: [Level 1 Color Palette](Level-1-Color-Palette)
 - **Weather Effects**: Darkest level, deep underground, cold and damp
 - **Landmarks**: Gladiatorial ring/pit
