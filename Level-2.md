@@ -55,7 +55,8 @@ Two variants (link them here)
 
 ### Visual Theme
 
-- **Biome Inspiration**: Freeform, natural, greenery, underground, slightly mystic (link mood board here)
+- **Biome Inspiration**: Freeform, natural, greenery, underground, slightly mystic
+  - [Mood Board](Mood-Board)
 - **Color Palette**: [Level 2 Color Palette](Level-2-Color-Palette)
 - **Weather Effects**: Medium lighting, foggy/misty
 - **Landmarks**: Root system of a very large tree, lots of water on the ground that looks mystical
