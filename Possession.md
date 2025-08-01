@@ -35,7 +35,7 @@ Example:
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
-- [Health System](Health-System): Host health decays over time, player's health decays when not possessing.
+- [Health System](Health-System): Host health decays over time.
 - [Enemies](AI-Enemies): The player will take on the form, movement, and abilities of possessed enemies.
 - [In Game Upgrade System](In-Game-Upgrades): Upgrades may affects host decay rate, possession cooldown rate, etc.
 - UI: Possession cool down rate will be shown, abilities of possessed enemies will be shown.
