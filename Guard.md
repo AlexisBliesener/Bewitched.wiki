@@ -8,6 +8,7 @@
 - **Threat Level**: Moderate  
 - **Biome**: Prision
 - **Role**: Defender  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
