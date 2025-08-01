@@ -27,11 +27,11 @@ By following this process, we keep the codebase organized, reduce merge conflict
    - Click Fetch origin, then Pull to get the latest changes.
 2. Go to the branch dropdown and select New branch.
 3. Name your branch following our branch naming conventions.
-  - start with the name of your team (production, programming, art, audio, design)
-  - add a /
-  - add the name of what you are working on
-  - use _ instead of spaces
-  - ex. programming/goblin_movement
+   - start with the name of your team (production, programming, art, audio, design)
+   - add a /
+   - add the name of what you are working on
+   - use _ instead of spaces
+   - ex. programming/goblin_movement
 4. Confirm that the branch is being created from main.
 5. Click Create branch, then Publish branch.
 
