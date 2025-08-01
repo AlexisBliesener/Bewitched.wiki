@@ -19,6 +19,7 @@
 
 ## Art
 - [[Color-Palettes]]
+- [[Mood-Board]]
 
 ## Audio
 - [[Sound-Design-Documentation]]
