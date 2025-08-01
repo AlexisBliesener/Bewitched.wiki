@@ -8,6 +8,7 @@
 - **Threat Level**: Moderate to High  
 - **Biome**: Caverns, Ritual labatory 
 - **Role**: Zone controller  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
