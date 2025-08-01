@@ -8,6 +8,7 @@
 - **Threat Level**: High  
 - **Biome**: Ritual labatory
 - **Role**: Glass cannon  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
