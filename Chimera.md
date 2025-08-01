@@ -8,6 +8,7 @@
 - **Threat Level**: Extreme  
 - **Biome**: Ritual Laboratory  
 - **Role**: Final Boss  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
