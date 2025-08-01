@@ -28,7 +28,6 @@ Fast-paced gameplay keeps players fully engaged and creates a high-energy experi
 
 **How we apply it:**  
 - [Enemy decay while possessing them](Health-System), forcing the player to quickly move between enemies
-- Enemy swarm in constant, encouraging the player to move fast and complete the level quickly
 
 ---
 
