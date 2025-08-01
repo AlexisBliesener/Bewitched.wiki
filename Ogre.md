@@ -8,6 +8,7 @@
 - **Threat Level**: High  
 - **Biome**: Prision, Canverns 
 - **Role**: Heavy bruiser  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
