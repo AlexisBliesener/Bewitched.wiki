@@ -18,9 +18,8 @@
 5. [JSON Data Handling](#5-json-data-handling)
    - [5.1 Serialization/Deserialization](#51-serializationdeserialization)
    - [5.2 JSON Management](#52-JSON-management)
-6. [Scene, Prefab, and Asset Management](#6-scene,-prefab,-and-asset-management)
-7. [Input Handling](#7-Input-Handling)
-8. [Performance & Optimization](#8-Performance-&-Optimization)
+6. [Input Handling](#7-Input-Handling)
+7. [Performance & Optimization](#8-Performance-&-Optimization)
 
 ---
 
@@ -57,7 +56,7 @@ We actively incorporate **common design patterns** during design time to improve
 **Guidelines:**
 
 - During planning or task breakdown, developers should **identify opportunities** to apply well-known patterns.
-- Discuss pattern usage during **team design sessions**.
+- Discuss pattern usage during **programming meetings**.
 - Choose patterns that reduce code duplication and isolate system responsibilities.
 
 **Focus:**
@@ -92,7 +91,7 @@ We actively incorporate **common design patterns** during design time to improve
 #### Variable Tooltips
 - Provide descriptive tooltips or summary comments for every variable, especially public fields or serialized private fields exposed in the Inspector.
 
-### 3.2 XML Documentation
+### 3.2 Documentation
 - Use triple-slash comments `///` to document **methods, classes, properties, and interfaces**.
 - Provide clear summaries describing the purpose and behavior.
 - Include descriptions for method parameters, return values, exceptions thrown, and any important remarks or usage notes.
@@ -118,32 +117,23 @@ We actively incorporate **common design patterns** during design time to improve
 ### 4.2 Test Coverage Goals
 - Aim to have **unit tests covering every function**
 - Focus on testing behavior and edge cases rather than implementation details.
-- Strive for a minimum of **80% coverage** on non-UI logic to ensure robustness.
-- Continuously run tests in CI pipelines to catch regressions early.
+- Strive for a minimum of **80% coverage** on logic to ensure robustness.
+- Continuously run tests in CI pipelines to catch problems early.
 
 ## 5. JSON Data Handling
 ### 5.1 Serialization/Deserialization
 - Use **Unity's JsonUtility** 
-- Ensure to handle errors during serialization/deserialization to avoid runtime crashes.
 
 ### 5.2 JSON Management
 - Store all JSON files and related validation resources in the `/Assets/JSON/` directory to keep them organized and easily accessible.
 - Include a **version field** in every JSON data object to track evolution.
 - Use validation results to provide meaningful error messages or fallback behavior, improving robustness.
 
-## 6. Scene, Prefab, and Asset Management
-
-- Use a consistent folder structure for scenes and assets:
-- Prefix prefab names by category: `UI_HealthBar`, `Enemy_Goblin`, `Weapon_Sword`
-- Use one root GameObject per prefab (`[PrefabName]_Root`) to simplify nesting and hierarchy management.
-- Keep scene hierarchy organized using empty "section" GameObjects (e.g., `== UI ==`, `== Environment ==`).
-
-## 7. Input Handling
+## 6. Input Handling
 - Use Unity's **Input System Package** for flexibility across platforms.
-- Abstract input behind a service or manager.
-- Use input action maps by context (e.g., `Gameplay`, `UI`, `Menu`).
+- Abstract input incase a switch is needed.
 
-## 8. Performance & Optimization
+## 7. Performance & Optimization
 - Pool objects that are created/destroyed frequently (bullets, VFX).
 - Avoid `FindObjectOfType`, `GetComponentInChildren`, or `Resources.Load` in Update/loops.
 - Minimize per-frame allocations to reduce GC.
