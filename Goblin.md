@@ -7,7 +7,8 @@
 - **Stage Range**: 1, 2, 3  
 - **Threat Level**: Low to Moderate  
 - **Biome**: Prision, Caverns, Ritual labatory
-- **Role**: General enemy to connect all levels  
+- **Role**: General enemy to connect all levels 
+- **Mood Board**: [Mood Board](Mood-Board) 
 
 ---
 
