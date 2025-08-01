@@ -10,7 +10,7 @@
 - [Code style](Code-Style)
 ### Programming
 - Everything in the design section
-- Everything in the programming section
+- Everything in the development section
 ### Design
 - Everything in the design section
 - [Git use](Git-Use)
