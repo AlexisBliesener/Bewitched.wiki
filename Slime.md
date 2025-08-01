@@ -8,6 +8,7 @@
 - **Threat Level**:   
 - **Biome**:  
 - **Role**:  
+- **Mood Board**: [Mood Board](Mood-Board)
 
 ---
 
