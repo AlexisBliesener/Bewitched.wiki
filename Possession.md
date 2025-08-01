@@ -9,7 +9,7 @@
 ### Description  
 _What is the mechanic or system?_  
 
-The Possession System allows the player to take control of nearly any enemy in the game world. Upon possession, the player assumes the enemy’s form—gaining its health pool, movement abilities, combat attacks, and other traits. Possession is temporary: the [health of the host enemy begins to decay immediately](Health-System). Once the host is depleted or left behind, the player returns to their base form, which also suffers from [decaying health](Health-System). This creates a dynamic gameplay loop that encourages chaining possessions for survival and adaptation.
+The Possession System allows the player to take control of nearly any enemy in the game world. Upon possession, the player assumes the enemy’s form, gaining its health pool, movement abilities, combat attacks, and other traits. Possession is temporary: the [health of the host enemy begins to decay immediately](Health-System). Once the host is depleted or left behind, the player returns to their base form, which also suffers from [decaying health](Health-System). This creates a dynamic gameplay loop that encourages chaining possessions for survival and adaptation.
 
 ---
 
