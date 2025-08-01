@@ -1,6 +1,10 @@
 ## Templates
 [Meetings Notes](Meeting-Notes-Template)
 
+## Pre-production
+
+- **Kickoff Meeting 8/3/25:** [Slides](https://www.canva.com/design/DAGt2mYtic8/YQRigYlvLKtP2e6fwNLgDQ/edit?utm_content=DAGt2mYtic8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## July Planning
 
 - **Planning Meeting #5 7/22/25:** [Slides](https://www.canva.com/design/DAGufMKkMWo/mkljHbgkig_1msHS2vHoyA/edit?utm_content=DAGufMKkMWo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
