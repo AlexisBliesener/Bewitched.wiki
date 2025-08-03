@@ -104,8 +104,33 @@ leads to a “random” feel with the handcraftedness of a level designer
 
 - **Key discussions:**
 
-  - 
-  -
+  - # 3rd Person
+
+.Mimics Triple A
+
+.Showcases the work of all our artists better
+
+  -# No More protecting your own body
+
+.Aligns with our aim for fast paced gameplay
+
+.Fits better into a 3rd person game
+
+  -# Events/Bosses
+
+.Last room in each level to escape the to the next
+
+.These events will take place in a special room with unique mechanics
+
+.Each event will host one "Boss"
+
+  -# Rare "Build Changing" upgrades
+
+.3 of these
+
+.Aims to change how the players approach the game drastically
+
+.These can be found in the github under Rare Upgrades.
 
 - **Decisions made:**
 
@@ -121,7 +146,16 @@ leads to a “random” feel with the handcraftedness of a level designer
 
 - **Key discussions:**
 
-  - 
+  - # Wiki:
+
+.The wiki holds a lot of information and all the documentation for our game
+
+.GitHub is used by many industries, and allows us to link all of our documentation together.
+
+.For onboarding: Please read the wiki page that Alexis created for learning how to utilize git and its documentation.
+
+  -# All meeting slides will be posted close to each each meeting, along with notes taken.
+
   -
 
 - **Decisions made:**
