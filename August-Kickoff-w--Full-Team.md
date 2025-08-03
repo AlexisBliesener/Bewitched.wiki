@@ -134,19 +134,20 @@ base character is weak
 
 - **Key discussions:**
 
+
   - Wiki:
 
-.The wiki holds a lot of information and all the documentation for our game
+The wiki holds a lot of information and all the documentation for our game
 
-.GitHub is used by many industries, and allows us to link all of our documentation together.
+GitHub is used by many industries, and allows us to link all of our documentation together.
 
-.For onboarding: Please read the wiki page that Alexis created for learning how to utilize git and its documentation.
+For onboarding: Please read the wiki page that Alexis created for learning how to utilize git and its documentation.
 
-.Also find your role in Onboarding, the see what you need to read under Required Reads!
+Also find your role in Onboarding, the see what you need to read under Required Reads!
 
-  -All meeting slides will be posted close to each each meeting, along with notes taken.
+All meeting slides will be posted close to each each meeting, along with notes taken.
 
-  -Timelines
+  - Timelines
 
 .Each sprint is weekly, so make sure to look at your responsibilities early and get a jump on your tasks!
 
@@ -172,9 +173,10 @@ base character is weak
 
 - **Key discussions:**
 
+
   - Each person has a few tasks lined up in the sprint backlog on your respective boards!
 
-.Take a look at what needs to be done, and ask questions of a Team Lead or Alexis if you are not able to understand what is being asked or what the goal is. Sometimes something is not clear, but there may be an answer inside of the wiki about how the game has been planned out. Take a look around there if you are confused at first.
+Take a look at what needs to be done, and ask questions of a Team Lead or Alexis if you are not able to understand what is being asked or what the goal is. Sometimes something is not clear, but there may be an answer inside of the wiki about how the game has been planned out. Take a look around there if you are confused at first.
 
 
 
