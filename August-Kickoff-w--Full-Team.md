@@ -64,6 +64,57 @@ Wrap up (5 min)
     - Assigned to: [Name] – Due by: [Date]
 
 ---
+### [Github Overview]
+
+- **Key discussions:**
+
+  - 
+  -
+
+- **Decisions made:**
+
+  -
+  -
+
+- **Action items:**
+  - [Action Item 1]
+    - Assigned to: [Name] – Due by: [Date]
+
+---
+### [Timeline and first tasks]
+
+- **Key discussions:**
+
+  - 
+  -
+
+- **Decisions made:**
+
+  -
+  -
+
+- **Action items:**
+  - [Action Item 1]
+    - Assigned to: [Name] – Due by: [Date]
+
+---
+### [Questions]
+
+- **Key discussions:**
+
+  - 
+  -
+
+- **Decisions made:**
+
+  -
+  -
+
+- **Action items:**
+  - [Action Item 1]
+    - Assigned to: [Name] – Due by: [Date]
+
+---
 
 ## 3. Additional Notes
 [Any additional notes, thoughts, or ideas shared during the meeting]
