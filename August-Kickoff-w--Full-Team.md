@@ -47,6 +47,7 @@ Wrap up (5 min)
 base character is weak
 
   - Enemies
+
 .multiple enemies for each level working together
 
 .AI attacks
