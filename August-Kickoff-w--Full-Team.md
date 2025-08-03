@@ -57,29 +57,33 @@ base character is weak
 .aiming to give enemies a behavior and a real feel
 
   - Rooms
+
 .upon entering a room the player will be locked in
 
 .defeat all enemies to exit
 
   - Levels
-3 levels
 
-3 variations of each level
+.3 levels
 
-randomize level selection from variants
+.3 variations of each level
 
-leads to a “random” feel with the handcraftedness of a level designer
+.randomize level selection from variants
+
+.leads to a “random” feel with the handcraftedness of a level designer
 
   - In Game Upgrades
 
 .risk of rain 2
 
    .This is the closest system to how we will be approaching how upgrades works
+
    .Collect upgrades from the ground to increase the player's abilities and powers to make them stronger
 
 .drops from enemies for pick up or salvage
 
    .You can either choose between 2 different upgrades or salvage the item
+
    .Or you can salvage the upgrade, refilling the player's health
 .stackable
 
@@ -87,7 +91,6 @@ leads to a “random” feel with the handcraftedness of a level designer
 .pity system
 
     . The longer you go without an upgrade, the higher chance you'll get one
-
 
 
 ---
@@ -121,7 +124,7 @@ leads to a “random” feel with the handcraftedness of a level designer
 
 .Aims to change how the players approach the game drastically
 
-.These can be found in the github under Rare Upgrades.
+.These can be found in the GitHub under Rare Upgrades.
 
 
 ---
@@ -158,10 +161,11 @@ leads to a “random” feel with the handcraftedness of a level designer
 
 
 - **Action items:**
-  - [Action Item 1]
-    - Assigned to: All – Due by: August 10
+  - [First Tasks]
+    - Assigned to: All doing pre-production – Due by: August 10
 
 ---
+
 ### [Timeline and first tasks]
 
 - **Key discussions:**
