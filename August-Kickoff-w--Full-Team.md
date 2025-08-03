@@ -30,7 +30,7 @@ questions (10 min)
 Wrap up (5 min)
 ## 2. Discussion 
 ---
-### [Agenda Item 1]
+### [Project Overview]
 
 - **Key discussions:**
 
@@ -47,7 +47,7 @@ Wrap up (5 min)
     - Assigned to: [Name] – Due by: [Date]
 
 ---
-### [Agenda Item 2]
+### [Changes made from pre-production to now]
 
 - **Key discussions:**
 
