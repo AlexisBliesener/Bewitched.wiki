@@ -19,7 +19,7 @@ Bewitched overview (10 min)
 
 Big game changes (10 min)
 
- github overview (10 min)
+ GitHub overview (10 min)
 
 pre-production timeline (5 min)
 
@@ -34,9 +34,55 @@ Wrap up (5 min)
 
 - **Key discussions:**
 
-  - 
-  -
+  - The Base Player
+.movement
 
+.2 attacks
+
+.health and damage
+
+  - Possession
+.possess any enemy except bosses
+
+.health of enemy decays while possessed to promote moving between between enemies
+
+.we want the player to possess enemies,
+base character is weak
+
+  - Enemies
+.multiple enemies for each level working together
+
+.AI attacks
+
+.AI movement
+
+.aiming to give enemies a behavior and a real feel
+
+  - Rooms
+.upon entering a room the player will be locked in
+
+.defeat all enemies to exit
+
+  - Levels
+3 levels
+
+3 variations of each level
+
+randomize level selection from variants
+
+.leads to a “random” feel with the handcraftedness of a level designer
+
+  - In Game Upgrades
+.risk of rain 2
+  _ This is the closest system to how we will be approaching how upgrades works
+  _ Collect upgrades from the ground to increase the player's abilities and powers to make them stronger
+.drops from enemies for pick up or salvage
+  _ You can either choose between 2 different upgrades or salvage the item
+  _ Or you can salvage the upgrade, refilling the player's health
+.stackable
+  _ Upgrades can be collected more than once to increase the effect of upgrades
+.pity system
+   _ The longer you go without an upgrade, the higher chance you'll get one
 - **Decisions made:**
 
   -
