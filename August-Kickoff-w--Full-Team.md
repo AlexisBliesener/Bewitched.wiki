@@ -74,15 +74,15 @@ randomize level selection from variants
 
   - In Game Upgrades
 .risk of rain 2
-  _ This is the closest system to how we will be approaching how upgrades works
-  _ Collect upgrades from the ground to increase the player's abilities and powers to make them stronger
+   .This is the closest system to how we will be approaching how upgrades works
+   .Collect upgrades from the ground to increase the player's abilities and powers to make them stronger
 .drops from enemies for pick up or salvage
-  _ You can either choose between 2 different upgrades or salvage the item
-  _ Or you can salvage the upgrade, refilling the player's health
+   .You can either choose between 2 different upgrades or salvage the item
+   .Or you can salvage the upgrade, refilling the player's health
 .stackable
-  _ Upgrades can be collected more than once to increase the effect of upgrades
+   .Upgrades can be collected more than once to increase the effect of upgrades
 .pity system
-   _ The longer you go without an upgrade, the higher chance you'll get one
+    . The longer you go without an upgrade, the higher chance you'll get one
 - **Decisions made:**
 
   -
