@@ -1,17 +1,33 @@
 **Meeting Title:** [Meeting Title]
 
-**Date:** [MM/DD/YYYY]
+**Date:** [08/03/2025]
 
-**Time:** [Start Time - End Time]
+**Time:** [2 P.M - 3 P.M.]
 
-**Location:** [In class / Discord]
+**Location:** [Discord]
 
 **Attendees:**
+Alexis
+Garrett
+Vale
+Tristan
 
 ## 1. Agenda
--
--
--
+Begin Meeting (5 min)
+
+Bewitched overview (10 min)
+
+Big game changes (10 min)
+
+ github overview (10 min)
+
+pre-production timeline (5 min)
+
+first tasks (5 min)
+
+questions (10 min)
+
+Wrap up (5 min)
 ## 2. Discussion 
 ---
 ### [Agenda Item 1]
