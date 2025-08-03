@@ -1,4 +1,4 @@
-**Meeting Title:** [Meeting Title]
+**Meeting Title:** [August Kickoff]
 
 **Date:** [08/03/2025]
 
