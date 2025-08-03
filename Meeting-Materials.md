@@ -4,7 +4,7 @@
 ## Pre-production
 
 - **Kickoff Meeting 8/3/25:** [Slides](https://www.canva.com/design/DAGt2mYtic8/YQRigYlvLKtP2e6fwNLgDQ/edit?utm_content=DAGt2mYtic8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [Notes](August-Kickoff-w-Full-Team)
+- [Notes](August-Kickoff-w/-Full-Team)
 
 ## July Planning
 
