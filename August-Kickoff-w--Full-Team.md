@@ -90,7 +90,7 @@ base character is weak
 
    .Upgrades can be collected more than once to increase the effect of upgrades
 
-.pity system
+  - pity system
 
     -The longer you go without an upgrade, the higher chance you'll get one
 
