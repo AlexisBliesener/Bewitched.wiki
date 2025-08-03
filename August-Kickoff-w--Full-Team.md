@@ -70,19 +70,26 @@ base character is weak
 
 randomize level selection from variants
 
-.leads to a “random” feel with the handcraftedness of a level designer
+leads to a “random” feel with the handcraftedness of a level designer
 
   - In Game Upgrades
+
 .risk of rain 2
+
    .This is the closest system to how we will be approaching how upgrades works
    .Collect upgrades from the ground to increase the player's abilities and powers to make them stronger
+
 .drops from enemies for pick up or salvage
+
    .You can either choose between 2 different upgrades or salvage the item
    .Or you can salvage the upgrade, refilling the player's health
 .stackable
+
    .Upgrades can be collected more than once to increase the effect of upgrades
 .pity system
+
     . The longer you go without an upgrade, the higher chance you'll get one
+
 - **Decisions made:**
 
   -
