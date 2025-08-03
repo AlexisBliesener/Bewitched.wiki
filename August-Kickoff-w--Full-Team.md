@@ -89,9 +89,10 @@ base character is weak
 .stackable
 
    .Upgrades can be collected more than once to increase the effect of upgrades
+
 .pity system
 
-    . The longer you go without an upgrade, the higher chance you'll get one
+    -The longer you go without an upgrade, the higher chance you'll get one
 
 
 ---
