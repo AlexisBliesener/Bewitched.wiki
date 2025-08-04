@@ -1,3 +1,4 @@
+
 # Markdown Guide
 
 Markdown is a lightweight markup language used to format text. This guide covers the basics of how to use it.
@@ -27,7 +28,6 @@ Use `#` for headings. Add more `#` symbols for smaller headings.
 ##### H5
 ###### H6
 ```
-
 Output:
 # H1
 ## H2
@@ -43,7 +43,6 @@ Output:
 You can emphasize text in Markdown using asterisks `*` or underscores `_`.
 
 ### Italic
-
 ```markdown
 *Italic*  
 _Italic_
@@ -51,7 +50,6 @@ _Italic_
 __Bold__
 ~~Strikethrough~~
 ```
-
 Output:
 *Italic*
 _Italic_
@@ -62,13 +60,10 @@ __Bold__
 ---
 
 ## Lists
-
 Markdown supports both unordered and ordered lists.
 
 ### Unordered List
-
 Use dashes `-`, plus signs `+`, or asterisks `*` for unordered lists.
-
 ```markdown
 - Item 1
 - Item 2
@@ -77,7 +72,6 @@ Use dashes `-`, plus signs `+`, or asterisks `*` for unordered lists.
 * Item 3
 + Item 4
 ```
-
 Output:
 - Item 1
 - Item 2
@@ -103,26 +97,21 @@ Output:
 3. Third
 
 ---
-
 ## Links
-
 You can add hyperlinks using square brackets `[]` for the text and parentheses `()` for the URL.
 
 ### Basic Link
 To any website
 ```markdown
-
 [WatersBears Wiki Page](https://en.wikipedia.org/wiki/Tardigrade)
 ```
 Output:
-
 [WatersBears Wiki Page](https://en.wikipedia.org/wiki/Tardigrade)
 
 ### Reference-style Links
 To any of our wiki pages just use the wiki page name as the URL
 ```markdown
 [Design Pillars Wiki Page](Design-Pillars)
-
 ```
 Output:
 [Design Pillars Wiki Page](Design-Pillars)
@@ -130,11 +119,9 @@ Output:
 ---
 
 ## Images
-
 Images in Markdown use the same syntax as links, but with an exclamation mark `!` in front.
 
 ### Basic Image
-
 ```markdown
 ![Alt text](https://via.placeholder.com/150)
 ```
@@ -142,17 +129,15 @@ Output:
 ![Alt text](https://via.placeholder.com/150)
 
 ---
-
 ## Horizontal Rules
-
 You can create horizontal rules (lines) using three or more dashes `---`, asterisks `***`, or underscores `___` on a line by themselves.
-
 ```markdown
 ---
 ***
 ___
 ```
 Output:
+
 ---
 ***
 ___
