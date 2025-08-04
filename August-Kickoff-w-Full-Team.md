@@ -21,7 +21,7 @@ All members except Eishi
 
 ## 2. Discussion 
 ---
-### [Project Overview]
+### Project Overview
 
 **Key discussions:**
  - The Base Player
