@@ -6,13 +6,20 @@ Markdown is a lightweight markup language used to format text. This guide covers
 ---
 
 ## Table of Contents
-1. [Headings](#headings)
-2. [Emphasis](#emphasis)
-3. [Lists](#lists)
-4. [Links](#links)
-5. [Images](#images)
-6. [Horizontal Rules](#horizontal-rules)
-7. [Tables](#tables)
+1. [Markdown Editor](#markdown-editor)
+2. [Headings](#headings)
+3. [Emphasis](#emphasis)
+4. [Lists](#lists)
+5. [Links](#links)
+6. [Images](#images)
+7. [Horizontal Rules](#horizontal-rules)
+8. [Tables](#tables)
+
+---
+
+## Markdown Editor
+
+If you find it easier to see what your markdown syntax is turning into while typing it I recommend using this web based [markdown editor](https://markdownlivepreview.com/)
 
 ---
 
