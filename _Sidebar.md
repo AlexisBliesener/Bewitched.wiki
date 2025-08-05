@@ -5,7 +5,6 @@
 - [[Meeting-Materials]]
 - [[Capacity]]
 - [[How-To-Markdown]]
-- [[Production-Notes]]
 
 ## Design
 - [[Design-Pillars]]
