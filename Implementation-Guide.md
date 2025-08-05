@@ -11,6 +11,7 @@ As a developer, you will NOT need to worry about the FMOD project. The FMOD proj
 After FMOD adds .bank files into the FMODAssets folder, you can start creating and playing events through code. Currently, most events are started via methods in AudioManager.cs in order to limit unnecessary audio code in each script. 
 
 **Important concepts**
+- If you get a pop-up message in Unity mentioning fixing line endings, fix the line endings. Don't hit ignore!!!!!
 - **(VERY IMPORTANT)** in order for FMOD to work in your scene, your camera needs to have an FMOD Studio Listener script attached to it and NOT the Unity audio listener. This is basically just a replacement for the default Unity component.
 - Events need to first be "instantiated" in order to be interacted with. Think of it like a non-static object that's defined in the FMOD project and instantiated in C# code. 
    - This can be done through AudioManager.TryPlayOneshot() if you need to play an event that doesn't need to be changed during runtime (aka. a one-shot), or you can play it using AudioManager.TryGetReference() to get an event reference which you can then instantiate by calling RuntimeManager.CreateInstance(). (Might also add a TryPlayInstance() method that plays an instance and returns the instance).
