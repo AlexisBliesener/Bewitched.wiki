@@ -1,0 +1,8 @@
+- quick a summary of the game would have been better
+- garret to player next
+- design to enemy next
+- garret to enemy next next
+- animations need to be done before audio implementation
+- implementation of SFX needs animation
+- Slice of one model and slice two of model 
+- Vale and Chris can do rigging
