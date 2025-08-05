@@ -4,7 +4,7 @@
 ## Pre-production
 
 - **Leads Meeting 8/5/25:** [Slides](https://www.canva.com/design/DAGvIMIUOEw/SqE-al6MU9CEeEu1KyW_lA/edit?utm_content=DAGvIMIUOEw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-  - [Notes](Lead-Meeting-8/5/25-Notes)
+  - [Notes](Lead-Meeting-8_5_25-Notes)
 
 - **Kickoff Meeting 8/3/25:** [Slides](https://www.canva.com/design/DAGt2mYtic8/YQRigYlvLKtP2e6fwNLgDQ/edit?utm_content=DAGt2mYtic8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
    - [Notes](August-Kickoff-w-Full-Team)
