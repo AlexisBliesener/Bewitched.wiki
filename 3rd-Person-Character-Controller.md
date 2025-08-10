@@ -22,7 +22,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 
 ### Controls & Input  
 
-- Movement: WASD, left analog stick
+- [Movement](Player-Movement-Design): WASD, left analog stick
 - Look around: Mouse, right analog stick
 - Jump: Space, A
 - [Primary skill](Player-Primary-Skill): Left mouse button, right trigger
