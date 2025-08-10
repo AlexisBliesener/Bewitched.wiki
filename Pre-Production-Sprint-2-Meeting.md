@@ -1,13 +1,18 @@
-**Meeting Title:** [Meeting Title]
+**Meeting Title:** [Pre-Production Sprint 2]
 
-**Date:** [MM/DD/YYYY]
+**Date:** [08/10/2025]
 
-**Time:** [Start Time - End Time]
+**Time:** [12 - End Time]
 
-**Location:** [In class / Discord]
+**Location:** [Discord]
 
 **Attendees:**
-
+Alexis
+Tristan
+Vale
+Garrett
+Andy
+Julia
 ## 1. Agenda
 -
 -
