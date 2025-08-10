@@ -25,7 +25,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - Movement: WASD, left analog stick
 - Look around: Mouse, right analog stick
 - Jump: Space, A
-- [Primary skill](Player Primary Skill): Left mouse button, right trigger
+- [Primary skill](Player-Primary-Skill): Left mouse button, right trigger
 - Secondary skill: Right mouse button, left trigger
 - Special skill: R, right bumper
 - Pause screen: esc, menu
