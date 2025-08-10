@@ -50,7 +50,6 @@
 | witch_possess | Sprite | Image of witch possess ability icon | /Assets/Art/UI/witch_possess.png | Ren | | |
 | witch_skill | Sprite | Image of witch skill icon | /Assets/Art/UI/witch_skill.png | Ren | | |
 | StoneFloor | Material | material of the stone floor used in level 1 | /Assets/Art/Materials/Environment/Level_1/StoneFloor.mat | Julia | https://github.com/AlexisBliesener/Bewitched/issues/366 | |
-| StoneFloor | Material | material of the stone floor used in level 1 | /Assets/Art/Materials/Environment/Level_1/StoneFloor.mat | Julia | https://github.com/AlexisBliesener/Bewitched/issues/366 | |
 | StoneFloor_2x2 | 3D Model | Model of the stone floor used in level 1 | /Assets/Art/Models/Environment/Level_1/StoneFloor_2x2.prefab | Julia | https://github.com/AlexisBliesener/Bewitched/issues/366 | |
 | Plane2x2.fbx | FBX Import | Import of Stone floor for level 1 | /Assets/Art/Models/FBX Imports/Plane2x2.fbx | Julia | https://github.com/AlexisBliesener/Bewitched/issues/366 | |
 | StoneFloor | Textures | All textures for the level 1 stone floor | /Assets/Art/Textures/Level_1/StoneFloor | Julia | https://github.com/AlexisBliesener/Bewitched/issues/366 | |
