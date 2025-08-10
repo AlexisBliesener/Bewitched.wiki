@@ -31,6 +31,15 @@ Example:
 - Press Q to remove yourself from the enemy, returning to base form (or automatically eject when health reaches 0)
 - Use normal combat controls while in enemy form.
 - Short cooldown period between possessions.
+
+### Mock Up Design:
+- Hitscan ability with a crosshair, enemy or crosshair lights up when hovering over a valid target.
+- Indicator in UI to show that it is ready to use, maybe like an ability icon that has a cooldown on it
+- Looks like the game freezes for a few frames to give some punch to the possession, and maybe a small animation or particle effect to show the witch going into the enemy, an effect reminiscent of Mario Odyssey.
+- Cooldown Timer is only active when outside of enemies.
+- Range to be determined once the levels are laid out for balancing, but not anything in sightline.
+- Potentially longer cooldown to possess larger enemies.
+- If wanted, here is the link to the doc of ideas for the full read: [Posession Ideas](https://docs.google.com/document/d/19a-SqonlH21GSRXAAVvAciya1ke4dnDR-Ehqnb2kdV0/edit?tab=t.0)
 ---
 
 ### System Interaction  
