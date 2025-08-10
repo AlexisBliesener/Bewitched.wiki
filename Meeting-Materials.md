@@ -3,6 +3,9 @@
 
 ## Pre-production
 
+- **Sprint 2 Meeting 8/10/25:** [Slides](https://www.canva.com/design/DAGvosV-pQU/PeQs0Zlh7LDnIEGHHHHbLg/edit?utm_content=DAGvosV-pQU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+   - [Notes]()
+
 - **Leads Meeting 8/5/25:** [Slides](https://www.canva.com/design/DAGvIMIUOEw/SqE-al6MU9CEeEu1KyW_lA/edit?utm_content=DAGvIMIUOEw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   - [Notes](Lead-Meeting-8_5_25-Notes)
 
