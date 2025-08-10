@@ -90,6 +90,7 @@
 | HealthBar | C# Monobehavior Script | Adjusts slider for both main health bar and secondary health bar | Scripts /CharacterScripts /UI /HealthBar.cs | Andy |  |  |
 | MiniHealthBar | C# Monobehavior Script | Controls health bar over enemies heads | Scripts /CharacterScripts /UI /MiniHealthBar.cs | Andy |  |  |
 | PauseManager | C# Monobehavior Script | Controls the pause menu and main menu UI | Scripts /CharacterScripts /UI /PauseManager.cs | Andy |  |  |
+| unity-build | YAML script | Pipeline for automated build and test running | .github / workflows / build-unity.yml | Alexis | https://github.com/AlexisBliesener/Bewitched/issues/696 |  |
 
 ---
 
