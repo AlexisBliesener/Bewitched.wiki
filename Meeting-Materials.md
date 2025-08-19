@@ -3,7 +3,7 @@
 
 ## Pre-production
 - **Sprint 3 Meeting 8/19/2025:** [Slides]()
-  - [Notes]()
+  - [Notes](Pre-Production-Sprint-3-Meeting)
 
 
 
