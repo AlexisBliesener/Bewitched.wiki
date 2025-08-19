@@ -22,7 +22,10 @@
 - Ground, fast and evasive, rolling for sharp turns and maneuvers  
 - **Speed**: High  
 - **Pathfinding**: Agile pathfinding with avoidance behavior; able to dodge hazards and obstacles
-
+- Should be moving around usually, but stops occasionally to look around and scout. Crouches slightly and looks around when stopped
+- Acceleration/Deceleration: 7 / 14. Stops on a dime, accelerates quickly
+- Tristan: I'm a fan of the goblin always have to run around and not jump, but if it must, then just enough to clear obstacles.
+- [Reference to movement design doc page](https://docs.google.com/document/d/1I4iq6Q9GPnbZokycN7E49ykkp7Ape9I1rWeh30i7DY8/edit?tab=t.0)
 ---
 
 ## Combat Stats
@@ -34,7 +37,7 @@
 | Armor            |  | No armor; relies on speed to survive         |
 | Attack Cooldown  |  | Fast attack rate in melee                    |
 | Range            |  | Short                                        |
-| Speed            |  | High base speed; even faster during rolls    |
+| Speed            | 7 | High base speed; even faster during rolls    |
 
 ---
 
