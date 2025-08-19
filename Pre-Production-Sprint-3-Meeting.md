@@ -6,15 +6,15 @@
 **Location:** [Discord]
 
 **Attendees:**
-Alexis, Tristan, Vale, Garrett, 
+Alexis, Tristan, Vale, Garrett, Julia, Andy
 
 ## 1. Agenda
--
--
--
+- Announcements
+- Sprint Retro
+- New Tasks
 ## 2. Discussion 
 ---
-### [Agenda Item 1]
+### [Announcements]
 
 - **Key discussions:**
 
@@ -31,7 +31,7 @@ Alexis, Tristan, Vale, Garrett,
     - Assigned to: [Name] – Due by: [Date]
 
 ---
-### [Agenda Item 2]
+### [Sprint Retro]
 
 - **Key discussions:**
 
@@ -44,7 +44,25 @@ Alexis, Tristan, Vale, Garrett,
   -
 
 - **Action items:**
-  - [Action Item 1]
+  - [Action Item 2]
+    - Assigned to: [Name] – Due by: [Date]
+
+---
+
+### [New Tasks]
+
+- **Key discussions:**
+
+  - 
+  -
+
+- **Decisions made:**
+
+  -
+  -
+
+- **Action items:**
+  - [Action Item 2]
     - Assigned to: [Name] – Due by: [Date]
 
 ---
