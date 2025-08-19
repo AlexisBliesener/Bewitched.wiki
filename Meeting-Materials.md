@@ -2,6 +2,10 @@
 [Meetings Notes](Meeting-Notes-Template)
 
 ## Pre-production
+- **Sprint 3 Meeting 8/19/2025:** [Slides]()
+  - [Notes]()
+
+
 
 - **Sprint 2 Meeting 8/10/25:** [Slides](https://www.canva.com/design/DAGwh3y-qsg/H2MQOBvq1eCMmaGXEaq1UA/edit?utm_content=DAGwh3y-qsg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
    - [Notes](Pre-Production-Sprint-3-Meeting)
