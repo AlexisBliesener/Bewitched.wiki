@@ -26,11 +26,6 @@ This system supports the game’s core design pillars of adaptive playstyles, st
 
 ### Controls & Input  
 _How does the player interact with it?_  
-Example:  
-- The player will left click firing a possession orb to any enemy to possess them. 
-- Press Q to remove yourself from the enemy, returning to base form (or automatically eject when health reaches 0)
-- Use normal combat controls while in enemy form.
-- Short cooldown period between possessions.
 
 ### Mock Up Design:
 - Hitscan ability with a crosshair, enemy or crosshair lights up when hovering over a valid target.
