@@ -4,7 +4,7 @@
 Upon use, the player character will send out a small but impactful pulse of raw magical energy from their location towards the way they are facing, pushing any enemies in its path away from the player. The attack will be themed around soul magic which the witch's kit is designed around. 
 
 ## Feel/Purpose
-This attack serves as area control to stop the player from getting overwhelmed/swarmed by a group of enemies. It should feel like the character is summoning wind magic to keep themselves safe. Not too strong of an attack, almost giving off the vibe that the player is using the last bit of their once powerful magic to cast this attack | 
+This attack serves as area control to stop the player from getting overwhelmed/swarmed by a group of enemies. It should feel like the character is expelling magic energy to keep themselves safe. Not too strong of an attack, almost giving off the vibe that the player is using the last bit of their once powerful magic to cast this attack | 
 
 ## Timing/Hitbox
 This will be a very short lasting attack, only lasting about a second (or maybe more or less depending on how impactful the attack ends up being). The hitbox will be a square/rectangle starting from the players location and going out about 5 units from the player (again, could change depending on level scaling), the width will be about 3 (protruding out 1 player hitbox on each side) of the players hitbox so it can also hit some enemies on the side. |
