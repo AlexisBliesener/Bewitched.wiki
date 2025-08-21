@@ -16,7 +16,7 @@ This will be a very short lasting attack, only lasting about a second (or maybe 
 As mentioned, this will be almost strictly area control by pushing the enemies away, how far they get pushed will depend on the enemies size (ogres get pushed a lot less than goblins- a weight stat could be added for enemies). Also as mentioned the enemies will ideally take damage if pushed into a wall hard enough (once again, ogres would likely not take damage but goblins would | 
 
 ## Visual Style
-Assuming I get the 3rd person perspective correctly, the camera would still be able to move. However the player would be stuck in an animation for the first half of the attack, doing a sort of shove with whispy wind particles showing off the hitbox. After the player finishes this animation they will be able to move again while the wind and its visual effects persists for a little longer in the same space. | 
+Assuming I get the 3rd person perspective correctly, the camera would still be able to move. However the player would be stuck in an animation for the first half of the attack, doing a sort of shove with particles showing off the hitbox. After the player finishes this animation they will be able to move again while the wind and its visual effects persists for a little longer in the same space. | 
 
 ## Input System
 Still working out which attack would be mapped where but presumably the primary attack and secondary attack would both be mapped to one of R or Right Click. This attack specifically would likely be bound to R and would have a decent cool down of somewhere around 5-10 seconds so that it could not be spammed, but can still be used in a pinch. | 
