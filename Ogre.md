@@ -8,6 +8,7 @@
 - **Threat Level**: High  
 - **Biome**: Prision, Canverns 
 - **Role**: Heavy bruiser  
+- **Concept Image**: [Ogre](https://cdn.discordapp.com/attachments/419963745146765322/1408173824247070801/ogre.png?ex=68a8c792&is=68a77612&hm=ccfb4409661842e59256fd2d9272c4055f2d0f3cb61b78c9ccb1d645acb29d14&)
 - **Mood Board**: [Mood Board](Mood-Board)
 
 ---
