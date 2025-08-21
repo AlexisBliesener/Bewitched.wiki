@@ -1,7 +1,7 @@
 # Gust of Wind
 
 ## Core Mechanic
-Upon use, the player character will send out a small but impactful wind gust from their location towards the way they are facing, pushing any enemies in its path away from the player | 
+Upon use, the player character will send out a small but impactful pulse of raw magical energy from their location towards the way they are facing, pushing any enemies in its path away from the player. The attack will be themed around soul magic which the witch's kit is designed around. 
 
 ## Feel/Purpose
 This attack serves as area control to stop the player from getting overwhelmed/swarmed by a group of enemies. It should feel like the character is summoning wind magic to keep themselves safe. Not too strong of an attack, almost giving off the vibe that the player is using the last bit of their once powerful magic to cast this attack | 
