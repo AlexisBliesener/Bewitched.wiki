@@ -1,4 +1,4 @@
-# Gust of Wind
+# Expel
 
 ## Core Mechanic
 Upon use, the player character will send out a small but impactful pulse of raw magical energy from their location towards the way they are facing, pushing any enemies in its path away from the player. The attack will be themed around soul magic which the witch's kit is designed around. 
