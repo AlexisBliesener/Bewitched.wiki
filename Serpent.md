@@ -8,6 +8,7 @@
 - **Threat Level**: Moderate to High  
 - **Biome**: Caverns, Ritual labatory 
 - **Role**: Zone controller  
+- **Concept Image**: [Serpent](https://media.discordapp.net/attachments/419963745146765322/1408173824553390160/serpent.png?ex=68a8c792&is=68a77612&hm=d9f640424b5788d201aab4cb5774a2b2de2a780014f120649f8be5786c084560&=&format=webp&quality=lossless)
 - **Mood Board**: [Mood Board](Mood-Board)
 
 ---
