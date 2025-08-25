@@ -110,14 +110,13 @@ We actively incorporate **common design patterns** during design time to improve
 ## 4. Unit Testing
 ### 4.1 Test Tools & Structure
 - Use the **Unity Test Framework** (which is NUnit-compatible) for writing and running unit tests.
-- Organize tests under the `/Assets/Tests/` directory within your Unity project to keep them separate from production code.
+- Organize tests under the `/Assets/Scripts/Tests/` directory within your Unity project to keep them separate from production code.
 - Write clear, focused test cases that verify one behavior or scenario per test method.
 - Use meaningful test names that describe the expected behavior
 
 ### 4.2 Test Coverage Goals
 - Aim to have **unit tests covering every function**
 - Focus on testing behavior and edge cases rather than implementation details.
-- Strive for a minimum of **80% coverage** on logic to ensure robustness.
 - Continuously run tests in CI pipelines to catch problems early.
 
 ## 5. JSON Data Handling
