@@ -41,7 +41,7 @@ _What other mechanics or systems does this connect to?_
 - Combat System: upgrades drop from defeated enemies.
 - [Health System](Health-System): salvaging upgrades restores health.
 - [Player stats/abilities](3rd-Person-Character-Controller): picking up upgrades adds to the player’s active abilities or stat modifiers.
-- [UI System](UI System): displays upgrade prompt, icon, and description.
+- [UI System](UI-System): displays upgrade prompt, icon, and description.
 - [Level Loading System](Level-Variation-System): choices carry weight for the current run only.
 
 ---
