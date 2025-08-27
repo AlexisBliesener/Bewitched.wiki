@@ -17,9 +17,9 @@
 
 ### Core Behavior
 - **Aggression Type**: Territorial and relentless  
- - This big oaf doesn't move around too much, as it takes a lot of energy, but he will come after you if you step close enough. If possible, a lower detection range on this guy could be good, owing to the more 'stand your ground' type of attitude, but maybe his chase pattern is that he won't stop chasing, as he sees his next meal.
+  - This big oaf doesn't move around too much, as it takes a lot of energy, but he will come after you if you step close enough. If possible, a lower detection range on this guy could be good, owing to the more 'stand your ground' type of attitude, but maybe his chase pattern is that he won't stop chasing, as he sees his next meal.
 - **Attack Pattern**: Winds up attacks with slow tells, uses large swings and ranged throws to keep players at bay. Occasionally charges if player is at distance for too long.
- - This attack should have a 1-2 second windup, as well as a 4 second cooldown after attacking, but do huge damage. 
+  - This attack should have a 1-2 second windup, as well as a 4 second cooldown after attacking, but do huge damage. 
 
 ### Movement
 - Ground, heavy and slow, winds up into everything, screen shake on steps and attacks  
