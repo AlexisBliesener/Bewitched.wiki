@@ -3,6 +3,9 @@
 
 ## Pre-production
 
+- **JSON Meeting 8/27/2025:**
+  - [Notes](JSON-Meeting-Notes)
+
 - **Sprint 1 Meeting 8/26/2025:** [Slides](https://www.canva.com/design/DAGxNMqCYd4/_irXvOgJtS8P8mcNCXmXaA/edit?utm_content=DAGxNMqCYd4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   - [Notes](Sprint-1-Meeting)
 
