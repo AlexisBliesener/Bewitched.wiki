@@ -18,6 +18,7 @@
 ### Core Behavior
 - **Aggression Type**: Opportunistic and pack-based. When in groups they should seem more confident, whereas alone they should seem more erratic.
 - **Attack Pattern**: Approaches quickly, stabs, then rolls away; dealing poke damage to the player as often as possible when alone. They should try and group up to surround the player when there are multiple of them.
+- **Low Health Behavior**: The goblin will start to move slower and more sloppily/erratically, however the spin attack would be faster and go off in a random direction sooner. The goblin would be more likely to get desperate and use the spin move when it can't combo with other goblins.
 
 ### Movement
 - **Type**: Ground, fast and evasive, rolling for sharp turns and maneuvers  
