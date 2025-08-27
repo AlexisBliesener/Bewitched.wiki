@@ -31,7 +31,7 @@
   - short range
 - [Serpent](Serpent)
   - mid range
-- [Mage](Mage)
+- [Mage](Mage) yellow light
   - long range
 - [Slime](Slime) yellow light
   - control
