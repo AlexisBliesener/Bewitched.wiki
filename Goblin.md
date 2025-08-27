@@ -55,7 +55,7 @@
 
 ### Secondary: Spin
 - **Type**: Close range area. 
-- **Description**: Performs a wild spin attack with slightly larger range than the goblins hitbox, hitting all nearby targets. Can combo with other nearby Goblins.
+- **Description**: Performs a wild spin attack with slightly larger range than the goblins hitbox, hitting all nearby targets. Can combo with other nearby Goblins. The goblin will start spinning towards the player but will taper off in a random direction to indicate them being dizzy. Slower speed than the goblins default speed.
 
 ---
 
