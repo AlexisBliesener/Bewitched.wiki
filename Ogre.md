@@ -33,11 +33,11 @@
 
 | Attribute         | Value  | Notes                                             |
 |------------------|--------|---------------------------------------------------|
-| Health           | 20 | Tanky enemy meant to absorb hits                  |
-| Damage           | 10 | Devastating if not dodged                         |
-| Armor            | 1 | Slight mitigation                                 |
+| Health           |  | Tanky enemy meant to absorb hits                  |
+| Damage           |  | Devastating if not dodged                         |
+| Armor            |  | Slight mitigation                                 |
 | Attack Cooldown  | 4 | Long windup with big payoff                       |
-| Range            | 2/10 | Close with club, mid with rock throw              |
+| Range            |  | Close with club, mid with rock throw              |
 | Speed            | 2 | Very slow movement                                |
 
 ---
