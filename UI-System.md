@@ -1,5 +1,3 @@
-[Design Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
-
 ### Status: 
 - [X] Concept  
 - [ ] In development  
@@ -44,3 +42,5 @@ _How do we know it’s working?_
 - Clear visual response to players
 
 ---
+### Wireframes
+[Main Gameplay Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
