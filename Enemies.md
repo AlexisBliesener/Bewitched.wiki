@@ -9,17 +9,19 @@
   - mid range
 - [Bandit](Bandit) yellow light
   - mid range
-- [Spider](Spider)
+- [Spider](Spider) yellow light
   - control 
+- [Dryad](Dryad) 
+  - long range
 
 ## Level 2, Caverns:
 - [Ogre](Ogre)
   - mid range
 - [Goblin](Goblin)
   - short range
-- [Dryad](Dryad) yellow light
+- [Dryad](Dryad) Event
   - long range
-- [Spider](Spider) (event)
+- [Spider](Spider)  yellow light
   - control 
 - [Serpent](Serpent)
   - mid range
