@@ -1,3 +1,7 @@
+[Gameplay UI Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
+
+---
+
 ### Status: 
 - [X] Concept  
 - [ ] In development  
@@ -7,14 +11,8 @@
 ---
 
 ### Description  
-_What is the mechanic or system?_  
+_What is this wireframe?_  
 Clear UI system to convey abilities, health, stats, and possession mechanic to the player.
-
----
-
-### Design Intent  
-_What purpose does it serve?_  
-To convey abilities, health, stats, and possession mechanic to the player.
 
 ---
 
@@ -40,7 +38,3 @@ _How do we know it’s working?_
 - Intuitive for players to use  
 - Supports level design goals  
 - Clear visual response to players
-
----
-### Wireframes
-[Main Gameplay Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
