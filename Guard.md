@@ -8,7 +8,7 @@
 - **Threat Level**: Moderate  
 - **Biome**: Prision
 - **Role**: Defender  
-- **Concept Image**: [Guard](https://drive.google.com/drive/folders/1F6JYbVojVKz3VvfVflQI4XFVLLeNbgRn)
+- **Concept Image**: [Guard](https://drive.google.com/file/d/1ARFMgRsci1JbEWoxNpG4TYZwZ1qrVu3q/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board)
 
 ---
