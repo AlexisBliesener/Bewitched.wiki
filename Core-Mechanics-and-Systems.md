@@ -23,4 +23,3 @@ Use this doc to:
 - [Level Variation System](Level-Variation-System)
 - [3rd Person Character Controller](3rd-Person-Character-Controller)
 - [AI Enemies](AI-Enemies)
-- [UI System](UI-System)
