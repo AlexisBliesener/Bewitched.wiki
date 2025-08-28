@@ -1,4 +1,4 @@
-This page will hold links to all the UI wireframes. 
+This page will hold links to all the UI systems and wireframes. 
 
 
-- [Gameplay UI Wireframe](Gameplay-UI-System)
+- [Gameplay UI System](Gameplay-UI-System)
