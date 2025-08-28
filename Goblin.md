@@ -8,7 +8,7 @@
 - **Threat Level**: Low to Moderate  
 - **Biome**: Prison, Caverns, Ritual laboratory
 - **Role**: General enemy to connect all levels 
-- **Concept Image**: [Goblin](https://cdn.discordapp.com/attachments/419963745146765322/1408173825761476648/goblin.png?ex=68a8c792&is=68a77612&hm=22df05da1eebd25b2f40644ec046b771c6d190496a38cc6e37743f8dcbfcd2aa&)
+- **Concept Image**: [Goblin](https://drive.google.com/file/d/11c98shJL8tWZFgWSHciDU0prxilyKxiY/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board) 
 
 ---
