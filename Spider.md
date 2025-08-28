@@ -8,7 +8,7 @@
 - **Threat Level**: Moderate  
 - **Biome**: Prision, Mines 
 - **Role**: Hazard creation 
-- **Concept Image**: [Spider](https://media.discordapp.net/attachments/419963745146765322/1408173824989724722/spider.png?ex=68a8c792&is=68a77612&hm=0d930b84656984c658b9631e4d9b447fb600d7cdf5f10c3ce163969122f2d95d&=&format=webp&quality=lossless)
+- **Concept Image**: [Spider](https://drive.google.com/file/d/1jdIS-PE2mkIEB2ZFtZt3_1J-drcFv2yU/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board)
 
 ---
