@@ -1,3 +1,5 @@
+[Org chart](https://www.canva.com/design/DAGxdqsGv0M/DfuNTwHyt2O1U2FoB1X_kA/edit?utm_content=DAGxdqsGv0M&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 ## Producer  
 **Primary Role:**  
 Drive project momentum, coordinate disciplines, and ensure on-time delivery.
