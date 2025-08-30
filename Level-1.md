@@ -13,9 +13,8 @@ This level is supposed to be the beginning of the game. The lowest level of the 
 
 ## Variants
 
-Two variants (link here later)
-
 [Variant 1](https://github.com/AlexisBliesener/Bewitched/wiki/Level-1-Variation-1)
+
 ---
 
 ## Combat Design
