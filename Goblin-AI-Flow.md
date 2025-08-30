@@ -1,7 +1,6 @@
 ```mermaid
 graph TD
     A[Patrolling] -- Player Spotted --> B[Chase]
-    A -- Yes --> B[Chase]
     B -- Can't See Player --> D[Searching]
     D --> E{Reached Last Known Location}
     E -- Can't See Player --> A[Patrolling]
@@ -12,3 +11,5 @@ graph TD
     C -- Player Enters Attack Range (20%) --> G[Attack Spin]
     C -- Centralized Attack Command (50%) --> F[Attack Stab]
     C -- Centralized Attack Command (50%) --> G[Attack Spin]
+    F -- Attack Over --> C[Surround]
+    G -- Attack Over --> C[Surround]
