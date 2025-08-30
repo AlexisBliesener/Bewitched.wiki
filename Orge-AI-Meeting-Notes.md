@@ -59,12 +59,35 @@
   - Drags the club around gives an emphasis of weight 
   
 - **Decisions made:**
-  - Primary: 
-  - Secondary:
-
-- **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
+  - Primary attack : 
+    - Swinings a big club
+    - side to side swing 
+    - Big wind up, cant not change direction once locked in 
+  - Second attack: 
+    - Grabbing a boulder and throws it, so players are more likely to approach him and actually dealing with him
+    - Throwing the bolder and it lands somewhere
+    - Leave bolder as an environment obstacle, for a few seconds becomes a nav mesh obstacle, 6-8 seconds, then fade out. 
+    - bolder about the same height of the witch model, looks like it could crush you when hit
+    - Half or quater amount of damage than the club
+    - Straight line throw
+    - Small arc at around a quater way to the player it starts to fall off
+    - Limit how fast it can move in air 
+    - Range on the bolder should be more mid range, since big and heavy object, ~5 times its height, play around with this range
+  - Movement: 
+    - Big slow walk, but still covering a lot of ground since he is so big
+    - Drags the club around gives an emphasis of weight
+    - No jump to big and heavy
+  - Death: 
+    - Drop club, falls to its knees, then falls on face 
+  - AI:
+    - Big priority, if they are approaching the player all other enemies support it and get out the way
+    - Only thing that would not give priority would be the final boss (if added)
+    - Patrolling, one spot or very small range
+    - Staying in one general area, sitting in a corner and just kind of looking around
+    - Small circle that he can randoming walk around in until the player is seen
+    - Small random distances to move at a time 
+    - If you cross them it holds grudges will keep following you
+    - Certain range he picks up a bolder and throws it, periodically if you stay far away
 
 ---
 
@@ -72,5 +95,3 @@
 [Any additional notes, thoughts, or ideas shared during the meeting]
 [Important reminders, announcements, or follow-up details]
 
--
--
