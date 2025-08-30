@@ -11,4 +11,4 @@ graph TD
     C -- Player Enters Attack Range (80%) --> F[Attack Stab]
     C -- Player Enters Attack Range (20%) --> G[Attack Spin]
     C -- Centralized Attack Command (50%) --> F[Attack Stab]
-    C -- Centralized Attack Command (50%) --> F[Attack Spin]
+    C -- Centralized Attack Command (50%) --> G[Attack Spin]
