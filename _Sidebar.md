@@ -14,6 +14,7 @@
 - [[Levels]]
 - [[Log-Line]]
 - [[Enemies]]
+- [[Lore]]
 
 ## UI
 - [[Wireframes]]
