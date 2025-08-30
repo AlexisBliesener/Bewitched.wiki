@@ -13,32 +13,13 @@
 
 ## 2. Discussion 
 ---
-### [Agenda Item 1]
+### Orge AI Discussion
 
 - **Key discussions:**
-
   - 
   -
 
 - **Decisions made:**
-
-  -
-  -
-
-- **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
-
----
-### [Agenda Item 2]
-
-- **Key discussions:**
-
-  - 
-  -
-
-- **Decisions made:**
-
   -
   -
 
