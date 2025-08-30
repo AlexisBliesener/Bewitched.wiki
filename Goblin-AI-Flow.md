@@ -1,6 +1,6 @@
 ```mermaid
 graph TD
-    A[Start] --> B{Is it working?}
+    A[Patrolling] --> B{Player Spotted}
     B -- Yes --> C[Keep it]
-    B -- No --> D[Fix it]
+    B -- No --> A[Patrolling]
     D --> B
