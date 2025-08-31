@@ -15,13 +15,12 @@
 
    * Click **"Add Level"** to add a new level.
    * Use the **dropdown** to select a level (The list comes from the Build Settings).
-   * Enable **"Is Randomized"** if you want levels to play in random order.
 5. To remove stages or levels, click **"Remove Stage"** or **"Remove Last Level"**.
 6. Changes are **automatically saved** to JSON and the latest data is loaded whenever the object is opened.
 
 **Notes for Designers:**
 
-* Randomized stages will not repeat levels.
+* Each stage load one random level from it and then it will move to the next stage.
 
 ---
 
@@ -30,7 +29,7 @@
 ### Accessing the Singleton
 
 ```csharp
-LevelManagerFull.Instance
+LevelManager.Instance
 ```
 
 ### Events
@@ -49,14 +48,14 @@ public class GameEventListener: MonoBehaviour
 {
     private void OnEnable()
     {
-        LevelManagerFull.Instance.OnLevelLoaded += HandleLevelLoaded;
-        LevelManagerFull.Instance.OnStageChanged += HandleStageChanged;
+        LevelManager.Instance.OnLevelLoaded += HandleLevelLoaded;
+        LevelManager.Instance.OnStageChanged += HandleStageChanged;
     }
 
     private void OnDisable()
     {
-        LevelManagerFull.Instance.OnLevelLoaded -= HandleLevelLoaded;
-        LevelManagerFull.Instance.OnStageChanged -= HandleStageChanged;
+        LevelManager.Instance.OnLevelLoaded -= HandleLevelLoaded;
+        LevelManager.Instance.OnStageChanged -= HandleStageChanged;
     }
 
     private void HandleLevelLoaded(string levelName)
@@ -76,7 +75,7 @@ public class GameEventListener: MonoBehaviour
 * **Load next level:**
 
 ```csharp
-LevelManagerFull.Instance.LoadNextLevel();
+LevelManager.Instance.LoadNextLevel();
 ```
 
 ---
