@@ -11,7 +11,7 @@
   - [ ] Ripped rags  
 - [ ] **Architecture**  
   - [ ] Walls (entryway wall, regular wall – small, large, prison cell entrance wall)  
-  - [ ] Floors (plane? terrain tools)  
+  - [x] Floors (plane? terrain tools)  
   - [ ] Steps along hallway  
   - [ ] Pillar  
 - [ ] Lights/torch/sconce  
