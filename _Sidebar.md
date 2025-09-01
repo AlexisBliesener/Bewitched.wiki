@@ -28,6 +28,7 @@
 ## Art
 - [[Color-Palettes]]
 - [[Mood-Board]]
+- [[Level-1-Environment-Checklist]]
 
 ## Audio
 - [[Sound-Design-Documentation]]
