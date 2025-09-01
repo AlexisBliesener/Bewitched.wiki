@@ -28,7 +28,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - [Primary skill](Player-Primary-Skill): Left mouse button, right trigger HOLDING OFF TILL NECESSARY
 - [Secondary skill](Player-Secondary-Skill): Right mouse button, left trigger HOLDING OFF TILL NECESSARY
 - Special skill: R, right bumper
-- Pause screen: esc, menu
+- Pause screen: esc, select
 
 ---
 
