@@ -2,6 +2,9 @@
 [Meetings Notes](Meeting-Notes-Template)
 
 ## Production
+
+- **Lead Meeting 9/1/2025:** [Slides](https://www.canva.com/design/DAGxvqu1W54/YQQRlVy6R2m-3qeC8l3QFA/edit?utm_content=DAGxvqu1W54&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+
 - **Orge AI Meeting 8/30/2025:**
   - [Notes](Orge-AI-Meeting-Notes)
 
