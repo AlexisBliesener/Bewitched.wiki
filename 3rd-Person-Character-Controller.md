@@ -24,11 +24,12 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 
 - [Movement](Player-Movement-Design): WASD, left analog stick
 - [Look around](Player-Camera-Design): Mouse, right analog stick
-- Jump: Space, A
+- Jump: Space, Controller right button
 - [Primary skill](Player-Primary-Skill): Left mouse button, right trigger HOLDING OFF TILL NECESSARY
 - [Secondary skill](Player-Secondary-Skill): Right mouse button, left trigger HOLDING OFF TILL NECESSARY
 - Special skill: R, right bumper
 - Pause screen: esc, select
+- Interact: F, controller down button
 
 ---
 
