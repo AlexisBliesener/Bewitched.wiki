@@ -58,6 +58,11 @@ _How do we know it’s working?_
 ---
 
 ### Designed Upgrades:
+[Upgrades Slice 1](Upgrades-Slice-1)
+
+
+
+### Summer time Upgrades
 Editable sheet is in the previous year Macro Design Chart. Will migrate to a new one during the semester.
 
 <img width="1961" height="1012" alt="image" src="https://github.com/user-attachments/assets/cd12d6b6-32bf-4c77-9917-631acd9f41f0" />
