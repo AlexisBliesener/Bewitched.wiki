@@ -13,3 +13,6 @@ graph TD
     C -- Centralized Attack Command (50%) --> G[Attack Spin]
     F -- Attack Over --> C[Surround]
     G -- Attack Over --> C[Surround]
+    A -- Alerted --> D[Searching]
+    D -- Player Spotted --> B[Chase]
+    A -- Player Heard --> D[Searching]
