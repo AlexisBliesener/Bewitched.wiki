@@ -52,7 +52,7 @@
 
 ### Primary: Club
 - **Type**: Short range swing
-- **Description**: Slams a massive club in a wide arc. Causes screen shake and knock back. 
+- **Description**: Slams a massive club in a wide arc. Causes knock back. 
   - Long wind-up before hitbox is enabled, around 1-2 seconds. Allow the player to see it and react to it, but not enough to always dodge it.
   - side to side swing 
 
