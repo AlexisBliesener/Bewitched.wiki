@@ -8,4 +8,4 @@ Use what you want from this! Just to generate ideas.
 
 [Level Manger System](Level-Manger-System)
 
-[Room System](https://github.com/AlexisBliesener/Bewitched/wiki/Room-System-Overview)
+[Room System](Room-System-Overview)
