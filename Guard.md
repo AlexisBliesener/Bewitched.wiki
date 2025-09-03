@@ -3,7 +3,7 @@
 ## Overview
 
 - **Name**: Guard  
-- **Type**: Long range  
+- **Type**: Mid range  
 - **Stage Range**: 1  
 - **Threat Level**: Moderate  
 - **Biome**: Prision
