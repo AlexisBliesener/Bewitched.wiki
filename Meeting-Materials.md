@@ -3,6 +3,9 @@
 
 ## Production
 
+- **AI Meeting 9/3/2025:**
+  - [Notes](AI-9-3-25-Meeting-Notes)
+
 - **Sprint 2 Meeting 9/2/2025:** [Slides](https://www.canva.com/design/DAGx2nig-Xw/Y_iUZyl0iZm548IzyQhqrQ/edit?utm_content=DAGx2nig-Xw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
   - [Notes](Sprint-2-Meeting-Notes)
 
