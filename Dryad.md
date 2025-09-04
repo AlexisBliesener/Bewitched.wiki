@@ -1,5 +1,3 @@
-# [Enemy Name]
-
 ## Overview
 
 - **Name**:  
