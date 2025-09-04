@@ -44,7 +44,7 @@
 
 ---
 
-## Combat Stats
+## Combat Stats (need to be tweaked still)
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
