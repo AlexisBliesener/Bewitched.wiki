@@ -1,11 +1,11 @@
 ## Overview
 
-- **Name**:  
-- **Type**:  
+- **Name**: Dryad 
+- **Type**:  Caster 
 - **Stage Range**: 
-- **Threat Level**:   
-- **Biome**:  
-- **Role**:  
+- **Threat Level**:  Medium-Extreme
+- **Biome**:  Root places
+- **Role**:  Harassment, area denial
 - **Concept**: [Concept Image](https://drive.google.com/file/d/1YRbsmZeGqWZ9-tEqvmsUvSPJYvLshcuv/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board)
 
@@ -14,13 +14,33 @@
 ## Behavior & AI
 
 ### Core Behavior
-- **Aggression Type**:  
-- **Attack Pattern**:  
+- **Aggression Type**:  Passive until spotted, large detection range, then will continue to try and get a shot at the player, keeping them at bay. At lower health, will become much more aggressive.
+- **Attack Pattern**:  Keeps her distance, throwing projectiles at the player. Uses her secondary barrier ability to block the player.
 
-### Movement
-- Ground / Airborne / Teleport  
-- Speed: 
-- Pathfinding: 
+
+- Behavior:
+  - Holding hands to the side in idle 
+  - Solitary
+  - Only show up by themselves in rooms, max 2 to a room
+  - Wants to stay off in corner on their own
+  - Not wanting to interact with others
+  - large detection area
+  - Roots in the environment lead to the Dryad
+  - Always locked after aggro 
+  - Keeps their distance at all possible when on normal heath
+  - Approaches when on low health, less time to dodge the projectiles
+    - wall goes behind player, not trying to block trying to trap 
+  - When at low health
+  - Gets desperate, "goes off the deep end"
+- Movement design:
+  - Quick, long and exaggerated strides
+  - moves in big bounds 
+  - triple jump esc movement first two jumps part
+
+### Movement Classification
+- Ground
+- Speed: Medium
+- Pathfinding: Will move around obstacles to get a clear shot at the player, hiding behind obstacles between shots.
 
 ---
 
@@ -39,17 +59,18 @@
 
 ## Abilities & Attacks
 
-### [Ability Name]
-- **Type**: (e.g., Ranged AoE, Cone Attack)  
-- **Description**:  
+### [Decayed Growth]
+- **Type**: Ranged  
+- **Description**: The Dryad will hurl clasp her hands and then push an orb of purple energy at the player in a direct line (palms up, fingers down, like pushing water gently). The orb will be destroyed upon contact with any environment surface or hitting the player. The orb travels at a speed that is double the original possession orb speed.
 
-### [Ability Name]
-- **Type**: (e.g., Buff, Teleport, Debuff)  
-- **Description**:  
+### [Nature's Blockade]
+- **Type**: Terrain creation
+- **Description**:  The Dryad will bend to one knee and place her hands on the ground before rising to her feet, and raising her hands with her. When doing this, a wall of roots will be raised from the ground at a location within range (max distance = 3 times height of the Dryad). The wall is very long across, about 2 times the Dryad's height, blocking line of sight and lasting 20 seconds. The wall will deal damage upon spawning, and also has hit points to be destroyed (About 2 times the Dryad's health pool to start). 
+  - Groot's wall from Marvel Rivals is an inspiration for this ability
 
 ---
 
 ## Death Behavior
 
-- **Death Effect**: (e.g., Explodes, leaves hazard, summons minions)  
+- **Death Effect**: Falls to the ground and roots pile over top and the roots pull it back into the earth 
 - **Item Drop Chance**: 
