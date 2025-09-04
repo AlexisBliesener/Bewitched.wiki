@@ -3,10 +3,10 @@
 ## Overview
 
 - **Name**: Guard  
-- **Type**: Mid range  
+- **Type**: close - Mid range  
 - **Stage Range**: 1  
 - **Threat Level**: Moderate  
-- **Biome**: Prision
+- **Biome**: Prison
 - **Role**: Defender  
 - **Concept Image**: [Guard](https://drive.google.com/file/d/1ARFMgRsci1JbEWoxNpG4TYZwZ1qrVu3q/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board)
@@ -16,17 +16,30 @@
 ## Behavior & AI
 
 ### Core Behavior
-- **Aggression Type**: Reactive  
-- **Attack Pattern**: Blocks if close, retreats to optimal range to throw spears
+- **Aggression Type**: Guarded, moves in a military fashion.
+- **Attack Pattern**: Blocks when approaching and when at a distance, closes distance to thrust his spear, then retreats after.
 
 ### Movement
 - Ground  
 - **Speed**: Moderate  
 - **Pathfinding**: Basic pathfinding with priority on maintaining distance  
+- Marches with a military cadence, shield at side, spear held straight up. 
+- Idle: standing at attention, shield half-raised, spear slightly tilted forward.
+- Patrols very rigidly or stands at attention at a post.
+- Moves in pairs or more
+
+- Behavior:
+  - When player is seen, approach and raise shield at certain point when close 
+  - When close enough go for a strike
+  - Approaches in defensive stance
+  - Shield wall, approach in lines grouping up
+  - Only one attacks at a time in the wall form, cycling on and off
+  - If by themself, they just cycle with themself 
+  - On low health go into defense hold shield and try to box them in
 
 ---
 
-## Combat Stats
+## Combat Stats (will come later)
 
 | Attribute       | Value    | Notes                                      |
 |----------------|----------|--------------------------------------------|
@@ -43,16 +56,23 @@
 
 ### Primary: Spear Thrust
 - **Type**: Mid range projectile attack  
-- **Description**: The Guard thrusts a steel-tipped spear forward.
+- **Description**: The Guard thrusts a steel-tipped spear forward. Range needs to be adjusted from pre-production, it was too long from there.
 
 ### Secondary: Block
 - **Type**: Close range defense  
 - **Description**: Raises shield to block incoming attacks when an enemy is within melee range. Reduces damage taken from the front. 
-  - Yellow light: Sheild slam to push player away so the player is in a distance. 
+  - The shield can be held as long as the player likes, but enemies will only hold it for a short time. 
+  - The longer the shield is held at the ready, the lower the damage reduction will be, starting from 100%. 
+  - While blocking, the guard moves at a much slower pace (about half-speed). 
+  - While blocking, the spear is held behind the guard, spear tip angled down to indicate that he will not attack. 
+
+
+
+  - Yellow light: Shield slam to push player away so the player is in a distance. 
 
 ---
 
 ## Death Behavior
 
-- **Death Effect**: Drops shield with a thud
+- **Death Effect**: Spear is knocked out of hand
 - **Upgrade Drop Chance**: 
