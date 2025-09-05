@@ -2,7 +2,7 @@
 
 - **Name**: Dryad 
 - **Type**:  Caster 
-- **Stage Range**: 
+- **Stage Range**: 2
 - **Threat Level**:  Medium-Extreme
 - **Biome**:  Root places
 - **Role**:  Harassment, area denial
