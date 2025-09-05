@@ -27,6 +27,7 @@
 - Idle: standing at attention, shield half-raised, spear slightly tilted forward.
 - Patrols very rigidly or stands at attention at a post.
 - Moves in pairs or more
+- **Jump**: none
 
 - Behavior:
   - When player is seen, approach and raise shield at certain point when close 
