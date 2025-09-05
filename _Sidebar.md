@@ -29,6 +29,7 @@
 - [[Color-Palettes]]
 - [[Mood-Board]]
 - [[Environment-Checklists]]
+- [[Art-Bible]]
 
 ## Audio
 - [[Sound-Design-Documentation]]
