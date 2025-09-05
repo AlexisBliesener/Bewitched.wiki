@@ -36,11 +36,13 @@
   - Quick, long and exaggerated strides
   - moves in big bounds 
   - triple jump esc movement first two jumps part
+- Jump: Same height as the witches jump
 
 ### Movement Classification
 - Ground
 - Speed: Medium
 - Pathfinding: Will move around obstacles to get a clear shot at the player, hiding behind obstacles between shots.
+
 
 ---
 
