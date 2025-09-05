@@ -75,5 +75,7 @@
 
 ## Death Behavior
 
-- **Death Effect**: Spear is knocked out of hand
+- **Death Effect**: 
+  - Shield and spear gets thrown
+  - guard get thrown up and back and falls
 - **Upgrade Drop Chance**: 
