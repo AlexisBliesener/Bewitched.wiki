@@ -31,7 +31,7 @@
   - Movement speed: 7
   - Acceleration: 6, accelerates quickly
   - Deceleration: 14, stops on a dime
-- Jumping: I don’t think the goblin will be jumping honestly, I think it would be neat if they have to always run around objects, because of how small they are. If this is too hard to do though, they should at least be able to get on top of small objects so they’re not locked in one position. I can see them being able to do more of a climb to get on top of small boxes and tables, just so the player can't completely escape them using high ground.
+- Jumping: Small jump that can get onto small obstacles. Shorter than witch jump.
 
 ---
 
