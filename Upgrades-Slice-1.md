@@ -8,5 +8,5 @@
 | No Limits  | Rare  | Enemy Augment | Increase Damage dealt while possessing enemies  | Increase damage multiplier | 1 Day |
 | Get Off of Me | Rare | Universal Augment | All knockback effects are increased  | Knockback effects are continually multiplied   | 1 Day |
 | Smarter Control  | Rare  | Enemy Augment   | Lowers the rate at which enemies' health depletes. Can not be 0   | Health lowers even slower. Halves current tick, so more of these upgrades will not be as impactful  | 2 Hours  |
-| Freeze Frame  | Ultra Rare  | Universal Augment  | When exiting an enemy, there will be a small time freeze where enemies can not move, but the player can.  | Longer Duration  | 1 Day |
-| Volatile Spirits  | Ultra Rare | Universal Augment  | When exiting an enemy, if a certain amount of time has passed, a large explosion will trigger against surrounding enemies, causing damage    | Larger explosion, more damage         | 2 Hours |
+| Swift Feet  | Uncommon  | Enemy Augment  | Increase speed of enemies while being possessed  | Increase speed gain  | 2 hours |
+| Bigger Boulders  | Uncommon | Enemy Augment  | The stun range of the Ogre's special ability is increased  | Increase the area of effect for stuns| 2 Hours |
