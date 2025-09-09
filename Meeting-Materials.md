@@ -5,7 +5,7 @@
 
 - **Sprint 3 Meeting 9/9/2025:**
   - [Notes](Sprint-3-Meeting)
-  - [Notes from Andrew](Andrew-Feedback-9/9/25)
+  - [Notes from Andrew](Andrew-Feedback-9_9_25)
 
 - **AI Meeting 9/3/2025:**
   - [Notes](AI-9-3-25-Meeting-Notes)
