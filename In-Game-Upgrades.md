@@ -1,7 +1,7 @@
 
 ### Status:
-- [x] Concept  
-- [ ] In development  
+- [ ] Concept  
+- [x] In development  
 - [ ] Playable  
 - [ ] Finalized  
 
@@ -14,6 +14,18 @@ In-game upgrades are collectible items that drop from defeated enemies during a 
 - Pick up the upgrade by pressing a button, integrating it into their build.
   - Two options of upgrades
 - Salvage the upgrade (if they don't want it), which returns a small portion of their decaying health as a reward for passing it up.
+
+Souls will drop when enemies are killed. These are the currency of the game. These can be used at alters which are the shops of the game. 
+
+An alter will be placed in a random room in each level. This is done to encourage the player to explore the whole level in order to achevie the build they want. 
+
+In the shop you can sell a certain amount of upgrades. This is will be a low amount to ensure you can not do a whole build swap in a single shop. In the shop there will be upgrades avaliable to buy. These will cost souls. 
+
+You upgrades will be capped to 5. This will be simular to a "charm" system. 
+
+Stacking of upgrades will be allowed. If you swap out an upgrade for a new one you will lose your stack.
+
+The pity system will ensure that the amount of upgrades drops per run is realitivly the same. 
 
 ---
 
