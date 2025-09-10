@@ -20,7 +20,7 @@ This level is supposed to be the beginning of the game. The lowest level of the 
 
 ## Measurements
 
-[Level-1-Measurements]
+[Level-1-Measurements](https://github.com/AlexisBliesener/Bewitched/wiki/Level-1-Measurements)
 
 ---
 
