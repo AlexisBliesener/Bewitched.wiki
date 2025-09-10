@@ -27,6 +27,8 @@ _What is the mechanic or system?_
 
 - The pity system will ensure that the amount of upgrades drops per run is realitivly the same. 
 
+- In game upgrades will be heavily meachanics based over stat based.
+
 ---
 
 ### Design Intent  
