@@ -1,0 +1,24 @@
+- Entry wall
+- regular wall
+- small prison cell entrance wall
+- large prison cell entrance wall
+- stairs
+- pillars
+- cell bars
+- celing
+- slanted celing (for over stairs)
+- Chains
+- Broken barrel
+- Broken bucket
+- Broken bed
+- ripped rags
+- torch
+- rubble x3
+- skull
+- bones x3
+- pedestal
+- statue
+- rotting chair
+- rotting table
+- old painting x2
+- cage
