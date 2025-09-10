@@ -41,6 +41,7 @@ _How does the player interact with it?_
 
 - When an enemy dies their is a chance for them to drop an upgrade, the upgrade system will react to how many items have dropped.
 - Walk over an upgrade to trigger the pickup options.
+- If the upgrade slots of full the option to swap is given.
 - Once picked up the upgrade will begin affecting the player immediately.
 - Picked up upgrades will appear in the upgrades UI.
 - All in game upgrades are stackable
