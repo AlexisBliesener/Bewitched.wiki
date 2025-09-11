@@ -64,3 +64,8 @@
 
 - **Death Effect**: Falls backward and drops a puff of green smoke as they hit the ground.
 - **Upgrade Drop Chance**: Low, they will be high in numbers so not as likely to drop something.
+
+---
+
+## AI Flowchart
+- 
