@@ -68,4 +68,4 @@
 ---
 
 ## AI Flowchart
-- 
+- [Goblin AI Chart](Goblin-AI-Flow)
