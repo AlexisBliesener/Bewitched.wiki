@@ -8,6 +8,7 @@
 - [[Google-Drive]]
 
 ## Design
+- [[Designer-Roles]]
 - [[Design-Pillars]]
 - [[Gameplay-References]]
 - [[Core-Mechanics-and-Systems]]
