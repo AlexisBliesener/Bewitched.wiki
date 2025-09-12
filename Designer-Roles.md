@@ -1,20 +1,18 @@
-Defining design roles:
-
-Tristan: Upgrades Designer
+## Tristan: Upgrades Designer
 - Upgrade system overall
   - drops
   - shops
   - soul 
 - Every smaller upgrade as a system itself
 
-June: Level Designer
+## June: Level Designer
 - levels
 - level systems like rooms and shop placement
 
-Strider: Combat Designer
+## Strider: Combat Designer
 - Player controller 
 - Player camera
 - enemies
 
-Zoie: UI Designer
+## Zoie: UI Designer
 - Everything UI
