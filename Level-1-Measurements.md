@@ -1,7 +1,7 @@
 - Entry wall: Height of 11.5 Units, Length of 7.5 Units, Width of 2 Units
-- regular wall: Height of 10 units, Length of 15 Units, Width of 1
-- small prison cell entrance wall: Height of 3 Units, Length of 4 Units, Width of 1
-- large prison cell entrance wall: Height of 3-6 Units, Length of 8 Units, Width of 1
+- regular wall: Height of 10 units, Length of 15 Units, Width of 0.6
+- small prison cell entrance wall: Height of 3 Units, Length of 4 Units, Width of 0.6
+- large prison cell entrance wall: Height of 3-6 Units, Length of 8 Units, Width of 0.6
 - stairs: Height Of 2 Units, Length of 3 Units, Width of 5 Units
 - pillars: Height of 4 Units, Length of 2 Units, Width of 2 Units
 - cell bars: Height of 5 Units, Length of 5.5 Units, Width of 0.5 Units
