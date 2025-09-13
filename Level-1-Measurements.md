@@ -13,14 +13,14 @@ NOTE: From here on out this stuff is not already in the game so apologies if thi
 - Chains: Height of 4-6 Units, Length of 1 Unit, Width of 1 Unit
 - Broken barrel: Height of 2 Units, Length of 1.5 Units, Width of 1.5 Units
 - Broken bucket: Height of 1 Unit, Length of 1 Unit, Width of 1 Unit
-- Broken bed: 
+- Broken bed: Height of 2 Units, Length of 4 Units, Width of 2 Units
 - ripped rags: Height of 0.2 Units, Length of 2 Units, Width of 1 Unit
-- torch: 
-- rubble x3:
+- torch: Height of 1.5 Units, Length of 0.5 Units, Width of 0.5 Units
+- rubble x3: Height of 4-6 Units, Length of 6-8 Units, Width of 4 Units
 - skull: Height of 1 unit, Length of 1 Unit, Weight of 1 Unit
-- bones x3: 
-- pedestal:
-- statue:
+- bones x3: height of 1 Unit, Length of  2 Units, Width of 2 Units
+- pedestal: Height of 3 Units, Length of 2 Units, Width of 2 Units
+- statue: If Crumbled: Height of 2-3 units, Length of 2 Units, Width of 3 Units, If Standing: Height of 6 Units, Length of 2 Units, Width of 2 Units
 - rotting chair: Height of 2.5 Units, Length of 1 Unit, Width of 1 Unit
 - rotting table: Height of 2.5 Units, Length of 5 Units, Width of 2.5 Units
 - old painting x2: Height of 4 Units, Length of 6 Units, Width of 1 Units 
