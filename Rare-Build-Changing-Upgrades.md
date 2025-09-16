@@ -36,6 +36,10 @@ _How does the player interact with it?_
 
 ---
 
+### Upgrade Pages
+
+[Explosion Upgrade](https://github.com/AlexisBliesener/Bewitched/wiki/Rare-Build-Changing-Upgrade-%231)
+
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 
