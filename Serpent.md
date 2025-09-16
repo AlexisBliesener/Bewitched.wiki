@@ -58,6 +58,7 @@
   - If the character being constricted has a jump, the character can spam their jump to get out of this grab, such as the Witch/Hag or Dryad.
   - The coil will last about 2 seconds max, having a tick of damage every half second. A full coil's damage will deal about the same as a bite attack.
   - If the coil would kill all targets within it's grasp, the coil will end early, entering it's uncoil animation. For instance, if the player was in another enemy body, this uncoil animation would give them a chance to get away before getting instantly killed as the witch.
+    - Search up Viper tongue grab from XCOM 2, this is the exact inspiration for this ability
 ---
 
 ## Death Behavior
