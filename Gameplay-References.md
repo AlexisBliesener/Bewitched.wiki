@@ -7,6 +7,35 @@ It serves as a **shared design vocabulary** and reference point for discussions,
 
 ---
 
+## *Batman: Arkham Asylum*
+
+**Mechanic(s) or Feature(s) Referenced:**  
+- [Character controller](3rd-Person-Character-Controller)
+- [Enemy design](AI-Enemies)
+
+**Why It’s Relevant:**
+All of the games in the Batman: Arkham series feature a fast and fluid combat system with an over-the-shoulder camera perspective. Instead of focusing on landing high-damage combos, difficulty comes from the player's ability to control the battle and counter incoming attacks. The character controller helps the player hit their enemies, without worrying about precisely aiming or locking on to an enemy, which allows them to handle battle scenes with a high number of enemies. It manages this without making the player feel unstoppable; if the player fails to defend against incoming attacks they can be easily taken down.
+
+**Video or Visual Link (if available):**  
+
+
+**Notable Details:**  
+- What works well:  
+  - Fluid combat that lets the player feel effective but not invulnerable
+  - Focus on controlling the encounter rather than landing elaborate combos
+  - While playing on controller, the camera dynamically frames the action so the player is not confused
+- What could be improved:  
+  - The animation sets are very complicated, and will need to be simplified for our budget
+  - The high amount of hit magnetism can feel overbearing at times, making it too easy to target enemies
+  - parry windows and startup frames could be reduced to ramp up the difficulty
+- How it inspires our design:
+  - Bewitched will prioritize a tight, responsive feel in our player controller to support fluid movement and combat.
+  - Bewitched will feature several enemies attacking the player at once, and the player must have a way to deal with them without feeling overpowered.
+  - Bewitched will utilize a similar camera angle to give the player a complete picture of the battlefield.
+  - Players should be switching between offense and defense, attacking enemies then defending against incoming attacks.
+
+---
+
 ## *Risk of Rain 2*
 
 **Mechanic(s) or Feature(s) Referenced:**  
@@ -112,9 +141,11 @@ The Possessor class introduces a unique mechanic where the player can take contr
 
 **Mechanic or Feature Referenced:**  
 - [Enemy design](AI-Enemies)
+- General flow of combat
 
 **Why It’s Relevant:**  
 The enemy design in Hades combines visual clarity, gameplay readability, and thematic cohesion. Each enemy has a distinct silhouette, color palette, and animation style that telegraphs its behavior and threat level, even amidst chaotic combat. This is especially important for fast-paced action games, where players must make split-second decisions. Additionally, enemy types feel like they belong to their respective biomes, reinforcing environmental storytelling.
+Additionally, Hades stands as an example of how to create a dynamic combat scenario with a fairly limited player compared to AAA titles. The player has a relatively low movelist, which is important to keep in mind when considering scope.
 
 **Video or Visual Link (if available):**  
 ...
@@ -132,5 +163,6 @@ The enemy design in Hades combines visual clarity, gameplay readability, and the
   - Assign clear roles to enemies to add strategic depth. 
   - Focus on animations cues to communicate attack patterns.
   - Create cohesion between level design and combat.
+  - Alternate between attacking enemies and evading damage.
 
 ---
