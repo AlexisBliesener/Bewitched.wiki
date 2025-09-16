@@ -43,6 +43,7 @@ _What other mechanics or systems does this connect to?_
 - [Enemies](AI-Enemies): The player will take on the form, movement, and abilities of possessed enemies.
 - [In Game Upgrade System](In-Game-Upgrades): Upgrades may affects host decay rate, possession cooldown rate, etc.
 - UI: Possession cool down rate will be shown, abilities of possessed enemies will be shown.
+- Kickback damage: When dying while possessing an enemy, the witch will receive some damage from this happening.
 
 ---
 
