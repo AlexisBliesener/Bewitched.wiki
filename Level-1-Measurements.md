@@ -25,3 +25,9 @@ NOTE: From here on out this stuff is not already in the game so apologies if thi
 - rotting table: Height of 2.5 Units, Length of 5 Units, Width of 2.5 Units
 - old painting x2: Height of 4 Units, Length of 6 Units, Width of 1 Units 
 - cage: Height of 3.5 Units, Length of 1.5 Units, Width of 1.5 Units
+
+- event room: 60 x 60 
+- store alter: 6 x depth 2 x height 1.5
+- upgrades drops: 1 x 1 x 1
+- soul drops: 0.2 x 0.2 x 0.2 
+- corner ceiling: height 4 x 6 x 6 
