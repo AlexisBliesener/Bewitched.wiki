@@ -1,4 +1,4 @@
-[Gameplay UI Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
+[HUD UI Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=0-1&t=cz1QSKsHXXh3OSnC-1)
 
 ---
 
