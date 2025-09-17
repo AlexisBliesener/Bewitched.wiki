@@ -4,7 +4,7 @@
 ## Production
 
 - **Sprint 4 Meeting 9/16/2025:**
-  - [Notes]()
+  - [Notes](Sprint-4-Meeting)
   - [Andrew Notes](Andrew-Notes-Start-of-Sprint4)
 
 - **AI Meeting 9/10/2025:**
