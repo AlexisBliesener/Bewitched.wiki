@@ -5,6 +5,7 @@
 
 - **Sprint 4 Meeting 9/16/2025:**
   -[Notes]()
+  -[Andrew Notes](Andrew-Notes-Start-of-Sprint4)
 
 - **AI Meeting 9/10/2025:**
   - [Notes](AI-9-10-25-Meeting-Notes)
