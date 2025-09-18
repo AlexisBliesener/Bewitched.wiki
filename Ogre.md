@@ -73,3 +73,6 @@
 - **Death Effect**: Falls to the ground with a shockwave that knocks back nearby players and enemies. 
   - Drops to knees and drops club alongside it, before falling face first into the ground. The animation in total should take around 2-3 seconds, longer than the club swing, and deals about the same amount of damage as a club swing, if not a little less.
 - **Upgrade Drop Chance**: 
+
+## AI Flowchart
+- [Ogre AI Chart](Ogre AI Flow)
