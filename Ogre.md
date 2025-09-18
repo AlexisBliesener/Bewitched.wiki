@@ -75,4 +75,4 @@
 - **Upgrade Drop Chance**: 
 
 ## AI Flowchart
-- [Ogre AI Chart](Ogre AI Flow)
+- [Ogre AI Chart](Ogre-AI-flow)
