@@ -32,6 +32,8 @@ _How does the player interact with it?_
 - Cone ability when tapped, that narrows into a hitscan when held.
 - Enemy or crosshair lights up when hovering over a valid target.
 - Usable with any action in witch state, or while possessing an enemy at 25% hp or lower
+- Captured enemies start with full HP
+- Upon capturing an enemy, player gains a significant damage boost for 5 seconds
 - Indicator in UI to show that it is ready to use, maybe like an ability icon that has a cooldown on it
 - Looks like the game freezes for a few frames to give some punch to the possession, and maybe a small animation or particle effect to show the witch going into the enemy, an effect reminiscent of Mario Odyssey.
 - Cooldown Timer is only active when outside of enemies.
