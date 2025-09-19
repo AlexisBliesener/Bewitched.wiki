@@ -3,6 +3,9 @@
 
 ## Production
 
+- **Thursday Class Meeting 9/18/2025:**
+  - [Notes](Notes-9-18-25)
+
 - **Sprint 4 Meeting 9/16/2025:**
   - [Notes](Sprint-4-Meeting)
   - [Andrew Notes](Andrew-Notes-Start-of-Sprint4)
