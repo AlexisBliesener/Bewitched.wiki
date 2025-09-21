@@ -23,7 +23,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 ### Controls & Input  
 
 - [Movement](Player-Movement-Design): WASD, left analog stick
-- [Look around](Player-Camera-Design): Mouse, right analog stick
+- [Look around](Player-Camera-Design): Mouse, right analog stick. See [Dynamic Camera System](https://github.com/AlexisBliesener/Bewitched/wiki/Dynamic-Camera-System) for details
 - Jump: Space, Controller right button
 - [Primary skill](Player-Primary-Skill): Left mouse button, right trigger HOLDING OFF TILL NECESSARY
 - [Secondary skill](Player-Secondary-Skill): Right mouse button, left trigger HOLDING OFF TILL NECESSARY
