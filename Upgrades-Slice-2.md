@@ -1,8 +1,8 @@
 | Name of Upgrade | Rarity | Type of Upgrade | Description | How Stacking Works | Scope | Complete |
 |:----------------|:-------|:----------------|:------------|:-------------------|:------|:---------|
-|   |   |   |   |  |   | No |
-|   |   |   |  |  |  | No |
-|    |   |    |     |     |   | No |
+| Enhanced Magic  | Common  | Witch Augment  | Increase the range of the Witch's possession range by 15%  | Continue to increase by same percentage | 1 Hour  | No |
+| The Plague  | Uncommon  | Universal Augment  | Increase the stacks of all poison effects added by +1 | Further add +1 stack of poison | 1 Hour | No |
+|    | Uncommon  | Universal Augment   | Every time you strike an enemy, apply a stack of poison.    |  Further increase the number of poison stacks added   | 1 Hour  | No |
 |   |    |   |    |  |  | No |
 |  |   |   |  |    |  | No |
 |  |   |  |  |  |  | No |
@@ -10,3 +10,7 @@
 |   |  |   |    |   |  | No |
 |  |  |   |  |  |  | No |
 |   |  |   |   |  | | No |
+
+
+# Poison
+Poison is a new status effect that can be applied that deals continuous damage. For each stack of poison, an enemy will take 1% max health damage every half second. Each stack of poison lasts for 10 seconds. Applying new stacks does not refresh the time each stack is applied.
