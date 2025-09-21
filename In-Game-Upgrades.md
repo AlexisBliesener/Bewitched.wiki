@@ -75,6 +75,8 @@ _How do we know it’s working?_
 ### Designed Upgrades:
 [Upgrades Slice 1](Upgrades-Slice-1)
 
+[Upgrades Slice 2](Upgrades-Slice-2)
+
 
 
 ### Summer time Upgrades
