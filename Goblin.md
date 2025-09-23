@@ -44,6 +44,7 @@
 | Armor            | 0 | No armor; relies on speed to survive         |
 | Attack Cooldown  |  | Fast attack rate in melee                    |
 | Range            |  | Short                                        |
+| Magnetism        |  | high                                         |
 | Speed            | 7 | High base speed; even faster during rolls    |
 
 ---
@@ -52,11 +53,15 @@
 
 ### Primary: Stab
 - **Type**: Short range point attack  
-- **Description**: Quickly lunges forward with a dagger for a precise poke. Can chain attacks in rapid succession if not interrupted, becoming more of a flurry of swings after the initial lunge. Should pull back after being hit or if isolated.
+- **Description**: Quickly lunges forward with a dagger for a quick poke. Can chain attacks in rapid succession if not interrupted, becoming more of a flurry of swings after the initial lunge. Should pull back after being hit or if isolated.
 
 ### Secondary: Spin
 - **Type**: Close range area. 
 - **Description**: Performs a wild spin attack with slightly larger range than the goblins hitbox, hitting all nearby targets. Can combo with other nearby Goblins. The goblin will start spinning towards the player but will taper off in a random direction to indicate them being dizzy. Slower speed than the goblins default speed.
+
+~~### Potential Revised Secondary (currently out of scope): Dodge/Deflect
+- **Escape tool**
+- **Description**: Performs a short spin dodge (or parry) with no attached hitbox. While using this move, goblin is able to push through the collision boxes of other enemies, allowing it to slip out of dangerous situations. Invulnerable to attacks during the first 1/3-1/2 of the move.~~
 
 ---
 
