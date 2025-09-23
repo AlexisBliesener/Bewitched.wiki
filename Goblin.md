@@ -7,7 +7,7 @@
 - **Stage Range**: 1, 2, 3  
 - **Threat Level**: Low to Moderate  
 - **Biome**: Prison, Caverns, Ritual laboratory
-- **Role**: General enemy to connect all levels 
+- **Role**: General enemy to connect all levels. Quick, Chaotic, Easy to Use 
 - **Concept Image**: [Goblin](https://drive.google.com/file/d/11c98shJL8tWZFgWSHciDU0prxilyKxiY/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board) 
 
