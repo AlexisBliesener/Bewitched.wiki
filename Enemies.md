@@ -11,8 +11,8 @@
   - mid range
 - [Spider](Spider) yellow light
   - control 
-- [Dryad](Dryad) 
-  - long range
+- ~~[Dryad](Dryad)~~ (Save for level 2 event?)
+  - ~~long range~~
 
 ## Level 2, Caverns:
 - [Ogre](Ogre)
