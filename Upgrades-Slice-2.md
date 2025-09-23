@@ -5,7 +5,7 @@
 |  Super Spreader  | Uncommon  | Universal Augment   | Every time you strike an enemy, apply a stack of poison.    |  Further increase the number of poison stacks added   | 1 Hour  | No |
 | Patient Zero  | Common   | Universal Augment  |  Possessing a new enemy also inflicts the enemy with 5 stacks of poison  | Increase the number of stacks of poison inflicted by +3 | 1 Hour | No |
 | Off Guard | Rare  | Enemy Augment  | Increase the damage and stun effect when hitting an enemy that is winding up for an attack  | Further increase the damage and stun effect | 1 Hour | No |
-|  |   |  |  |  |  | No |
+| Hard Walls | Rare  | Universal Augment | If a knockback effect would put an enemy into an object, deal additional damage and stun the enemy| Increase the amount of damage  | 2 hours | No |
 |  |  |  | |   | | No |
 |   |  |   |    |   |  | No |
 |  |  |   |  |  |  | No |
