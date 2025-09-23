@@ -39,6 +39,7 @@
 | Armor            |  | Natural scales provide slight resistance   |
 | Attack Cooldown  |  | Alternates between bite and coil           |
 | Range            |  | Mid-range coil strike zone                 |
+| Magnetism        |  | Very High                                  |
 | Speed            |  | Glides quickly when aggressive             |
 
 ---
@@ -50,15 +51,16 @@
 - **Description**: Coils backwards, staying on the ground, bringing it's body together, then shooting forward to bite the target in front of it. Shorter range attack. Telegraphed through the coil to the side.
 
 ### Secondary: Snag and Drag
-- **Type**: Mid range, small area  
+- **Type**: short - Mid range, small area  
 - **Description**: 
   - The serpent will rise upwards, raising it's head off the ground, about half of the body following, like a snake charmer or cobra that rears to strike. 
   - It will then shoot a tongue forward, reaching out to grab anything at medium range, aimed with the crosshair. Upon reaching it's full range, or running into something, a small area hitbox will grab anything within a small area, but large enough to possibly grab a few enemies.
   - The serpent will reel them in, and then coil around the enemy(ies) and begin to strangle them.
-  - If the character being constricted has a jump, the character can spam their jump to get out of this grab, such as the Witch/Hag or Dryad.
-  - The coil will last about 2 seconds max, having a tick of damage every half second. A full coil's damage will deal about the same as a bite attack.
+  - ~~If the character being constricted has a jump, the character can spam their jump to get out of this grab, such as the Witch/Hag or Dryad.~~
+  - The coil will last about 2 seconds max, dealing a tick of damage 3 times per second. Damage is a bonus, CC is the point.
   - If the coil would kill all targets within it's grasp, the coil will end early, entering it's uncoil animation. For instance, if the player was in another enemy body, this uncoil animation would give them a chance to get away before getting instantly killed as the witch.
     - Search up Viper tongue grab from XCOM 2, this is the exact inspiration for this ability
+  - Player can possess another enemy without exiting this state. Both the Serpent and it's coiled enemy will remain restrained
 ---
 
 ## Death Behavior
