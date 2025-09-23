@@ -28,3 +28,5 @@
 - Upgrades UI added
 - Upgrades application to player added
 - Enemies now work on multiple floors 
+- Blockout model added for upgrade drop
+- Blockout model added for soul drop
