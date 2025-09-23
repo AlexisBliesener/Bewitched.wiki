@@ -23,9 +23,9 @@
   - No jump to big and heavy
 - **Attack Pattern**: Winds up attacks with slow tells, uses large swings and ranged throws to keep players at bay.
   - This attack should have a 1-2 second windup, as well as a 4 second cooldown after attacking, but do huge damage.
-  - Can not change direction once locked in. 
-  - Certain range he picks up a bolder and throws it (secondary attack), periodically if you stay far away
+  - Can not change direction once locked in.
   - In close range will choose primary club attack
+  - If the player is attacking nearby, it will wind up and then stomp
 
 ### Movement
 - Ground, heavy and slow, winds up into everything, screen shake on steps and attacks  
@@ -43,7 +43,8 @@
 | Damage           |  | Devastating if not dodged                         |
 | Armor            |  | Slight mitigation                                 |
 | Attack Cooldown  | 4 | Long windup with big payoff                       |
-| Range            |  | Close with club, mid with rock throw              |
+| Range            |  | Close-mid with club. Large sweeping arcs           |
+| Magnetism        |  | Low. does not need to move far to land hits        |
 | Speed            | 2 | Very slow movement                                |
 
 ---
@@ -51,20 +52,20 @@
 ## Abilities & Attacks
 
 ### Primary: Club
-- **Type**: Short range swing
-- **Description**: Slams a massive club in a wide arc. Causes knock back. 
+- **Type**: Mid range swing
+- **Description**: Swings a massive club in a wide arc. Causes knock back. 
   - Long wind-up before hitbox is enabled, around 1-2 seconds. Allow the player to see it and react to it, but not enough to always dodge it.
+   - Skip when the player is controlling it, keep the startup less than half a second
   - side to side swing 
+  - too slow to easily interrupt telegraphs from enemies on reaction
 
-### Secondary: Throw
-- **Type**: Mid range projectile  
-- **Description**: Picks up a boulder and hurls it in a straight line with slight arc at the end. Crashes down for area damage on impact. Leaves behind a small debris hazard for a few seconds.
-  - Debris should last around 6-7 seconds if we do end up doing this
-  - bolder about the same height of the witch model, looks like it could crush you when hit
-  - Half or quater amount of damage than the club
-  - Straight line throw
-  - Small arc at around a quater way to the player it starts to fall off
-  - Range on the bolder should be more mid range, since big and heavy object, ~5 times its height, play around with this range
+### Secondary: Stomp
+- **Type**: Short range stun
+- **Description**: Quickly stomps the ground. All targets within a short radius are paralyzed, leaving them open to a powerful hit.
+  - Fast enough to interrupt the windup of enemy attacks
+  - Very low or no damage, primarily a CC ability
+  - Enemies are stunned for 30-60 frames, player for half of that
+  - less range then club, but still respectable
 
 ---
 
@@ -76,3 +77,6 @@
 
 ## AI Flowchart
 - [Ogre AI Chart](Ogre-AI-flow)
+
+## Encounter
+- 
