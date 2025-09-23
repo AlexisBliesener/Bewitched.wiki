@@ -6,6 +6,7 @@
 - [[Capacity]]
 - [[How-To-Markdown]]
 - [[Google-Drive]]
+- [[Change-Logs]]
 
 ## Design
 - [[Designer-Roles]]
