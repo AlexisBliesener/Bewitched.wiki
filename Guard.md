@@ -7,7 +7,7 @@
 - **Stage Range**: 1  
 - **Threat Level**: Moderate  
 - **Biome**: Prison
-- **Role**: Defender  
+- **Role**: Defender, safe, holds down ground  
 - **Concept Image**: [Guard](https://drive.google.com/file/d/1ARFMgRsci1JbEWoxNpG4TYZwZ1qrVu3q/view?usp=sharing)
 - **Mood Board**: [Mood Board](Mood-Board)
 
@@ -33,8 +33,9 @@
   - When player is seen, approach and raise shield at certain point when close 
   - When close enough go for a strike
   - Approaches in defensive stance
-  - Shield wall, approach in lines grouping up
-  - Only one attacks at a time in the wall form, cycling on and off
+  - ~~Shield wall, approach in lines grouping up~~
+  - ~~Only one attacks at a time in the wall form, cycling on and off~~
+  - Should generally operate separately from other guards, to encourage the player to go around the shield
   - If by themself, they just cycle with themself 
   - On low health go into defense hold shield and try to box them in
 
@@ -49,7 +50,8 @@
 | Armor           |  | Reduces incoming damage slightly           |
 | Attack Cooldown |  | Between spear throws                       |
 | Range           |  | Long                     |
-| Speed           |  | Moves slower when blocking                 |
+| Magnetism       |  | Low                      |
+| Speed           |  | Low-medium. Moves slower when blocking                 |
 
 ---
 
@@ -61,10 +63,11 @@
 
 ### Secondary: Block
 - **Type**: Close range defense  
-- **Description**: Raises shield to block incoming attacks when an enemy is within melee range. Reduces damage taken from the front. 
-  - The shield can be held as long as the player likes, but enemies will only hold it for a short time. 
-  - The longer the shield is held at the ready, the lower the damage reduction will be, starting from 100%. 
-  - While blocking, the guard moves at a much slower pace (about half-speed). 
+- **Description**: Raises shield to block incoming attacks when an enemy is within melee range. Stops damage taken from the front. 
+  - The shield can be held as long as the player likes. Enemies will generally hold it while close to the player, unless they are attacking
+  - Cannot change facing direction while blocking. Does not block damage from the side, allowing the block to be countered by clever mobility.
+  - If the shield is raised right before an attack hits it, the enemy who attacked is Stunned, giving an opportunity to follow-up
+  - While blocking, the guard moves at a much slower pace (about 1/3-speed). 
   - While blocking, the spear is held behind the guard, spear tip angled down to indicate that he will not attack. 
 
 
