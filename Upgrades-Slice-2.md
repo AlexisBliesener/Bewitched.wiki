@@ -7,9 +7,9 @@
 | Off Guard | Rare  | Enemy Augment  | Increase the damage and stun effect when hitting an enemy that is winding up for an attack  | Further increase the damage and stun effect | 1 Hour | No |
 | Hard Walls | Rare  | Universal Augment | If a knockback effect would put an enemy into an object, deal additional damage and stun the enemy| Increase the amount of damage  | 2 hours | No |
 | Shock and Awe | Uncommon | Universal Augment | Parrying an enemy inflicts 3 stacks of burn on the enemy | Increase the amount of stacks inflicted  | 2 hours | No |
-|   |  |   |    |   |  | No |
-|  |  |   |  |  |  | No |
-|   |  |   |   |  | | No |
+| Anarchy  | Common | Universal Augment  | Damage dealt against Event/Boss enemies is increased by 10%   | Increase damage by a further 10% for each stack  | 2 hours | No |
+| Chain Hopping | Rare | Universal Augment  | Every time the player switches possession targets, add a 3% damage increase to the opening damage bonus. This bonus stacks every time the player switches targets while this bonus is still active.  | Increase the bonus by 1% every stack after | 2 hours | No |
+| Glass Cannon  | Rare | Universal Augment  | Half the Witch's total health. Increase all damage done by 100%  | Further half the player's total health and double damage | 4 hours | No |
 
 
 # Poison
