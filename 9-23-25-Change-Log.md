@@ -25,7 +25,6 @@
 - Upgrade drop block out model added
 - Soul drop block out model added
 - Goblin secondary attack added
-- Opening upgrades UI SFX added
 - Upgrades UI added
 - Upgrades application to player added
 - Enemies now work on multiple floors 
