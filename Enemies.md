@@ -5,7 +5,7 @@
   - mid range
 - [Goblin](Goblin)
   - short range
-- [Ogre](Ogre) (event)
+- [Ogre](Ogre) ([Event](https://github.com/AlexisBliesener/Bewitched/wiki/Encounter-Enemies))
   - mid range
 - [Bandit](Bandit) yellow light
   - mid range
@@ -19,7 +19,7 @@
   - mid range
 - [Goblin](Goblin)
   - short range
-- [Dryad](Dryad) Event
+- [Dryad](Dryad) [Event](https://github.com/AlexisBliesener/Bewitched/wiki/Encounter-Enemies)
   - long range
 - [Spider](Spider)  yellow light
   - control 
@@ -37,7 +37,7 @@
   - long range
 - [Slime](Slime) yellow light
   - control
-- [Chimera](Chimera) (final boss, event) yellow light highest priority
+- [Chimera](Chimera) (final boss, [Event](https://github.com/AlexisBliesener/Bewitched/wiki/Encounter-Enemies)) yellow light highest priority
 
 ---
 ## Enemy Design Philosophy:
