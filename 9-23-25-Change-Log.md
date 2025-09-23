@@ -1,5 +1,3 @@
-# Things Changed In 9/23/25 Build
-
 - Gameplay is now based around controller
 - Camera has been reworked to simulate the same camera system in Arkham Ayslum
 - Possess has changed to a charge up system
