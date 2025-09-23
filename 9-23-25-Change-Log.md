@@ -1,9 +1,9 @@
 - Gameplay is now based around controller
-- Camera has been reworked to simulate the same camera system in Arkham Ayslum
+- Camera has been reworked to simulate the same camera system in Arkham Asylum
 - Possess has changed to a charge up system
   - Starts out a low range wide spread
   - As you hold the possession button the aim focuses in to long range small spread
-- Vamprism upgrade has been added
+- Vampirism upgrade has been added
 - Soul (in game currency) drops added
 - Upgrades now require interact to pick up
 - All goblin animations keyframes have been added
