@@ -33,6 +33,7 @@ _What other mechanics or systems does this connect to?_
 - [Possession](Possession): The player can possess these enemies taking over their movement, abilities, and  health.
 - [3rd Person Character Controller](3rd-Person-Character-Controller): The player controller will move seamlessly into enemies to control them when possessed.
 - [Health System](Health-System): Enemies will be able to hurt the player, the player becomes the enemy that is being possessed.
+- [Encounter Enemies](https://github.com/AlexisBliesener/Bewitched/wiki/Encounter-Enemies): Specific enemies elevated to boss fights
 
 ---
 
