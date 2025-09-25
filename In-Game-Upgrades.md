@@ -58,6 +58,7 @@ _What other mechanics or systems does this connect to?_
 - [Player stats/abilities](3rd-Person-Character-Controller): picking up upgrades adds to the player’s active abilities or stat modifiers.
 - [UI System](UI-System): displays upgrade prompt, icon, and description.
 - [Level Loading System](Level-Variation-System): choices carry weight for the current run only.
+- [Shop System](Shop-System): How to pick and choose your own upgrades, with slightly less randomization during the runs
 
 ---
 
