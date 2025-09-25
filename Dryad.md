@@ -79,10 +79,10 @@ Proposed Redesign
   - Low or no damage
   - Alternate take: could push spores out in a radius around her, hitting enemies on all sides of her.
 
-### [Nature's Blockade]
-- **Type**: Terrain creation
-- **Description**:  The Dryad will bend to one knee and place her hands on the ground before rising to her feet, and raising her hands with her. When doing this, a wall of roots will be raised from the ground at a location within range (max distance = 3 times height of the Dryad). The wall is very long across, about 2 times the Dryad's height, blocking line of sight and lasting 20 seconds. The wall will deal damage upon spawning, and also has hit points to be destroyed (About 2 times the Dryad's health pool to start). 
-  - Groot's wall from Marvel Rivals is an inspiration for this ability
+~~### [Nature's Blockade]~~
+~~- **Type**: Terrain creation~~
+~~- **Description**:  The Dryad will bend to one knee and place her hands on the ground before rising to her feet, and raising her hands with her. When doing this, a wall of roots will be raised from the ground at a location within range (max distance = 3 times height of the Dryad). The wall is very long across, about 2 times the Dryad's height, blocking line of sight and lasting 20 seconds. The wall will deal damage upon spawning, and also has hit points to be destroyed (About 2 times the Dryad's health pool to start). ~~
+ ~~ - Groot's wall from Marvel Rivals is an inspiration for this ability~~
 
 ---
 
