@@ -81,6 +81,7 @@ _How do we know it’s working?_
 
 ### Summer time Upgrades
 Editable sheet is in the previous year Macro Design Chart. Will migrate to a new one during the semester.
+## These are no longer accurate or applicable!
 
 <img width="1961" height="1012" alt="image" src="https://github.com/user-attachments/assets/cd12d6b6-32bf-4c77-9917-631acd9f41f0" />
 
