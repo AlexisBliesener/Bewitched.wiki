@@ -12,13 +12,18 @@ _What is the mechanic or system?_
 Placed throughout the level at certain locations is an altar for the witch to gather power at. Upon interacting with it, it will open up our shop UI, where the player will be presented with 5 options to buy from. These items are randomly chosen based on probability.
 
 Players will also have the chance to sell a certain number of upgrades they have already gathered up to this point. The current number is set at 2 per shop. 
+  - Upgrades can be sold for the same amount their rarity would be sold for. If you sell an upgrade, you must sell your entire stock of the upgrade.
+
+The shop has a reroll system to search for different upgrades. Upgrades are not guaranteed to not show up again, and the re-roll will cost more each time you use the option.
+  - First reroll costs 10
+  - Each reroll costs 10 more for every time after.
 
 | Upgrade Rarity | Probability of showing up | Cost of Upgrade |
 |:-----------|:------------:|------------:|
-| Common      | 50%     | Text        |
-| Uncommon  | 30%   | More text   |
-| Rare  | 15%   | More text   |
-| Ultra-rare  | 5%   | More text   |
+| Common      | 50%     | 50    |
+| Uncommon  | 30%   | 80  |
+| Rare  | 15%   | 130  |
+| Ultra-rare  | 5%   | 200   |
 
 
 ---
@@ -26,17 +31,22 @@ Players will also have the chance to sell a certain number of upgrades they have
 ### Design Intent  
 _What purpose does it serve?_  
 
+Allows the player to customize their build to some degree, but still has a random element so that a certain build can not be forced every game.
 
 ---
 
 ### Controls & Input  
 _How does the player interact with it?_  
 
+This UI should be able to be fully moved around with on controller. Hovering over a current upgrade would give the option to sell the stack for what it would currently be worth. 
+
 ---
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 
+- [Upgrade System](In-Game-Upgrades)
+- [Shop UI](Shop-UI-Wireframe)
 
 ---
 
