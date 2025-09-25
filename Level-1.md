@@ -5,6 +5,7 @@
 - **Level Name**: Prison Break
 - **Stage Number**: 1 
 - **Estimated Time to Clear**:  
+- **Event Design**: [Events](Event-Enemies)
 
 ### Description
 This level is supposed to be the beginning of the game. The lowest level of the complex, housing convicted criminals and monsters left to rot, fight, be tortured and executed for being heretical against the kingdom. Those deemed too unnatural or of little use are kept down here, left in horrible conditions, monitored by unfeeling, ruthless guards. Inmates are often called to fight each other for the guard's amusement, those deemed with a unique quality taken up to the Ritual Chambers floors above. The player finds themself in an underground dungeon, as if awaiting execution. Plenty of cells, cages, and torture devices everywhere. The player should feel threatened in this area, and not want to stick around for too long. Blood splatters show evidence of devices being used in the past.
