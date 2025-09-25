@@ -53,3 +53,6 @@ _What other mechanics or systems does this connect to?_
 
 ### Success Criteria  
 _How do we know it’s working?_  
+
+Players are able to understand what is going on simply by looking at the UI and not have to ask questions about how it works.
+Players will also make interesting decisions to sell their unwanted upgrades to try and synergize with other items that they have.
