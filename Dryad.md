@@ -15,7 +15,7 @@
 
 ### Core Behavior
 - **Aggression Type**:  Passive until spotted, large detection range, then will continue to try and get a shot at the player, keeping them at bay. At lower health, will become much more aggressive.
-- **Attack Pattern**:  Keeps her distance, throwing projectiles at the player. Uses her secondary barrier ability to block the player.
+- **Attack Pattern**:  Keeps her distance, throwing projectiles at the player. Uses her secondary ~~barrier ability to block the player~~ to push the player away if they get too close without dealing damage/stun.
 
 
 - Behavior:
@@ -41,7 +41,7 @@
 ### Movement Classification
 - Ground
 - Speed: Medium
-- Pathfinding: Will move around obstacles to get a clear shot at the player, hiding behind obstacles between shots.
+- Pathfinding: Will move around obstacles to get a clear shot at the player. Should remain in the open so the player can see where they are attacking from
 
 
 ---
@@ -55,7 +55,8 @@
 | Armor         | 10               | Reduces incoming damage   |
 | Attack Cooldown | 2.5s           | Time between attacks      |
 | Range         | 10m              | For ranged attacks        |
-| Speed         | 6 units/sec      | Movement speed            |
+| Magnetism     | None             | Projectile Attack         |
+| Speed         | 6 units/sec      | Moves slowly              |
 
 ---
 
@@ -63,7 +64,20 @@
 
 ### [Decayed Growth]
 - **Type**: Ranged  
-- **Description**: The Dryad will hurl clasp her hands and then push an orb of purple energy at the target in a direct line (palms up, fingers down, like pushing water gently). The orb will be destroyed upon contact with any environment surface or hitting the player. The orb travels at a speed that is double the original possession orb speed.
+- **Description**: The Dryad will hurl a dart of purple energy at the player in a direct line (palms up, fingers down, like pushing water gently). 
+ - destroyed on contact with the environment or a target. 
+ - The dart travels very quickly across the screen
+ - When fired by an enemy, telegraph in advance. Will lock to a target location 10-30 frames before firing, so the player has a chance to move out of the way
+ - When fired by the player, the attack auto-aims the same way the melee attack system does. Meant to interpret the player's intent rather than test their aim
+
+Proposed Redesign
+### [Spore Blast]
+- **Type**: Close range reset tool
+- **Description**:  The Dryad quickly summons a cloud of spores in front of herself. Targets hit by this attack will be launched across the room
+  - "Get off me" tool meant to disrupt enemies rushing the dryad down. See Guile's Flash Kick from Street Fighter.
+  - Punishable on whiff
+  - Low or no damage
+  - Alternate take: could push spores out in a radius around her, hitting enemies on all sides of her.
 
 ### [Nature's Blockade]
 - **Type**: Terrain creation
@@ -76,3 +90,8 @@
 
 - **Death Effect**: Falls to the ground and roots pile over top and the roots pull it back into the earth 
 - **Item Drop Chance**: 
+
+---
+
+## Camera Changes
+- When the player controls the Dryad, lower the camera perspective to help the player see enemies further away
