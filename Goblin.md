@@ -55,13 +55,15 @@
 - **Type**: Short range point attack  
 - **Description**: Quickly lunges forward with a dagger for a quick poke. Can chain attacks in rapid succession if not interrupted, becoming more of a flurry of swings after the initial lunge. Should pull back after being hit or if isolated.
 
-### Secondary: Spin
-- **Type**: Close range area. 
-- **Description**: Performs a wild spin attack with slightly larger range than the goblins hitbox, hitting all nearby targets. Can combo with other nearby Goblins. The goblin will start spinning towards the player but will taper off in a random direction to indicate them being dizzy. Slower speed than the goblins default speed.
-
-~~### Potential Revised Secondary (currently out of scope): Dodge/Deflect
-- **Escape tool**
-- **Description**: Performs a short spin dodge (or parry) with no attached hitbox. While using this move, goblin is able to push through the collision boxes of other enemies, allowing it to slip out of dangerous situations. Invulnerable to attacks during the first 1/3-1/2 of the move.~~
+### Secondary: Spin Slash
+- **Type**: Two part deflect + attack. 
+- **Description** Part 1: Deflect
+  - Goblin performs a dash in the direction held on their left stick. 
+  - They are invulnerable during the first portion of the move (attacks that hit the goblin will be dodged or parried).
+  - If the player presses the primary or secondary button again during this move, they cancel into the second part
+- **Description** Part 2: Spin attack
+  - Goblin spins towards a targeted enemy with it's blade out.
+  - On hit, this attack deals significant stun and burst damage, but not enough to beat the primary attack over time.
 
 ---
 
