@@ -27,6 +27,17 @@ The shop has a reroll system to search for different upgrades. Upgrades are not 
 | Ultra-rare  | 5%   | 200   |
 
 
+## Souls
+
+Each enemy will drop a random number of souls based on their threat level. These amounts will be tweaked later on for balance, but their is a general concept to them.
+
+| Threat Level | Amount of Souls to drop | 
+|:-----------|:------------:|
+| Low      |  4-6  | 
+| Medium | 7-9   | 
+| High  |  10-11 | 
+| Boss  | 20  | 
+
 ---
 
 ### Design Intent  
@@ -38,7 +49,7 @@ Allows the player to customize their build to some degree, but still has a rando
 
 ### Controls & Input  
 _How does the player interact with it?_  
-
+-
 This UI should be able to be fully moved around with on controller. Hovering over a current upgrade would give the option to sell the stack for what it would currently be worth. 
 
 ---
