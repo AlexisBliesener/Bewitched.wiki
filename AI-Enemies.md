@@ -22,6 +22,13 @@ The goal of this system is to make combat encounters feel dynamic and unpredicta
 
 ### Controls & Input  
 _How does the player interact with it?_  
+Each enemy has a set of two abilities. The primary is the main damage option for the player, generally what you will use to push offense. The second is a move with more defensive utility. The player should use it in response to an enemy winding up for an attack. This can be a dodge, block, counter, or a quick interruption attack, if their main attack is too slow to reliably stuff enemy moves on reaction.
+
+- Ability 1: Primary damage option. Should be easy to aim and versatile enough to enable player creativity
+- Ability 2: Counter/defensive option. Stops incoming damage and gives the player a chance to follow-up
+- Diversity/orthogonal design: Enemy options should be varied and distinct from one another.
+- Attacks should be highly telegraphed to give the player an opportunity to counter
+- Avoid ranged attacks. Player should be able to effectively target enemies and land attacks from the overhead combat camera. This is not a game about aiming.
 
 - Combat: Players must react to how enemies behave.
 - [Possession](Possession): The player can possess the enemies, the base AI is then overridden and the player takes on the enemies movement, abilities, and health.
