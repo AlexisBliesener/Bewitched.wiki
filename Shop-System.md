@@ -38,6 +38,8 @@ Each enemy will drop a random number of souls based on their threat level. These
 | High  |  10-11 | 
 | Boss  | 20  | 
 
+- Current system uses a range system for all enemies. If this stay the case, range will be from 1 to 9.
+
 ---
 
 ### Design Intent  
