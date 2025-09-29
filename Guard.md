@@ -58,8 +58,10 @@
 ## Abilities & Attacks
 
 ### Primary: Spear Thrust
-- **Type**: Mid range projectile attack  
-- **Description**: The Guard thrusts a steel-tipped spear forward. Range needs to be adjusted from pre-production, it was too long from there.
+- **Type**: Mid range melee attack  
+- **Description**: The Guard thrusts a steel-tipped spear forward. 
+  - Range needs to be adjusted from pre-production, it was too long from there.
+  - Combo attributes: 3 hits. Third hit has high knockback and significant recovery time. Player should choose between forcing one enemy away or switching stagger focus
 
 ### Secondary: Block
 - **Type**: Close range defense  
@@ -69,10 +71,6 @@
   - If the shield is raised right before an attack hits it, the enemy who attacked is Stunned, giving an opportunity to follow-up
   - While blocking, the guard moves at a much slower pace (about 1/3-speed). 
   - While blocking, the spear is held behind the guard, spear tip angled down to indicate that he will not attack. 
-
-
-
-  - Yellow light: Shield slam to push player away so the player is in a distance. 
 
 ---
 
