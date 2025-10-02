@@ -19,7 +19,7 @@
 - [[Lore]]
 
 ## UI
-- [[Wireframes]]
+- [[Systems-and-Wireframes]]
 
 ## Development
 - [[Git-Use]]
