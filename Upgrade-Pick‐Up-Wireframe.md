@@ -1,0 +1,41 @@
+[Upgrade Pick-Up Wireframe](https://www.figma.com/design/UGgO5omrbqfOkN4ST3QJSj/Bewitched?node-id=120-39&t=HeG2fYRCnK5mgNcU-1)
+
+---
+
+### Status: 
+- [ ] Concept  
+- [ ] In development  
+- [ ] Playable  
+- [X] Finalized  
+
+---
+
+### Description  
+_What is this wireframe?_  
+Clear UI system to convey the upgrades pick-up screen to the player. Includes picking an upgrade from a random set of 3, and swapping upgrades if the player has 5 upgrades already.
+If the player has 5 upgrades, the swap menu shows up and allows the player to swap out an upgrade. Soul count is not affected by this swap or by the pick-up.
+Player can also choose to salvage and give up the choice to get any of the 3 random upgrades, in exchange for health instead.
+
+---
+
+### Controls & Input  
+_How does the player interact with it?_   
+- Selecting upgrades to get, to add to their build
+- Selecting upgrades from their own build to swap
+- Salvage the upgrade for health.
+
+---
+
+### System Interaction  
+_What other mechanics or systems does this connect to?_  
+- [In Game Upgrades](In-Game-Upgrades): Picked up upgrades will appear on screen to show the player what they have. Bought upgrades will go into their hud/inventory, and sold upgrades will disappear.
+- [HUD UI](HUD-UI-System): Changes to upgrades will be reflected in the upgrades HUD. If player salvages, changes to health bar will be reflected. Upgrades will stack (and not count to the 5 upgrade limit) if they are the exact same upgrade.
+- [Shop UI](Shop-UI-Wireframe): Upgrades picked up in the pick-up screen is reflected in the sell options in the shop.
+
+---
+
+### Success Criteria  
+_How do we know it’s working?_  
+- Intuitive for players to use  
+- Supports level design goals  
+- Clear visual response to players
