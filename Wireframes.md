@@ -4,6 +4,7 @@ Wireframes
 - [HUD UI System](HUD-UI-System)
 - [Menus UI System](Menus-UI-System)
 - [Shop UI System](Shop-UI-Wireframe)
+- [Upgrades Pick-Up System] (Upgrade-Pick‐Up-Wireframe)
 
 ---
 Art Asset Figmas
