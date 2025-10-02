@@ -3,10 +3,10 @@
 ---
 
 ### Status: 
-- [X] Concept  
+- [ ] Concept  
 - [ ] In development  
 - [ ] Playable  
-- [ ] Finalized  
+- [X] Finalized  
 
 ---
 
