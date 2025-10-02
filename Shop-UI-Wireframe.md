@@ -13,6 +13,7 @@
 ### Description  
 _What is this wireframe?_  
 Clear UI system to convey the upgrades shop to the player. Includes buying upgrades in exchange for souls, swapping upgrades, and selling upgrades.
+If the player has 5 upgrades, the swap menu shows up and allows the player to swap out an upgrade (player has a limit of 5 upgrades at a time). If player is in the shop during the swap, then soul count gets deducted and added to based on the bought upgrade and swapped upgrade prices. (Swap menu also shows up on regular upgrade drops, but soul count is not affected during drops.)
 
 ---
 
