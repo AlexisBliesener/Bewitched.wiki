@@ -27,7 +27,7 @@ _How does the player interact with it?_
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 - [In Game Upgrades](In-Game-Upgrades): Picked up upgrades will appear on screen to show the player what they have. Bought upgrades will go into their hud/inventory, and sold upgrades will disappear.
-- [Upgrade Drops Wireframe](Upgrade-Drops-Wireframe): Similar system, but shops are based on currency and not enemy kills & random drops.
+- [Upgrade Pick Up Wireframe](Upgrade-Pick-Up-Wireframe): Similar system, but shops are based on currency and not enemy kills & random drops.
 - [HUD UI](HUD-UI-System): Changes to upgrades will be reflected in the upgrades HUD, as well as souls count.
 
 ---
