@@ -1,6 +1,6 @@
 This page will hold links to all the UI wireframes and figmas. 
 
-Wireframes
+Systems (Wireframes linked in each page)
 - [HUD UI System](HUD-UI-System)
 - [Menus UI System](Menus-UI-System)
 - [Shop UI System](Shop-UI-Wireframe)
