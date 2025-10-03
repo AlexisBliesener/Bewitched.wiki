@@ -44,7 +44,7 @@
 - June, Systems Designer: 
   - Upgrades and systems
 - Tristan, Technical Writer:
-  - Technical writing 
+  - Technical writing (Documentor / Communicator)
   - Narrative when needed
 - Strider, Combat Designer: 
   - Combat
