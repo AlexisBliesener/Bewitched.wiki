@@ -3,6 +3,9 @@
 
 ## Production
 
+- **In Class 10/2/2025**
+  - [Notes](In-Class-Notes-10-2-25)
+
 - **Enemy Combat Meeting 9/27/2025**
   - [Notes](Enemey-Combat-Meeting-9-27-25)
 
