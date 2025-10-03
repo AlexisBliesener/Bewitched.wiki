@@ -20,12 +20,38 @@
 ### Restructure the Design Roles
 
 **Key discussions:**
-- 
--
+- June wants to do: 
+  - designing upgrades: 
+  - attacks and enemies: have more input on it 
+  - iterating on all those designs 
+  - fine with implementing stuff into the levels 
+- Tristan: 
+  - technial writing? 
+  - almost a creative director 
+  - also do narrative when needed 
+  - area of making sure everyone is heard 
+  - everything we say is accounted for 
+  - during class float around between all conversations
+  - in charge of wiki 
+- Strider: 
+  - enemies 
+  - player 
+  - combat 
+- Zoie: 
+  - UI 
 
 **Decisions made:**
--
--
+- June: 
+  - Upgrades and systems
+- Tristan:
+  - Technical writing 
+  - Narrative when needed
+- Strider: 
+  - Combat
+  - Player
+  - Enemies
+- Zoie:
+  - UI
 
 - **Action items:**
   - Update Org Chart
