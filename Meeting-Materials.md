@@ -3,6 +3,9 @@
 
 ## Production
 
+- **Design Reorg 10/3/2025**
+  - [Notes](Design-Reorg-10-3-25)
+
 - **In Class 10/2/2025**
   - [Notes](In-Class-Notes-10-2-25)
 
