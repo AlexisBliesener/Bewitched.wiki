@@ -41,16 +41,16 @@
   - UI 
 
 **Decisions made:**
-- June: 
+- June, Systems Designer: 
   - Upgrades and systems
-- Tristan:
+- Tristan, Technical Writer:
   - Technical writing 
   - Narrative when needed
-- Strider: 
+- Strider, Combat Designer: 
   - Combat
   - Player
   - Enemies
-- Zoie:
+- Zoie, UI Specialist:
   - UI
 
 - **Action items:**
