@@ -3,7 +3,7 @@
 |  Clear Focus  |  Common  |  Witch Augment |  Decreases the time taken to focus the possession cone to a specific enemy to possess | further speeds up the shrinkage of the cone | 1 hour  | Yes |
 | Backup plan  | Common  |  Witch Augment | Decrease the time it takes for the possession ability to recharge when knocked out of an enemy | Multiplier, so exponential decay effect  | 1 hour  | Yes |
 |  Burning Sensation  | Common  | Universal Upgrade   |   Stunning and enemy (non hit stun) will cause an enemy to begin to burn for several seconds, dealing damage over time.   |   Increase the duration of the burn    |  4 hours | No |
-| Shielding Spirits  | Rare   | Witch Augment    | When possessing an enemy, grant a temporary shield. Lasts for 5 seconds. (Baseline shield starts at half of a goblin's health    | The shield lasts longer and grows larger  | 2 Days  | No |
+| Shielding Spirits  | Rare   | Witch Augment    | When possessing an enemy, grant a temporary shield. Lasts for 5 seconds. (Baseline shield starts at half of a goblin's health    | The shield lasts longer and grows larger  | 2 Days  | Yes |
 | Vampirism   | Rare   | Enemy Augment  | Damaging an enemy while possessing an enemy will regain a small amount of Hag health, scaling with damage done | Increase percentage healed from damage    | 3 Days | Yes |
 | Adrenaline  | Rare  | Enemy Augment | Increase the damage buff granted from swapping to a new enemy  | Increase damage multiplier | 1 Day | Yes |
 | Get Off of Me | Rare | Universal Augment | All knockback effects are increased  | Knockback effects are continually multiplied   | 1 Day | No |
