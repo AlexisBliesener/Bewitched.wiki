@@ -1,34 +1,34 @@
 # Level 1 - Prison Break
 
 ## Models
-- [ ] Cages  
-- [ ] Chains  
-- [ ] **Broken things**  
-  - [ ] Barrels  
-  - [ ] Buckets  
-  - [ ] Beds  
-  - [ ] Cell bars (small, medium, long, bent versions)  
-  - [ ] Ripped rags  
+- [x] Cages  
+- [x] Chains  
+- [x] **Broken things**  
+  - [x] Barrels  
+  - [x] Buckets  
+  - [x] Beds  
+  - [x] Cell bars (small, medium, long, bent versions) 
+  - [x] Ripped rags  
 - [ ] **Architecture**  
-  - [ ] Walls (entryway wall, regular wall – small, large, prison cell entrance wall)  
+  - [x] Walls (entryway wall, regular wall – small, large, prison cell entrance wall)  
   - [x] Floors (plane? terrain tools)  
-  - [ ] Steps along hallway  
-  - [ ] Pillar  
-- [ ] Lights/torch/sconce  
-- [ ] Rubble (several variations)  
-- [ ] Skulls  
-- [ ] Bones  
-- [ ] Pedestal  
-- [ ] Statues  
-- [ ] Rotting furniture (e.g., chair)  
-- [ ] Old paintings  
+  - [x] Steps along hallway  
+  - [x] Pillar  
+- [x] Lights/torch/sconce  
+- [x] Rubble (several variations)  
+- [x] Skulls  
+- [x] Bones  
+- [x] Pedestal  
+- [x] Statues  
+- [x] Rotting furniture (e.g., chair)  
+- [x] Old paintings  
 
 ## Textures
 - [ ] **Walls**  
-  - [ ] Brick wall texture (tileable)  
+  - [x] Brick wall texture (tileable)  
   - [ ] Arches (trim sheet)  
 - [ ] **Floor**  
-  - [ ] Stone floor texture (tileable)  
+  - [x] Stone floor texture (tileable)  
   - [ ] Wood planks texture? (tileable)  
   - [ ] Staircase (unique)  
 - [ ] **Pillar**  
