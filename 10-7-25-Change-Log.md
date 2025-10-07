@@ -1,0 +1,14 @@
+- Goblin Ability UI icons added
+- Orge Ability UI icons added
+- Soul image UI icon added
+- Starter wall texture added
+- Complete level SFX implemented
+- Clear focus upgrade added
+- Backup plan upgrade added
+- Shielding Spirits upgrade added
+- Adrenaline upgrade added
+- Smarter control upgrade added
+- Goblin combo attack while possessing added
+- Goblin bug fixes
+- Goblin secondary attack reworked to remove dodge portion
+- General bug fixes
