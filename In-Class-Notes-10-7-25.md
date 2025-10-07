@@ -1,13 +1,13 @@
 **Meeting Title:** [Meeting Title]
 
-**Date:** [MM/DD/YYYY]
+**Date:** [10/7/2025]
 
-**Time:** [Start Time - End Time]
+**Time:** [5:03 - 5:15]
 
-**Location:** [In class / Discord]
+**Location:** [In class]
 
 **Attendees:**
-Missing: Strider, Eishi
+Missing: Strider
 
 ## 1. Agenda
 - Announcements
@@ -19,34 +19,18 @@ Missing: Strider, Eishi
 
 - **Key discussions:**
 
-  - 
-  -
+  - MVC is complete! Onto vertical slice now!
+  - Onto vertical slice now!
 
-- **Decisions made:**
-
-  -
-  -
-
-- **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
 
 ---
 ### [Sprint Retro]
 
 - **Key discussions:**
 
-  - 
-  -
+  - New task groups have been created, such as upgrades, combat, environment, etc. 
+  - New task groups were formed, such as upgrades, combat, environment, etc. 
 
-- **Decisions made:**
-
-  -
-  -
-
-- **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
 
 ---
 
@@ -54,17 +38,17 @@ Missing: Strider, Eishi
 
 - **Key discussions:**
 
-  - 
-  -
+  - Test upgrades in main, new system to allow upgrades to be selected somewhere to make testing easier may be needed.
+  - New task groups will be made in discord with appropriate roles.
 
 - **Decisions made:**
 
-  -
-  -
+  - Tool to select upgrades will be created soon. 
+  - 
 
 - **Action items:**
   - [Action Item 3]
-    - Assigned to: [Name] – Due by: [Date]
+    - Assigned to: [Everyone] – Due by: [10/12/25]
 
 ---
 
@@ -72,5 +56,5 @@ Missing: Strider, Eishi
 [Any additional notes, thoughts, or ideas shared during the meeting]
 [Important reminders, announcements, or follow-up details]
 
--
+- 
 -
