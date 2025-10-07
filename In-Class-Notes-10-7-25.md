@@ -1,4 +1,4 @@
-**Meeting Title:** [Meeting Title]
+**Meeting Title:** [Sprint 7 Meeting]
 
 **Date:** [10/7/2025]
 
