@@ -7,14 +7,15 @@
 **Location:** [In class / Discord]
 
 **Attendees:**
+Missing: Strider, Eishi
 
 ## 1. Agenda
--
--
--
+- Announcements
+- Sprint review
+- New Tasks
 ## 2. Discussion 
 ---
-### [Agenda Item 1]
+### [Announcements]
 
 - **Key discussions:**
 
@@ -31,7 +32,7 @@
     - Assigned to: [Name] – Due by: [Date]
 
 ---
-### [Agenda Item 2]
+### [Sprint Retro]
 
 - **Key discussions:**
 
@@ -49,7 +50,7 @@
 
 ---
 
-### [Agenda Item 3]
+### [New tasks]
 
 - **Key discussions:**
 
