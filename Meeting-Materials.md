@@ -3,7 +3,7 @@
 
 ## Production
 - **10/7/25 Meeting with Andrew**
-  - [Notes](10-7 Meeting with Andrew)
+  - [Notes](10-7-Meeting-with-Andrew)
 - **In Class 10/7/2025**
   - [Notes](In-Class-Notes-10-7-25)
 
