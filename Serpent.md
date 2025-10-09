@@ -25,7 +25,7 @@
 
 ### Movement
 - Ground  
-- **Speed**: Medium  
+- **Speed**: Low acceleration, High max speed. Can chase but gets zoned out
 - **Pathfinding**: Slithers smoothly around obstacles. Prefers tight areas.
 
 ---
