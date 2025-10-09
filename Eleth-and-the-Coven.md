@@ -8,10 +8,15 @@ Deep underground, in this forsaken jail cell, the coven slowly fell into madness
 Seeing her final coven member die snapped something in Eleth's mind, pushing her to the edge of sanity, into hatred and vengeance. She knew then that she had to use the few practices that her coven had forbid if she wanted to survive, soul possession and manipulation, to use those around her to her advantage, and make her captors and monsters around her pay for what they had done to her sisters.
 
 ## In Universe message to Eleth:
+
+### Part 1:
 Eleth. My sister. You must remember who you are. Anger and hate are not our ways, The Sisters of Soul. We strive for peace and advise from our ancestors, not war or destruction. We were a peaceful folk of the lands of Jatte, but the people did not see us as such. They feared out ways, called us heretics. But we know the value of our teachings, and that we are who we are.
 
+
+### Part 2:
 Our sisters were shackled and chained, dragged into these mines for the Kingdom's purpose of mining and experimentation. We withered away, slowly fading. I worry how our ancestors have been in our absence, and I pray that they do not linger in torment in our loss. However, I know that many of our sisters have already joined them, and I will too. I only hope that we will be able to leave this place in the next life.
 
+### Part 3:
 Please Ethel. Remember where you come from. Remember your sisters. Remember our teachings. I may pass soon, but you are not alone. I believe you can get out. You are the most steadfast of our order, most resilient. Get out. Leave this place, and carry on our traditions. You must.
 
 Love, Kalieth.
