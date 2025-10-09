@@ -3,6 +3,7 @@
 ## Overview
 
 - **Name**: Serpent  
+- **Mantra**: Chase and Strike
 - **Type**: Mid range  
 - **Stage Range**: 2, 3  
 - **Threat Level**: Moderate to High  
@@ -39,7 +40,7 @@
 | Armor            |  | Natural scales provide slight resistance   |
 | Attack Cooldown  |  | Alternates between bite and coil           |
 | Range            |  | Mid-range coil strike zone                 |
-| Magnetism        |  | Very High                                  |
+| Magnetism        |  | Medium                                     |
 | Speed            |  | Glides quickly when aggressive             |
 
 ---
@@ -49,18 +50,17 @@
 ### Primary: Bite
 - **Type**: Short range, spot  
 - **Description**: Coils backwards, staying on the ground, bringing it's body together, then shooting forward to bite the target in front of it. Shorter range attack. Telegraphed through the coil to the side.
+  - Fairly high pushback on each hit, so the serpent advances forward during a combo
 
 ### Secondary: Snag and Drag
 - **Type**: short - Mid range, small area  
-- **Description**: 
-  - The serpent will rise upwards, raising it's head off the ground, about half of the body following, like a snake charmer or cobra that rears to strike. 
-  - It will then shoot a tongue forward, reaching out to grab anything at medium range, aimed with the crosshair. Upon reaching it's full range, or running into something, a small area hitbox will grab anything within a small area, but large enough to possibly grab a few enemies.
-  - The serpent will reel them in, and then coil around the enemy(ies) and begin to strangle them.
-  - ~~If the character being constricted has a jump, the character can spam their jump to get out of this grab, such as the Witch/Hag or Dryad.~~
+- **Description**: Melee command grab. The serpent winds back, then lunges forward (slower than main attack), and coils around one targeted enemy.
+  - VERY SIGNIFICANT windup, even when controlled by the player
   - The coil will last about 2 seconds max, dealing a tick of damage 3 times per second. Damage is a bonus, CC is the point.
   - If the coil would kill all targets within it's grasp, the coil will end early, entering it's uncoil animation. For instance, if the player was in another enemy body, this uncoil animation would give them a chance to get away before getting instantly killed as the witch.
-    - Search up Viper tongue grab from XCOM 2, this is the exact inspiration for this ability
-  - Player can possess another enemy without exiting this state. Both the Serpent and it's coiled enemy will remain restrained
+    -Inspiration: [Viper Grab from Xcom 2](https://youtu.be/tc4Ncr8avFY?si=k3sHGbo6prJYjZh2&t=56)
+  - If the player ends possession or possesses a new enemy while grabbing as a Serpent, the serpent continues to strangle it's victim
+  - Player can cancel the second half of the constrict into the main attack
 ---
 
 ## Death Behavior
