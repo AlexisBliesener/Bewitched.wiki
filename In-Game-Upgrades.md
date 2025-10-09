@@ -78,6 +78,11 @@ _How do we know it’s working?_
 
 [Upgrades Slice 2](Upgrades-Slice-2)
 
+### Upgrade Testing Notes:
+[Upgrades Testing 1](Upgrades-Testing-1)
+
+
+
 
 
 ### Summer time Upgrades
