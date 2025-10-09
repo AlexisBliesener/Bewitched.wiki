@@ -28,7 +28,7 @@ Fast-paced gameplay keeps players fully engaged and creates a high-energy experi
 
 **How we apply it:**  
 - [Enemy decay while possessing them](Health-System), forcing the player to quickly move between enemies
-
+- [Enemy Hot swapping Damage Buff](Hot-Swap-Damage), encourages the player to move even faster, gaining bonuses for moving quickly between targets and remaining aggressive.
 ---
 
 ## Pillar 3: *Ticking clock of mortality*
