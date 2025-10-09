@@ -18,10 +18,10 @@
 
 ### Core Behavior
 - **Aggression Type**: Predatorial and aggressive  
-- **Attack Pattern**: Tries to flank around enemies, using it's snag and drag ability as often as possible. 
+- **Attack Pattern**: Tries to flank around other enemies, using it's snag and drag ability often, but only after it has been on screen for a significant amount of time. 
   - Does not hunt in packs, works alone
   - No low health difference in AI
-  - Is stunned for a second after it uncoils from its grab attack. 
+  - Is does not act for a second after it uncoils from its grab attack. 
   - Super aggressive, it is hunting for a meal.
 
 ### Movement
@@ -37,7 +37,6 @@
 |------------------|--------|--------------------------------------------|
 | Health           |  | Fairly durable but not tanky               |
 | Damage           |  | Bite is quick and punishing                |
-| Armor            |  | Natural scales provide slight resistance   |
 | Attack Cooldown  |  | Alternates between bite and coil           |
 | Range            |  | Mid-range coil strike zone                 |
 | Magnetism        |  | Medium                                     |
