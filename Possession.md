@@ -28,17 +28,15 @@ This system supports the game’s core design pillars of adaptive playstyles, st
 _How does the player interact with it?_  
 
 ### Mock Up Design:
-- Player holds input to enter an aim state, during which the game slows down. Release the button to fire the possession.
+- Player holds a button to enter an aim state. Press the right trigger to fire off possession.
 - Cone ability when tapped, that narrows into a hitscan when held.
-- Enemy or crosshair lights up when hovering over a valid target.
-- Usable with any action in witch state, or while possessing an enemy at 25% hp or lower
-- Captured enemies start with full HP
+- Enemy and crosshair lights up when hovering over a valid target.
+- Usable with any action in witch state, or after dealing damage with a currently possessed enemy several times.
+- Captured enemies start with current HP
 - Upon capturing an enemy, player gains a significant damage boost for 5 seconds
-- Indicator in UI to show that it is ready to use, maybe like an ability icon that has a cooldown on it
-- Looks like the game freezes for a few frames to give some punch to the possession, and maybe a small animation or particle effect to show the witch going into the enemy, an effect reminiscent of Mario Odyssey.
-- Cooldown Timer is only active when outside of enemies.
-- Range to be determined once the levels are laid out for balancing, but not anything in sightline.
-- Potentially longer cooldown to possess larger enemies.
+- Indicator in UI to show that it is ready to use, an orb that fills up with damage done.
+- Looks like the game freezes for a few frames to give some punch to the possession, and maybe a small animation or particle effect to show the witch going into the enemy, an effect reminiscent of Mario Odyssey. (yellow light)
+- Range is slightly longer than touch when just the basic cone, gets longer when narrowing the cone.
 - If wanted, here is the link to the doc of ideas for the full read: [Posession Ideas](https://docs.google.com/document/d/19a-SqonlH21GSRXAAVvAciya1ke4dnDR-Ehqnb2kdV0/edit?tab=t.0)
 ---
 
@@ -57,7 +55,7 @@ _How do we know it’s working?_
 
 - Possession feels intuitive, responsive, and satisfying.
 - Players clearly understand the benefits and risks of possession.
-- The loop of possession -> decay -> eject -> re-possession feels fluid and core to gameplay.
+- The loop of possession -> decay/fight -> counter/eject -> re-possession feels fluid and core to gameplay.
 - Each enemy form offers a distinct, meaningful variation in playstyle.
 - Players are motivated to experiment with different hosts throughout a run.
 - Visual/audio feedback make understanding the point in the loop of possession the player is at easy and impactful.
