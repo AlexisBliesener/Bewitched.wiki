@@ -28,6 +28,6 @@ Use this doc to:
 ## Gameplay Loops
  - Dual 1st Loop
    - Exit enemy body/witch is vulnerable -> find space to avoid enemies -> run
-   - Identify a target -> possess it -> use it until its health depletes -> repeat
+   - Identify a target -> possess it -> use it for damage -> find opening to hop into another target to extend damage dealing -> repeat
  - Enter a room -> possess and kill enemies -> exit room -> repeat
  - Enter new level -> Find new upgrades through killing enemies -> Acquire new synergies by finding more upgrades -> Repeat
