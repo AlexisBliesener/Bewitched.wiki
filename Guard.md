@@ -39,6 +39,15 @@
   - If by themself, they just cycle with themself 
   - On low health go into defense hold shield and try to box them in
 
+- Patrolling
+  - In the guard component there is a variable called numPatrolPoints; set this to however many you want but three is default
+  - Then click on the 3 dots of the guard component and there will be four functions near the bottom
+    - Create Patrol Objects: Instantiates spheres representing the points, setting them in a line if points have not been set yet
+    - Set Patrol Points: Sets the actual destination points wherever the spheres are
+    - Delete Patrol Objects: Destroys the spheres so they are not visible in scene
+    - Destroy All Patrol Points: Used to reset the patrol points and the objects to start from fresh
+  - Use these to make the guard follow specific paths along points
+
 ---
 
 ## Combat Stats (will come later)
@@ -80,3 +89,8 @@
   - Shield and spear gets thrown
   - guard get thrown up and back and falls
 - **Upgrade Drop Chance**: 
+
+---
+
+## Documentation
+- [Guard AI Chart](Guard-AI-Flow)
