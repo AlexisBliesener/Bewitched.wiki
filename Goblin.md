@@ -74,5 +74,5 @@
 
 ---
 
-## AI Flowchart
+## Documentation
 - [Goblin AI Chart](Goblin-AI-Flow)
