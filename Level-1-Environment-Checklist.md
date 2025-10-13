@@ -24,21 +24,21 @@
 - [x] Old paintings  
 
 ## Textures
-- [ ] **Walls**  
+- [x] **Walls**  
   - [x] Brick wall texture (tileable)  
-  - [ ] Arches (trim sheet)  
+  - [x] Arches (trim sheet)  
 - [ ] **Floor**  
   - [x] Stone floor texture (tileable)  
   - [ ] Wood planks texture? (tileable)  
   - [ ] Staircase (unique)  
-- [ ] **Pillar**  
-  - [ ] Pillar texture (trim sheet)  
+- [x] **Pillar**  
+  - [x] Pillar texture (trim sheet)  
 - [ ] **Props** (all unique textures)  
   - [ ] Torch/sconces  
   - [ ] Barrels  
   - [ ] Buckets  
   - [ ] Beds  
-  - [ ] Cell bars & gate  
+  - [x] Cell bars & gate  
   - [ ] Brick piles  
   - [ ] Bones & skulls  
   - [ ] Rags  
