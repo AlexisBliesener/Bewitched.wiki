@@ -37,7 +37,7 @@ _How does the player interact with it?_
 - Indicator in UI to show that it is ready to use, an orb that fills up with damage done.
 - Looks like the game freezes for a few frames to give some punch to the possession, and maybe a small animation or particle effect to show the witch going into the enemy, an effect reminiscent of Mario Odyssey. (yellow light)
 - Range is slightly longer than touch when just the basic cone, gets longer when narrowing the cone.
-- If wanted, here is the link to the doc of ideas for the full read: [Posession Ideas](https://docs.google.com/document/d/19a-SqonlH21GSRXAAVvAciya1ke4dnDR-Ehqnb2kdV0/edit?tab=t.0)
+- If wanted, here is the link to the doc of ideas for the full read: [Posession Ideas](https://docs.google.com/document/d/19a-SqonlH21GSRXAAVvAciya1ke4dnDR-Ehqnb2kdV0/edit?tab=t.0) OUTDATED!
 ---
 
 ### System Interaction  
@@ -47,6 +47,7 @@ _What other mechanics or systems does this connect to?_
 - [In Game Upgrade System](In-Game-Upgrades): Upgrades may affects host decay rate, possession cooldown rate, etc.
 - UI: Possession cool down rate will be shown, abilities of possessed enemies will be shown.
 - Kickback damage: When dying while possessing an enemy, the witch will receive some damage from this happening.
+- [Hotswap Damage buff](Hot-Swap-Damage): Changing bodies grants extra damage for a few seconds.
 
 ---
 
