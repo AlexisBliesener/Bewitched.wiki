@@ -16,18 +16,11 @@ All in attendance
 
 ## 2. Discussion 
 ---
-### [Agenda Item 1]
+### [Announcements]
 
 - **Key discussions:**
 
-  - 
-  -
-
-- **Decisions made:**
-
-  -
-  -
-
+  - New Sprint, hoorah!
 
 ---
 ### [Sprint Retro]
@@ -37,18 +30,17 @@ All in attendance
   - Audio: Shop sound effects created and implemented, Ogre idle sound effects created
   - Art: Ogre textured and finalized model,  keyframing of guards and animations, wrapping and textures for entryways/cells/pillars/arches, new UI art made for possession and small UI rework, stair texturing.
   - Design: Playtesting upgrades w/ feedback, designated rooms for VS, tuning with camera, tutorial blocked out, serpent finalized, getting documentation up to date, 
-  - Programming: General guard AI, issue with pathfinding fixed, AI fixes for ogre, bug-fixing in animations, possession to counter, possession mecahnic, ogre has begun to be hooked up, 
-
+  - Programming: General guard AI, issue with pathfinding fixed, AI fixes for ogre, bug-fixing in animations, possession to counter, possession mechanic, ogre has begun to be hooked up.
 
 ---
 
-### [Sprint Retro]
+### [New tasks]
 
 - **Key discussions:**
 
   - Enemy is possessable during Goblin secondary spin, should be looked into
   - Upgrades slices are based on what is being implemented first.
-  - 
+  - Room Decor: Get art objects into a space in the unity project to make it really easy to copy and drag around for placing later.
 
 - **Decisions made:**
 
