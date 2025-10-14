@@ -1,2 +1,3 @@
+- [[10/14/25 Change Log]]
 - [[10/7/25 Change Log]]
 - [[9/23/25 Change Log]]
