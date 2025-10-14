@@ -2,6 +2,8 @@
 [Meetings Notes](Meeting-Notes-Template)
 
 ## Production
+- ** 10/14/25 Meeting with Andrew**
+  - [Notes](10-14-Meeting-With-Andrew)
 - **In Class 10/14/2025**
   - [Notes](In-Class-Notes-10-14-25)
 
