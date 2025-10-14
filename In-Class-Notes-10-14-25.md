@@ -42,10 +42,6 @@ All in attendance
   - Upgrades slices are based on what is being implemented first.
   - Room Decor: Get art objects into a space in the unity project to make it really easy to copy and drag around for placing later.
 
-- **Decisions made:**
-
-  -
-  -
 
 - **Action items:**
   - [New Tasks]
@@ -53,9 +49,3 @@ All in attendance
 
 ---
 
-## 3. Additional Notes
-[Any additional notes, thoughts, or ideas shared during the meeting]
-[Important reminders, announcements, or follow-up details]
-
--
--
