@@ -47,3 +47,12 @@
 - soul count is not going up
 
 ## Decisions:
+- Old animations are currently in, those will be added in
+- Leaving possession will be an eject backwards, providing a bit of safety and a reason to use the button by default
+- Sliding during animations, should we lock people down.
+- Get goblins into the stands in the boss arena, have them be jumping down to fill the arena instead of enemies popping in.
+- For stadium goblins, there is a special animator to make things easy: Vats (software thing), something about vertex animation
+- Andrew wants more rooms for the VS. Add 1-2 more likely.
+- The rooms are still very dark. More lighting is needed, especially in the current first room.
+- Both abilities are going to drain the enemy health a bit, special abilities doing more. This will need some playtesting. 
+- Boss room specifically, the camera needs to come out farther.
