@@ -1,0 +1,9 @@
+- New possession icon
+- New alter texture
+- New arch texture
+- New gate texture
+- AI fixes
+- Possession now used to counter
+- Purchasing upgrade sfx
+- selling upgrade sfx
+- Camera FOV change
