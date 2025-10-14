@@ -1,4 +1,4 @@
-Andrew notes 10/14/25:
+## Andrew notes 10/14/25:
 
 - It is dark in the rooms, need to add lights, need to see
   - ambient lighting, volumetric fog
@@ -30,7 +30,7 @@ Andrew notes 10/14/25:
 - do cameras now
 - animation masks ?
 - ore of stick when they are hitting something
-  - animation more of a stick, hit pause could help a lot, make it punchyer
+  - animation more of a stick, hit pause could help a lot, make it punchier
 - need to feel on the edge of death, risk reward etc
 - bandage on the character arm is
 - animations evens bug is fix
@@ -45,3 +45,5 @@ Andrew notes 10/14/25:
   - have a little moment, your getting into it
   - path of destruction, you know its there
 - soul count is not going up
+
+## Decisions:
