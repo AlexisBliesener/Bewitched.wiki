@@ -1,17 +1,19 @@
-**Meeting Title:** [Meeting Title]
+**Meeting Title:** [Sprint 8 Meeting]
 
-**Date:** [MM/DD/YYYY]
+**Date:** [10/14/2025]
 
-**Time:** [Start Time - End Time]
+**Time:** [5:05 - 5:15]
 
-**Location:** [In class / Discord]
+**Location:** [In class ]
 
 **Attendees:**
+All in attendance
 
 ## 1. Agenda
--
--
--
+- Announcements
+- Sprint Retro
+- New Tasks
+
 ## 2. Discussion 
 ---
 ### [Agenda Item 1]
@@ -26,17 +28,27 @@
   -
   -
 
-- **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
 
 ---
-### [Agenda Item 2]
+### [Sprint Retro]
 
 - **Key discussions:**
 
+  - Audio: Shop sound effects created and implemented, Ogre idle sound effects created
+  - Art: Ogre textured and finalized model,  keyframing of guards and animations, wrapping and textures for entryways/cells/pillars/arches, new UI art made for possession and small UI rework, stair texturing.
+  - Design: Playtesting upgrades w/ feedback, designated rooms for VS, tuning with camera, tutorial blocked out, serpent finalized, getting documentation up to date, 
+  - Programming: General guard AI, issue with pathfinding fixed, AI fixes for ogre, bug-fixing in animations, possession to counter, possession mecahnic, ogre has begun to be hooked up, 
+
+
+---
+
+### [Sprint Retro]
+
+- **Key discussions:**
+
+  - Enemy is possessable during Goblin secondary spin, should be looked into
+  - Upgrades slices are based on what is being implemented first.
   - 
-  -
 
 - **Decisions made:**
 
@@ -44,26 +56,8 @@
   -
 
 - **Action items:**
-  - [Action Item 1]
-    - Assigned to: [Name] – Due by: [Date]
-
----
-
-### [Agenda Item 3]
-
-- **Key discussions:**
-
-  - 
-  -
-
-- **Decisions made:**
-
-  -
-  -
-
-- **Action items:**
-  - [Action Item 3]
-    - Assigned to: [Name] – Due by: [Date]
+  - [New Tasks]
+    - Assigned to: [Everyone] – Due by: [10/19]
 
 ---
 
