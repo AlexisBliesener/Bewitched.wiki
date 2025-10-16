@@ -3,6 +3,8 @@
 [Template](Level-Template)  
 _Standardized layout for creating and documenting levels._
 
+[Tutorial Section](Player-Teaching-Tutorial)
+
 - [Level-1](Level-1)  
  Prison: Player finds themselves in a dungeon/prison. They should feel claustrophobic a little, and be threatened by whatever is around.
 
