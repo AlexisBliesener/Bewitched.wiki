@@ -17,7 +17,7 @@ _What is the mechanic or system?_
 
 - Souls will drop when enemies are killed. These are the currency of the game. These can be used at alters which are the shops of the game. 
 
-- An alter will be placed in a random room in each level. This is done to encourage the player to explore the whole level in order to achieve the build they want. 
+- An alter will be placed in a few set rooms room in each level. This is done to encourage the player to explore the whole level in order to achieve the build they want. 
 
 - In the shop you can sell a certain amount of upgrades. This is will be a low amount to ensure you can not do a whole build swap in a single shop. In the shop there will be upgrades available to buy. These will cost souls. 
 
