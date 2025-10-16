@@ -29,7 +29,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - Pause screen: esc, select
 - Interact: F, controller right button
 - Aim: Left Trigger, Left shift button
-- [Possess](Possession): Right trigger, R
+- [Possess/Counter](Possession): Right trigger, R
 - Leave possession: Top button
 
 ---
