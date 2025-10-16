@@ -8,7 +8,7 @@ _Standardized layout for creating and documenting levels._
 - [Level-1](Level-1)  
  Prison: Player finds themselves in a dungeon/prison. They should feel claustrophobic a little, and be threatened by whatever is around.
 
-- [Vertical-Slice-Area](Vertical-Slice-Layout)
+- [Vertical-Slice-Area](Vertical-Slice-Layout)  
  Inside the prison: What will be showed off during the Vertical Slice checkpoint of playtesting
 
 - [Level-2](Level-2)  
