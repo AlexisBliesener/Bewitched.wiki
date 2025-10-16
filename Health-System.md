@@ -25,7 +25,8 @@ _How does the player interact with it?_
 Example:  
 - Passively, health will always be deteriorating when possessing enemies.
 - In combat, the player can lose health by getting hit.
-- Through salvaging [in game upgrades](In-Game-Upgrades) the player can gain health.
+  - Using Enemy abilities will decrease enemy health in chunks. Small amounts for basic abilities, larger amounts for special abilities.
+- Through salvaging [in game upgrades](In-Game-Upgrades) the player can gain Witch health.
 - Certain [in game upgrades](In-Game-Upgrades) can affect health stats.
 
 ---
