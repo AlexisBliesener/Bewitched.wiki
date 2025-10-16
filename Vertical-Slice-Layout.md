@@ -1,5 +1,5 @@
-Rooms for the vertical slice:
-- semi collapsed safe room
+Rooms for the vertical slice, in flow order:
+- semi collapsed safe room (First portion of the room, the thin, separated pieces, will not have enemies for the player to start in.
 - semi collapsed room
 - cell array
 - art space
