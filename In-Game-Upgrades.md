@@ -17,17 +17,17 @@ _What is the mechanic or system?_
 
 - Souls will drop when enemies are killed. These are the currency of the game. These can be used at alters which are the shops of the game. 
 
-- An alter will be placed in a random room in each level. This is done to encourage the player to explore the whole level in order to achevie the build they want. 
+- An alter will be placed in a random room in each level. This is done to encourage the player to explore the whole level in order to achieve the build they want. 
 
-- In the shop you can sell a certain amount of upgrades. This is will be a low amount to ensure you can not do a whole build swap in a single shop. In the shop there will be upgrades avaliable to buy. These will cost souls. 
+- In the shop you can sell a certain amount of upgrades. This is will be a low amount to ensure you can not do a whole build swap in a single shop. In the shop there will be upgrades available to buy. These will cost souls. 
 
-- You upgrades will be capped to 5. This will be simular to a "charm" system. 
+- You upgrades will be capped to 5. This will be similar to a "charm" system. 
 
 - Stacking of upgrades will be allowed. If you swap out an upgrade for a new one you will lose your stack.
 
-- The pity system will ensure that the amount of upgrades drops per run is realitivly the same. 
+- The pity system will ensure that the amount of upgrades drops per run is relatively the same. 
 
-- In game upgrades will be heavily meachanics based over stat based.
+- In game upgrades will be heavily mechanics based over stat based.
 
 ---
 
