@@ -30,6 +30,7 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - Interact: F, controller right button
 - Aim: Left Trigger, Left shift button
 - [Possess](Possession): Right trigger, R
+- Leave possession: Top button
 
 ---
 
