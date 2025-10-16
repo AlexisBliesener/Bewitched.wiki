@@ -44,9 +44,12 @@ _How does the player interact with it?_
 - Most dynamic camera mode
 Camera moves:
 - When a player gets hit, center the enemy that hit them (highest priority)
-- When there are no enemies next to the player, turn the camera towards the nearest enemy
+- When there are no enemies next to the player, or when nothing else is affecting the camera, turn the camera towards the next important enemy
+  - What enemy is important? Try: Nearest, then priority que (if that doesn't feel good).
+- Rotate when moving Left or Right, same as Exploration mode.
 - When a player is attacking an enemy, nudge the camera to center the enemy getting hit (lowest priority)
   - nudge more when the player is jumping towards an enemy from further away
+- When the last enemy is defeated, zoom in and slow down before transitioning back to main camera.
 
 ![Combat Camera - Getting Hit](https://github.com/user-attachments/assets/d8cddea7-139a-4bce-be09-906bf97b47ee)
 
@@ -71,5 +74,6 @@ List what a "good" implementation looks like:
 - Feels responsive and fluid  
 - Intuitive for players to use  
 - Responds to player expectations
+- Player should not need to touch the Right Stick during combat
 
 ---
