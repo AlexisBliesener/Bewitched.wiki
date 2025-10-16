@@ -4,7 +4,7 @@ The camera will follow the player around, somewhat over the shoulder and slightl
 # Positioning
  - The camera will be at slightly above the witch's head and slightly canted off to the right.
  - About 3-4 units back to start, so that the player can see enough around the witch so it's not obscuring.
- - Roughly about a 100 degree field of view is what I'm imagining, but we could make this an option in a settings menu at some point.
+ - Roughly about a 60 degrees for field of view
 
 # Movement
 - Player will move around the camera with either mouse movement or the right analog stick.
