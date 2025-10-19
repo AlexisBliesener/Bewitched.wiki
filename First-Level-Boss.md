@@ -9,3 +9,4 @@
 
 ## Post Boss Fight
 - After capturing the boss Ogre, the player will be prompted to knock down a nearby wall, allowing the player to enter a rage state, where they get a small amount of time in the boss enemy, with raised attack and reduced cooldown. Their health will not lower, and the goblins will run from the player, though slow enough that the play can catch them.
+- Through the wall that is crushed, the player will find A plethora of lab equipment, broken crystals, and workbenches where experiments and other devious activities have been transpiring. 
