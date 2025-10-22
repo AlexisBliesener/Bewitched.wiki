@@ -39,9 +39,8 @@
 
 | Attribute         | Value  | Notes                                             |
 |------------------|--------|---------------------------------------------------|
-| Health           |  | Tanky enemy meant to absorb hits                  |
-| Damage           |  | Devastating if not dodged                         |
-| Armor            |  | Slight mitigation                                 |
+| Health           | 88 | Tanky enemy meant to absorb hits                  |
+| Damage           | 20 | Devastating if not dodged                         |
 | Attack Cooldown  | 4 | Long windup with big payoff                       |
 | Range            |  | Close-mid with club. Large sweeping arcs           |
 | Magnetism        |  | Low. does not need to move far to land hits        |
