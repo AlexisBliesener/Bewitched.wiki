@@ -39,13 +39,12 @@
 
 | Attribute         | Value  | Notes                                        |
 |------------------|--------|----------------------------------------------|
-| Health           |  | Fragile when isolated                        |
-| Damage           |  | Quick, chip damage adds up                   |
-| Armor            | 0 | No armor; relies on speed to survive         |
-| Attack Cooldown  |  | Fast attack rate in melee                    |
-| Range            |  | Short                                        |
-| Magnetism        |  | high                                         |
-| Speed            | 7 | High base speed; even faster during rolls    |
+| Health           |  45 | Fragile when isolated                        |
+| Damage           | 7,8 | Quick, chip damage adds up                   |
+| Attack Cooldown  |     | Fast attack rate in melee                    |
+| Range            |     | Short                                        |
+| Magnetism        |     | high                                         |
+| Speed            | 7   | High base speed; even faster during rolls    |
 
 ---
 
