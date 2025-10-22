@@ -1,5 +1,7 @@
 [Template](Enemy-Template)
 
+[Enemy Damage Spreadsheet](https://docs.google.com/spreadsheets/d/1pjjwSvtjGxwTB1b5LOIr5gGCSZlZcLiI5Fe5f2AHIoA/edit?usp=sharing)
+
 ## Level 1, Prison:
 - [Guard](Guard)
   - mid range
