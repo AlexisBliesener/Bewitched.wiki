@@ -54,13 +54,13 @@
 
 | Attribute       | Value    | Notes                                      |
 |----------------|----------|--------------------------------------------|
-| Health          |  | Durable for an early-game enemy            |
-| Damage          |  | From spear throw                           |
-| Armor           |  | Reduces incoming damage slightly           |
-| Attack Cooldown |  | Between spear throws                       |
-| Range           |  | Long                     |
-| Magnetism       |  | Low                      |
-| Speed           |  | Low-medium. Moves slower when blocking                 |
+| Health          |66 | Durable for an early-game enemy            |
+| Damage          | 8 |                                            |
+| Armor           |   | Reduces incoming damage slightly           |
+| Attack Cooldown |   | Between spear throws                       |
+| Range           |   | Long                     |
+| Magnetism       |   | Low                      |
+| Speed           |   | Low-medium. Moves slower when blocking                 |
 
 ---
 
