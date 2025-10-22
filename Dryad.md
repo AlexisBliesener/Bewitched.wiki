@@ -50,9 +50,8 @@
 
 | Attribute     | Value            | Notes                     |
 |---------------|------------------|---------------------------|
-| Health        | 240 (scales with difficulty) | Base HP                 |
-| Damage        | 18 per hit       | Affects scaling balance   |
-| Armor         | 10               | Reduces incoming damage   |
+| Health        |35 | Very easy to kill                |
+| Damage        | 6       | Low damage   |
 | Attack Cooldown | 2.5s           | Time between attacks      |
 | Range         | 10m              | For ranged attacks        |
 | Magnetism     | None             | Projectile Attack         |
