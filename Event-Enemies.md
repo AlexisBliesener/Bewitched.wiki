@@ -38,12 +38,14 @@ Ending the Fight
 - Event enemy stays in this state for ~5 seconds. If the player does not possess within this time, the event enemy regains 1/3 of it's previous health and begins attacking again
  - Make it VERY CLEAR to the player that the event enemy is possessable during this window. Add particles, change colors, add a UI button prompt, do not let the player miss that this is an option.
 
-"Epilogue" Room
-- After the player successfully possesses the event enemy, open the doors to one more room, where the player mows through a mob of weak enemies
-  - This moment is meant to be a power trip. Cheat the design of this room accordingly.
+"Epilogue" Phase
+- After the player successfully possesses the event enemy, spawn a lot of small enemies that die in one hit, where the player mows through them all
+  - This moment is meant to be a power trip. Cheat the design of these enemies accordingly.
    - Give the player much more time in the event enemy than they need.
    - Make the enemies in the room die in one hit
-- Once the player completes this room let them advance to the next level.
+- Once the player completes this room/enough time runs, let them advance to the next level.
+  - This will be through an epilogue room which can be reached through destroying a section of wall with the event enemy
+    - A cutscene may play to let the player see the enemy break down the wall, and allow the enemy to die without damaging the player, as you can't take the enemy through this final room.
 
 ---
 
