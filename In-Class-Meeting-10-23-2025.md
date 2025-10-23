@@ -2,7 +2,7 @@
 
 **Date:** [10/23/2025]
 
-**Time:** [5:05 - ]
+**Time:** [5:05 - 5:08] (Technically didn't happen, just small notes today)
 
 **Location:** [In class]
 
