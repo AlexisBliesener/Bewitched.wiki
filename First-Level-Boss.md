@@ -8,7 +8,7 @@
 
 
 ## Post Boss Fight
-- After capturing the boss Ogre, the player will be prompted to knock down a nearby wall, allowing the player to enter a rage state, where they get a small amount of time in the boss enemy, with raised attack and reduced cooldown. Their health will not lower, and the goblins will run from the player, though slow enough that the play can catch them.
+- After capturing the boss Ogre, the player will be swarmed by small, weak goblins, allowing the player to enter a rage state, where they get a small amount of time in the boss enemy, with raised attack and reduced cooldown. Their health will not lower during this time. After enough enemies are defeated, or after a certain amount of time, goblins will spawn that clump by a destructible wall, that the player can break down while in the ogre state. Once this wall is broken down, the boss enemy will die, kicking the player out. This exit will not damage the player like normal.
   - Goblins will die in 1 hit from this enemy, really giving the player a power-trip for a moment.
 - **Through the wall that is crushed, the player will find a plethora of lab equipment, broken crystals, and workbenches where experiments and other devious activities have been transpiring.** 
   - **These experimentations include placing crystals inside of goblins, dissecting a witch from the coven, and perhaps a model of one of the upgrade drops to show that they have been trying to capture this power for themselves.** (Whether the upgrade is able to be picked up or not, that can be decided later.)
