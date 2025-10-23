@@ -57,7 +57,7 @@
 | Health          |66 | Durable for an early-game enemy            |
 | Damage          | 8 |                                            |
 | Armor           |   | Reduces incoming damage slightly           |
-| Attack Cooldown |   | Between spear throws                       |
+| Attack Cooldown |   | Between spear thrusts                      |
 | Range           |   | Long                     |
 | Magnetism       |   | Low                      |
 | Speed           |   | Low-medium. Moves slower when blocking                 |
