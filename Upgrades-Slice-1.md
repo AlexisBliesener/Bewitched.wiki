@@ -8,5 +8,8 @@
 | Adrenaline  | Rare  | Enemy Augment | Increase the damage buff granted from swapping to a new enemy  | Increase damage multiplier | 1 Day | Yes | 80 | 40 |
 | Get Off of Me | Rare | Universal Augment | All knockback effects are increased  | Knockback effects are continually multiplied   | 1 Day | No | 80 | 40 |
 | Smarter Control  | Rare  | Enemy Augment   | Lowers the rate at which enemies' health depletes. Can not be 0   | Health lowers even slower. Halves current tick, so more of these upgrades will not be as impactful  | 2 Hours  | Yes | 90 | 50 |
+
+## Fire/Burn damage:
+Fire/Burn damage is a status effect that is inflicted by different upgrades. This is a low duration, higher damage effect that lasts on enemies. The base length and damage is for 2 seconds and each tick of damage deals 5 flat damage.
 | Blue Flames | Uncommon  |  Universal augment | Increase the damage of all fire-based damage | Increase the damage of fire further | 2 hours | No | 60 | 30 |
 | Mental Shutdown  | Common |  Universal Augment | The duration of all stuns are increased by .5  | Stun duration additive, so same increase every increase | 2 hours | No | 60 | 30 |
