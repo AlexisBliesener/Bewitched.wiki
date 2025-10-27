@@ -33,15 +33,20 @@
   - [ ] Staircase (unique)  
 - [x] **Pillar**  
   - [x] Pillar texture (trim sheet)  
-- [ ] **Props** (all unique textures)  
-  - [ ] Torch/sconces  
+- [ ] **Props** (all unique textures)   
   - [ ] Barrels  
-  - [ ] Buckets  
+  - [x] Buckets  
   - [ ] Beds  
-  - [x] Cell bars & gate  
-  - [ ] Brick piles  
-  - [ ] Bones & skulls  
-  - [ ] Rags  
+  - [x] Cell bars (small, medium, long, bent versions) 
+  - [ ] Ripped rags  
+  - [ ] Lights/torch/sconce  
+  - [ ] Rubble (several variations)  
+  - [ ] Skulls  
+  - [ ] Bones  
+  - [ ] Pedestal  
+  - [ ] Statues  
+  - [ ] Rotting furniture (e.g., chair)  
+  - [ ] Old paintings  
 
 ## Decals
 - [ ] Stone cracks  
