@@ -51,7 +51,7 @@
 ## Decals
 - [ ] Stone cracks  
 - [ ] Pillar cracks  
-- [ ] Blood stain  
+- [x] Blood stain  
 - [ ] Grime  
 - [ ] Flat blanket  
 - [ ] Straw  
