@@ -43,5 +43,6 @@ This pillar reinforces the game's tension and identity. It pushes the player int
 - [Possessed bodies deteriorate rapidly](Health-System), with visible and mechanical feedback
 - Dark and and sickly art style
 - Bewitched's "sales pitch" 
+- Using abilities inside of enemies drains health as well
 
 ---
