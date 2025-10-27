@@ -5,13 +5,13 @@
 Please see the concept art for level 2 on the moodboard\!
 
 - [ ] Wall Roots (at least 2\) - Height of 3 Units, Length of 4 Units, Width of 2 Units (ideally the width is halfway in a wall) 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Big ground roots (at least 2\) - Height of 2, Length of 6, Width of 2 (ideally height is once again halfway in the floor)  
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Small crystal chunks (at least 3, small low poly) - Height of 1-2 Units, Length of 1-2 Units, Width of 1-2 Units (change up ratios for each one)
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Large Crystal Clusters (at least 2\) - Height of 4 Units, Length of 2 Units, Width of 2 Units 
   - [ ] Model
@@ -44,7 +44,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Pillars (variations are more ruined versions) - Height of 6 Units (Around 4 When ruined), Length of 2 Units, Width of 2 Units 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Ruin Bricks (variations in size and destruction) - General rules: Height of around 2 Units, Length of around 2 Units, and Width of around 1-1.5 Units (Everything here can be changed by up to 1 Unit for variations and should generally be smaller if more ruined) 
   - [ ] Model
@@ -53,7 +53,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Archway - Height of 6-8 Units, Length of 6 Units, Width of 2 Units  
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Ruin Archway rubble - (Just take chunks of the archway for this one)
   - [ ] Model
