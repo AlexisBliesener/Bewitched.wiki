@@ -6,5 +6,5 @@ Rooms for the vertical slice, in flow order:
 - Long hallway
 - arena
 
+<img width="100%" height="100%" alt="level 1 art designing" src="https://github.com/user-attachments/assets/363ea7ce-e63f-40ca-9a02-1f5b6af93057" />
 
-<img width="100%" height="100%" alt="level 1 art designing" src="https://github.com/user-attachments/assets/038964cf-9122-4067-9219-01d0be46a45f" />
