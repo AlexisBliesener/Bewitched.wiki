@@ -29,4 +29,4 @@
 
 ### In Game Preview
 
-Grand Finale: Enemies now explode! Possess an enemy and get it to low health, then exit the enemy to trigger an explosion to damage all surrounding enemies! Be careful you don't let the enemy get to 0 health though, or you might explode with it.
+Grand Finale: When leaving an enemy on low health, trigger a large explosion around you. Get hit out of your body, suffer the same explosion damage to yourself.
