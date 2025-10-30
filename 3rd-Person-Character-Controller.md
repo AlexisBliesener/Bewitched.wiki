@@ -25,9 +25,9 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - [Movement](Player-Movement-Design): WASD, left analog stick
 - [Look around](Player-Camera-Design): Mouse, right analog stick. See [Dynamic Camera System](https://github.com/AlexisBliesener/Bewitched/wiki/Dynamic-Camera-System) for details
 - [Primary skill](Player-Primary-Skill): Left mouse button, Left Button on controller
-- [Secondary skill](Player-Secondary-Skill): Right mouse button, Bottom Button on controller
+- [Secondary skill](Player-Secondary-Skill): Right mouse button, Right Button on controller
 - Pause screen: esc, select
-- Interact: F, controller right button
+- Interact: F, controller bottom button
 - Aim: Left Trigger, Left shift button
 - [Possess/Counter](Possession): Right trigger, R
 - Leave possession: Top button
