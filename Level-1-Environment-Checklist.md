@@ -47,8 +47,8 @@
   - [x] Statues  
   - [x] Rotting furniture (e.g., chair)  
   - [x] Old paintings  
-  - [ ] Cages  
-  - [ ] Chains 
+  - [x] Cages  
+  - [x] Chains 
 
 ## Decals
 - [ ] Stone cracks  
