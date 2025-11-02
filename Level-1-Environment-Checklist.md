@@ -36,17 +36,19 @@
 - [ ] **Props** (all unique textures)   
   - [ ] Barrels  
   - [x] Buckets  
-  - [ ] Beds  
+  - [x] Beds  
   - [x] Cell bars (small, medium, long, bent versions) 
   - [ ] Ripped rags  
   - [ ] Lights/torch/sconce  
-  - [ ] Rubble (several variations)  
-  - [ ] Skulls  
-  - [ ] Bones  
+  - [x] Rubble (several variations)  
+  - [x] Skulls  
+  - [x] Bones  
   - [ ] Pedestal  
-  - [ ] Statues  
-  - [ ] Rotting furniture (e.g., chair)  
-  - [ ] Old paintings  
+  - [x] Statues  
+  - [x] Rotting furniture (e.g., chair)  
+  - [x] Old paintings  
+  - [ ] Cages  
+  - [ ] Chains 
 
 ## Decals
 - [ ] Stone cracks  
