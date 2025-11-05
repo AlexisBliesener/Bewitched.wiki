@@ -9,7 +9,7 @@
   - [x] Beds  
   - [x] Cell bars (small, medium, long, bent versions) 
   - [x] Ripped rags  
-- [ ] **Architecture**  
+- [x] **Architecture**  
   - [x] Walls (entryway wall, regular wall – small, large, prison cell entrance wall)  
   - [x] Floors (plane? terrain tools)  
   - [x] Steps along hallway  
@@ -34,16 +34,16 @@
 - [x] **Pillar**  
   - [x] Pillar texture (trim sheet)  
 - [ ] **Props** (all unique textures)   
-  - [ ] Barrels  
+  - [x] Barrels  
   - [x] Buckets  
   - [x] Beds  
   - [x] Cell bars (small, medium, long, bent versions) 
   - [ ] Ripped rags  
-  - [ ] Lights/torch/sconce  
+  - [x] Lights/torch/sconce  
   - [x] Rubble (several variations)  
   - [x] Skulls  
   - [x] Bones  
-  - [ ] Pedestal  
+  - [x] Pedestal  
   - [x] Statues  
   - [x] Rotting furniture (e.g., chair)  
   - [x] Old paintings  
