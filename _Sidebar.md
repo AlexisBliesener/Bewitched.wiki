@@ -18,6 +18,7 @@
 - [[Log-Line]]
 - [[Enemies]]
 - [[Lore]]
+- [[Compendium]]
 
 ## UI
 - [[Systems-and-Wireframes]]
