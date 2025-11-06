@@ -1,7 +1,16 @@
 This is the overview for the compendium page, and what will be contained inside!
 
 ## Enemies
-
+- Goblins
+- Boss Ogre
+- Ogres
+- Guards
+- Dryads
 ## Upgrades
+- Soul System
+- Upgrades
+- Altar/Shop System
+- What different upgrades do
 
-## Lore
+## Lore (specifically things that will make their way to the main menu)
+- 
