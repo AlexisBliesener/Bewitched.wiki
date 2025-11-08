@@ -2,7 +2,7 @@ This is the overview for the compendium page, and what will be contained inside!
 
 ## Enemies
 - [Goblins](Goblin-Compendium)
-- Boss Ogre
+- [Boss Ogre](Boss-Ogre-Compendium)
 - Ogres
 - Guards
 - Dryads
