@@ -5,7 +5,7 @@ This is the overview for the compendium page, and what will be contained inside!
 - [Boss Ogre](Boss-Ogre-Compendium)
 - [Ogres](Ogre-Compendium)
 - [Guards](Guard-Compendium)
-- Dryads
+- [Dryads](Dryad-Compendium)
 ## Upgrades
 - [Soul System](Soul-System-Compendium)
 - [Upgrades](Upgrades-Compendium)
