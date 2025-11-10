@@ -4,7 +4,7 @@ This is the overview for the compendium page, and what will be contained inside!
 - [Goblins](Goblin-Compendium)
 - [Boss Ogre](Boss-Ogre-Compendium)
 - Ogres
-- Guards
+- [Guards](Guard-Compendium)
 - Dryads
 ## Upgrades
 - Soul System
