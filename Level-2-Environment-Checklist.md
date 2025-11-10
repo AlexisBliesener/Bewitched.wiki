@@ -26,7 +26,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Mineshaft entranceways (frame and “door”) - Height of 9 Units, Length of 6-8 Units (unsure on this one), Width of 2 Units
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Mineshaft Lantern - Height of 1.5 Units, Length of 0.5 Units, Width of 0.5 Units (same as the torch in level 1)
   - [ ] Model
@@ -41,7 +41,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Cavern Ruins Entrance (frame and “door”) - Height of 10 Units, Length of 6 Units, Width of 2 Units (I imagine this one as a little taller and possibly thinner than the mineshaft entrance) 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Ruin Pillars (variations are more ruined versions) - Height of 6 Units (Around 4 When ruined), Length of 2 Units, Width of 2 Units 
   - [x] Model
@@ -53,7 +53,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Archway - Height of 6-8 Units, Length of 6 Units, Width of 2 Units  
-  - [x] Model
+  - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Archway rubble - (Just take chunks of the archway for this one)
   - [ ] Model
