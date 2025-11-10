@@ -22,24 +22,7 @@ Please see the concept art for level 2 on the moodboard\!
 - [ ] Slate Rocks (at least 2\) - Height of 2.5 Units, Length of 3.5 Units, Width of 1.5 Units (Similar in size to the mudstone rocks, but a little more squished looking) 
   - [ ] Model
   - [ ] Texture 
-- [ ] Wooden boards (low poly) - Height of 6 Units, Length of 1-2 Units, Width of 0.5 Units (measurements done with planks standing straight up)
-  - [ ] Model
-  - [ ] Texture 
-- [ ] Mineshaft entranceways (frame and “door”) - Height of 9 Units, Length of 6-8 Units (unsure on this one), Width of 2 Units
-  - [x] Model
-  - [ ] Texture 
-- [ ] Mineshaft Lantern - Height of 1.5 Units, Length of 0.5 Units, Width of 0.5 Units (same as the torch in level 1)
-  - [ ] Model
-  - [ ] Texture 
-- [ ] Mineshaft Crates (at least 2\) Height of 2 Units, Length of 2 Units, Width of 2 Units
-  - [ ] Model
-  - [ ] Texture 
-- [ ] Minshaft Tools (pickaxe primarily, others lower priority) Pickaxe - Height of 2 Units, Length of 2 Units, Width of 0.5 Units (Presumably similar for other tools, this is taken with the tool standing on its hilt) 
-  - [ ] Model
-  - [ ] Texture 
-- [ ] Mineshaft Support Pillar - Height of 9 Units, Length of 1-2 Units (top area should be 2, rest of pillar should be 1), Width of 1.5 Units
-  - [ ] Model
-  - [ ] Texture 
+
 - [ ] Cavern Ruins Entrance (frame and “door”) - Height of 10 Units, Length of 6 Units, Width of 2 Units (I imagine this one as a little taller and possibly thinner than the mineshaft entrance) 
   - [x] Model
   - [ ] Texture 
@@ -62,5 +45,23 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Heartroot (Landmark) - (This is all very rough guesswork as Level 2 has to go through a rework before this can go in) Height of 14 Units, Length of 8 Units, Width of 8 Units 
+  - [ ] Model
+  - [ ] Texture 
+- [ ] Wooden boards (low poly) - Height of 6 Units, Length of 1-2 Units, Width of 0.5 Units (measurements done with planks standing straight up)
+  - [ ] Model
+  - [ ] Texture 
+- [ ] Mineshaft entranceways (frame and “door”) - Height of 9 Units, Length of 6-8 Units (unsure on this one), Width of 2 Units
+  - [x] Model
+  - [ ] Texture 
+- [ ] Mineshaft Lantern - Height of 1.5 Units, Length of 0.5 Units, Width of 0.5 Units (same as the torch in level 1)
+  - [ ] Model
+  - [ ] Texture 
+- [ ] Mineshaft Crates (at least 2\) Height of 2 Units, Length of 2 Units, Width of 2 Units
+  - [ ] Model
+  - [ ] Texture 
+- [ ] Minshaft Tools (pickaxe primarily, others lower priority) Pickaxe - Height of 2 Units, Length of 2 Units, Width of 0.5 Units (Presumably similar for other tools, this is taken with the tool standing on its hilt) 
+  - [ ] Model
+  - [ ] Texture 
+- [ ] Mineshaft Support Pillar - Height of 9 Units, Length of 1-2 Units (top area should be 2, rest of pillar should be 1), Width of 1.5 Units
   - [ ] Model
   - [ ] Texture 
