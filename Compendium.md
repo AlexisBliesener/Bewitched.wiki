@@ -8,7 +8,7 @@ This is the overview for the compendium page, and what will be contained inside!
 - Dryads
 ## Upgrades
 - [Soul System](Soul-System-Compendium)
-- Upgrades
+- [Upgrades](Upgrades-Compendium)
 - Altar/Shop System
 - What different upgrades do
 
