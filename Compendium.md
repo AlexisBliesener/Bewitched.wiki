@@ -14,3 +14,10 @@ This is the overview for the compendium page, and what will be contained inside!
 
 ## Lore (specifically things that will make their way to the main menu)
 - 
+
+## In game lore playing (things that will be seen while playing)
+
+### Ideas on how to approach
+- Ghost writing
+- **speech bubble**
+- 
