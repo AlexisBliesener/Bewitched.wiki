@@ -5,6 +5,7 @@
 - **Level Name**: Caverns
 - **Stage Number**: 2
 - **Estimated Time to Clear**:  
+- **Art Room Designs**: [Room Descriptions](https://drive.google.com/file/d/1md1I68ACL9yT6rPuY00bSXhDKxuWjKLt/view?usp=sharing)
 <img width="720" height="834" alt="image" src="https://github.com/user-attachments/assets/f373597f-f3b7-4488-a188-81700f5f41c7" />
 
 ### Description
