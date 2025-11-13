@@ -1,4 +1,4 @@
-_Image of soul pick-up here_
+<img width="125" height="80" alt="image" src="https://github.com/user-attachments/assets/0bd09c1c-190c-45a2-97ff-c8393ded39c8" />
 
 The coven and its witches practiced a magic that communed with ancestors and spirits of the realm of Jatte. Advice and wisdom was often sought out from those from before. Eleth, now desperate and in a corner, has found a way to harness these souls for a further gain, increasing her power. This technique is largely forbidden in the coven's practices, but due to the desperate measures, Eleth has no other choice. 
 
