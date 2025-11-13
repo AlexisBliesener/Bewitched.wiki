@@ -10,7 +10,7 @@ This is the overview for the compendium page, and what will be contained inside!
 - [Soul System](Soul-System-Compendium)
 - [Upgrades](Upgrades-Compendium)
 - [Altar/Shop System](Altar-System-Compendium)
-- What different upgrades do
+- What different upgrades do - This will go into upgrade log
 
 ## Lore (specifically things that will make their way to the main menu)
 - 
