@@ -11,3 +11,5 @@ Use what you want from this! Just to generate ideas.
 [Room System](https://github.com/AlexisBliesener/Bewitched/wiki/Room-System-Overview)
 
 [Drop System](https://github.com/AlexisBliesener/Bewitched/wiki/Drop-System)
+
+[Torch Brightness System](https://github.com/AlexisBliesener/Bewitched/wiki/Torch-Brightness-System)
