@@ -4,10 +4,10 @@
 
 Please see the concept art for level 2 on the moodboard\!
 
-- [ ] Wall Roots (at least 2\) - Height of 3 Units, Length of 4 Units, Width of 2 Units (ideally the width is halfway in a wall) 
+- [x] Wall Roots (at least 2\) - Height of 3 Units, Length of 4 Units, Width of 2 Units (ideally the width is halfway in a wall) 
   - [x] Model
   - [x] Texture 
-- [ ] Big ground roots (at least 2\) - Height of 2, Length of 6, Width of 2 (ideally height is once again halfway in the floor)  
+- [x] Big ground roots (at least 2\) - Height of 2, Length of 6, Width of 2 (ideally height is once again halfway in the floor)  
   - [x] Model
   - [x] Texture 
 - [x] Small crystal chunks (at least 3, small low poly) - Height of 1-2 Units, Length of 1-2 Units, Width of 1-2 Units (change up ratios for each one)
