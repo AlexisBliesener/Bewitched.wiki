@@ -36,7 +36,7 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Ruin Archway - Height of 6-8 Units, Length of 6 Units, Width of 2 Units  
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Ruin Archway rubble - (Just take chunks of the archway for this one)
   - [ ] Model
