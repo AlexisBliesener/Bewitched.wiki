@@ -12,5 +12,5 @@
 | Glass Cannon  | Rare | Universal Augment  | Half the Witch's total health. Increase all damage done by 100%  | Further half the player's total health and double damage | 4 hours | No | 50 | 25 |
 
 
-## Fire/Burn damage:
-Fire/Burn damage is a status effect that is inflicted by different upgrades. This is a low duration, higher damage effect that lasts on enemies. The base length and damage is for 2 seconds and each tick of damage deals 5 flat damage. Damage ticks once every second of the duration.
+~~Fire/Burn damage:
+Fire/Burn damage is a status effect that is inflicted by different upgrades. This is a low duration, higher damage effect that lasts on enemies. The base length and damage is for 2 seconds and each tick of damage deals 5 flat damage. Damage ticks once every second of the duration.~~
