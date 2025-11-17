@@ -14,7 +14,7 @@
 - [[Gameplay-References]]
 - [[Core-Mechanics-and-Systems]]
 - [[Levels]]
-- [[In-Game-Upgrades]]
+- [[In-Game-Evocations]]
 - [[Log-Line]]
 - [[Enemies]]
 - [[Lore]]
