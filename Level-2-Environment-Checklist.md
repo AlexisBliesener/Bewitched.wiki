@@ -63,5 +63,5 @@ Please see the concept art for level 2 on the moodboard\!
   - [ ] Model
   - [ ] Texture 
 - [ ] Mineshaft Support Pillar - Height of 9 Units, Length of 1-2 Units (top area should be 2, rest of pillar should be 1), Width of 1.5 Units
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
