@@ -10,55 +10,54 @@
 ### Description  
 _What is the mechanic or system?_  
 
-- In-game upgrades are collectible items that drop from defeated enemies during a run. When the player walks over an upgrade, a prompt appears showing a brief description and icon of the upgrade. The player can choose to either:
-  - Pick up the upgrade by pressing the interact button, integrating it into their build.
-  - Three options of upgrades
-  - Salvage the upgrade (if they don't want it), which returns a small portion of their decaying health as a reward for passing it up.
+- In-game evocations are collectible items that drop from defeated enemies during a run. When the player walks over an evocation, a prompt appears showing a brief description and icon of the evocation. The player can choose to either:
+  - Pick up the evocation by pressing the interact button, integrating it into their build, from a selection of 3 options
+  - Consume the evocation (if they don't want it), which returns a small portion of their decaying health as a reward for passing it up.
 
 - Souls will drop when enemies are killed. These are the currency of the game. These can be used at alters which are the shops of the game. 
 
 - An alter will be placed in a few set rooms room in each level. This is done to encourage the player to explore the whole level in order to achieve the build they want. 
 
-- In the shop you can sell a certain amount of upgrades. This is will be a low amount to ensure you can not do a whole build swap in a single shop. In the shop there will be upgrades available to buy. These will cost souls. 
+- In the shop you can sell any evocations you have collected. Evocations will be sold for half the amount they are required to buy. In the shop there will be evocations available to buy. These will cost souls. 
 
-- You upgrades will be capped to 5. This will be similar to a "charm" system. 
+- You evocations will be capped to 5. This will be similar to a "charm" system. 
 
-- Stacking of upgrades will be allowed. If you swap out an upgrade for a new one you will lose your stack.
+- Stacking of evocations will be allowed. If you swap out an evocation for a new one you will lose your stack.
 
-- The pity system will ensure that the amount of upgrades drops per run is relatively the same. 
+- The pity system will ensure that the amount of evocations dropped per run is relatively the same. 
 
-- In game upgrades will be heavily mechanics based over stat based.
+- In game evocations will be heavily mechanics based over stat based.
 
 ---
 
 ### Design Intent  
 _What purpose does it serve?_  
 
-This system introduces meaningful, moment-to-moment choices that affect the player’s build and survivability. It creates a balance between power progression and health management, encouraging strategy and adaptability. The mechanic supports replayability by introducing varied upgrade opportunities and consequences based on the player's current state and long-term goals within the run.
+This system introduces meaningful, moment-to-moment choices that affect the player’s build and survivability. It creates a balance between power progression and health management, encouraging strategy and adaptability. The mechanic supports replay ability by introducing varied upgrade opportunities and consequences based on the player's current state and long-term goals within the run.
 
 ---
 
 ### Controls & Input  
 _How does the player interact with it?_  
 
-- When an enemy dies their is a chance for them to drop an upgrade, the upgrade system will react to how many items have dropped.
-- Walk over an upgrade to trigger the pickup options.
-- If the upgrade slots of full the option to swap is given.
-- Once picked up the upgrade will begin affecting the player immediately.
-- Picked up upgrades will appear in the upgrades UI.
-- All in game upgrades are stackable
+- When an enemy dies there is a chance for them to drop an evocation, the evocation system will react to how many items have dropped.
+- Walk over an evocation to trigger the pickup options.
+- If the evocation slots are full, the option to swap is given.
+- Once picked up the evocation will begin affecting the player immediately.
+- Picked up evocations will appear in the evocation UI.
+- All in game evocations are stackable
 
 ---
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
 
-- Combat System: upgrades drop from defeated enemies.
-- [Health System](Health-System): salvaging upgrades restores health.
-- [Player stats/abilities](3rd-Person-Character-Controller): picking up upgrades adds to the player’s active abilities or stat modifiers.
-- [UI System](Systems-and-Wireframes): displays upgrade prompt, icon, and description.
+- Combat System: Evocations drop from defeated enemies.
+- [Health System](Health-System): consuming evocations restores health.
+- [Player stats/abilities](3rd-Person-Character-Controller): picking up evocations adds to the player’s active abilities or stat modifiers.
+- [UI System](Systems-and-Wireframes): displays evocations prompt, icon, and description.
 - [Level Loading System](Level-Variation-System): choices carry weight for the current run only.
-- [Shop System](Shop-System): How to pick and choose your own upgrades, with slightly less randomization during the runs
+- [Shop System](Shop-System): How to pick and choose your own evocations, with slightly less randomization during the runs
 
 ---
 
@@ -66,10 +65,10 @@ _What other mechanics or systems does this connect to?_
 _How do we know it’s working?_  
 
 - Feels smooth and responsive when engaging with the upgrade prompt.
-- Players immediately understand their options (pick up vs. salvage).
+- Players immediately understand their options (chooses evocation option vs. consume).
 - Adds strategic depth and variety to each run.
-- Upgrade choices are meaningful and support diverse builds.
-- Salvage mechanic feels like a fair trade-off, not a punishment.
+- Evocation choices are meaningful and support diverse builds.
+- Consume mechanic feels like a fair trade-off, not a punishment.
 
 ---
 
