@@ -19,6 +19,6 @@ This is the overview for the compendium page, and what will be contained inside!
 
 ### Ideas on how to approach
 - _Ghost writing_
-- **Speech Bubble** GOING WITH THIS
+- **~~Speech Bubble~~ Subtitles** GOING WITH THIS
   - Eleth will essentially be talking to herself throughout the dungeon. Try and make it seem like she is starting to go crazy/already is.
 - 
