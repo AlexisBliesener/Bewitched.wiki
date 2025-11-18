@@ -4,10 +4,18 @@ Lines here will be organized by how they appear in the game, with a summary at t
 ## Dialogue by room (in order)!
 
 
-### Pillar Procession
+### Pillar Procession/Start
+- I'm getting out. . . I'm getting out!
+- Practice aside, I'm getting out!
 ### Guard Hall
+- 
+
 ### Room between Guard Hall and Semi Collapsed Room
+
 ### Cell Array
+
 ### Art Space
+
 ### Long Hallway
+
 ### Event Room
