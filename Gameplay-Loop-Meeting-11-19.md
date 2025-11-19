@@ -19,7 +19,6 @@ These are the notes from the design team on 11/19/2025 while trying to lock down
   - when to de-possess
   - Who to target
   - Which move to use
-- 
 ## Potential Solutions:
  - Solution 1: a small amount of damage when taken inside an enemy bleeds into Eleth's health, Make the counter window wider/make the notification earlier to be more able to react to it, forcing the player to make the choice of get hit or get out.
    - Award possession meter for leaving an enemy early
