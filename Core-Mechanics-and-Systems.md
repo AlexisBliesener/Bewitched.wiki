@@ -31,3 +31,5 @@ Use this doc to:
    - Identify a target -> possess it -> use it for damage -> find opening to hop into another target to extend damage dealing -> repeat
  - Enter a room -> possess and kill enemies -> exit room -> repeat
  - Enter new level -> Find new upgrades through killing enemies -> Acquire new synergies by finding more upgrades -> Repeat
+
+## [Gameplay loop meeting 11/19](Gameplay-Loop-Meeting-11-19)
