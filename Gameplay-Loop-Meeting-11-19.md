@@ -10,7 +10,9 @@ These are the notes from the design team on 11/19/2025 while trying to lock down
   - damaging currently possessed enemy doesn't matter
   - dodging is unclear
   - Players need to respect enemies/getting hit
-- 
+- Clear Focus upgrade should be cut, flat out. It doesn't show what it's doing, if it even does have an effect, and other options are more interesting. Players are choosing it without understanding what it does, we should protect against that.
+- Double the amount of health gotten from consume
+
 ## What should be interesting?
   - Combos aren't the priority anymore
   - when/who to possess
@@ -19,22 +21,14 @@ These are the notes from the design team on 11/19/2025 while trying to lock down
   - Which move to use
 - 
 ## Potential Solutions:
-  - a small amount of damage when taken inside an enemy bleeds into Eleth's health, make the time slow a longer duration to be able to address about to get hit, forcing the player to make the choice of get hit or get out.
-  - Award possession meter for leaving an enemy early
-  - If you leave an enemy while an enemy is about to attack, it will still hit that old body
-  - Move dodge to depossess, eliminating counter possession. This is intended, and possession is now less safe.
-  - Enemies should attack more often to make them feel more dangerous.
+ - Solution 1: a small amount of damage when taken inside an enemy bleeds into Eleth's health, Make the counter window wider/make the notification earlier to be more able to react to it, forcing the player to make the choice of get hit or get out.
+   - Award possession meter for leaving an enemy early
+   - If you leave an enemy while an enemy is about to attack, it will still hit that old body
+   - Move dodge to depossess, eliminating counter possession. This is intended, and possession is now less safe.
+   - Enemies should attack more often to make them feel more dangerous.
+ - Solution 2: Enemies don't instantly die, damage is instead dealt continuously to the player when an enemy is at 0 health.
+  - If Enemy health is at 0, full damage is also done to Eleth. Overflow damage is not used.
+  - Grand finale is maybe too strong?
+    - Grand finale increases the continuous damage the player takes when at 0 enemy health
 
-## Loop
-- Room starts
-- Identify enemies/largest current threat
-- Navigate to and possess an enemy
-- kill enemies
-  - Enemy approaches: options
-    - Continue dealing damage, take the hit
-    - depossess the enemy to avoid damage
-
-
-
-- Clear room
 
