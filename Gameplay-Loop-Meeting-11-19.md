@@ -33,4 +33,19 @@ These are the notes from the design team on 11/19/2025 while trying to lock down
 <img width="764" height="734" alt="image" src="https://github.com/user-attachments/assets/dca7991d-f450-448b-9c9e-8bc14e87f486" />
 <img width="739" height="769" alt="image" src="https://github.com/user-attachments/assets/ceaf2111-ccad-4537-ba66-e6985f26a79a" />
 
+# Decisions
+1. Countering is now a dodge/de possession only
+2. We can still chain possess or regular possess
+3. Raise amount of hits needed to possess again (from like 3-5 or something)
+4. You can still counter possess an enemy about to attack you while in an enemy.
+5. Using the de possess move will shoot the player backwards, much like the dodge in Eleth move does
+
+
+## Additional changes apart from gameplay loop.
+1. when using the non-lockon attack, the player should push a little bit forward so that you can combo it easier.
+2. also on the non-lockon attack especially, rotate to the player stick direction when you start it. it feels really awkward to aim otherwise
+3. don't reopen gates to previous room when you clear it
+
+If questions, contact Strider about additional changes above.
+
 
