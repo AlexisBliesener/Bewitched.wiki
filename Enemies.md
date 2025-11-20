@@ -9,10 +9,12 @@
   - short range
 - [Ogre](Ogre) ([Event](https://github.com/AlexisBliesener/Bewitched/wiki/Event-Enemies))
   - mid range
-- [Bandit](Bandit) yellow light
-  - mid range
-- [Spider](Spider) yellow light
-  - control 
+- ~~[Bandit](Bandit) yellow light~~
+  - ~~mid range~~
+***
+
+- ~~[Spider](Spider) yellow light~~
+  - ~~control~~
 - ~~[Dryad](Dryad)~~ (Save for level 2 event?)
   - ~~long range~~
 
@@ -23,23 +25,23 @@
   - short range
 - [Dryad](Dryad) [Event](https://github.com/AlexisBliesener/Bewitched/wiki/Event-Enemies)
   - long range
-- [Spider](Spider)  yellow light
-  - control 
-- [Serpent](Serpent)
-  - mid range
+- ~~[Spider](Spider)  yellow light~~
+  - ~~control~~
+- ~~[Serpent](Serpent)~~
+  - ~~mid range~~
 
-## Level 3, Ritual Chambers:
+## ~~Level 3, Ritual Chambers:~~
 - [Guard](Guard)
   - mid range
 - [Goblin](Goblin)
   - short range
-- [Serpent](Serpent)
-  - mid range
-- [Mage](Mage) yellow light
-  - long range
-- [Slime](Slime) yellow light
-  - control
-- [Chimera](Chimera) (final boss, [Event](https://github.com/AlexisBliesener/Bewitched/wiki/Event-Enemies)) yellow light highest priority
+- ~~[Serpent](Serpent)~~
+  - ~~mid range~~
+- ~~[Mage](Mage) yellow light~~
+  - ~~long range~~
+- ~~[Slime](Slime) yellow light~~
+  - ~~control~~
+- ~~[Chimera](Chimera) (final boss, [Event](https://github.com/AlexisBliesener/Bewitched/wiki/Event-Enemies)) yellow light highest priority~~
 
 ---
 ## Enemy Design Philosophy:
