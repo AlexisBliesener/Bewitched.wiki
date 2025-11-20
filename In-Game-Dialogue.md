@@ -25,4 +25,4 @@ Lines here will be organized by how they appear in the game, with a summary at t
 - 
 
 ### Event Room
-- 
+- What is all this destruction... what came through here...
