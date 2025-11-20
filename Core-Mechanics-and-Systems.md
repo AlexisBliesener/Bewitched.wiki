@@ -15,7 +15,7 @@ Use this doc to:
 
 [Template](Core-Mechanic-Template)
 
-- [In Game Upgrades](In-Game-Upgrades)
+- [In Game Evocations](In-Game-Evocations)
 - [Health System](Health-System)
 - [Possession](Possession)
 - [Rare Build Changing Upgrades](Rare-Build-Changing-Upgrades)
