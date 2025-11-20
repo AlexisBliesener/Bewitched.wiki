@@ -7,15 +7,22 @@ Lines here will be organized by how they appear in the game, with a summary at t
 ### Pillar Procession/Start
 - I'm getting out. . . I'm getting out!
 - Practice aside, I'm getting out!
+
 ### Guard Hall
-- 
+- This goes against everything they taught me... but I have to.
 
 ### Room between Guard Hall and Semi Collapsed Room
+- The voices... Why can't I hear the voices?
+- They've abandoned me...
 
 ### Cell Array
+- This is where the coven was first brought when we arrived. How long ago was that?
 
 ### Art Space
+- An alter. Maybe I can reach the spirits here. Please...
 
 ### Long Hallway
+- 
 
 ### Event Room
+- 
