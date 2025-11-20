@@ -22,7 +22,7 @@ Lines here will be organized by how they appear in the game, with a summary at t
 - An alter. Maybe I can reach the spirits here. Please...
 
 ### Long Hallway
-- 
+- Curse the kingdom. . . Curse the Violet, who put me here... Curse them all!
 
 ### Event Room
 - What is all this destruction... what came through here...
