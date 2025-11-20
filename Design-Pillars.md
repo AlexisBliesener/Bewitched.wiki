@@ -14,7 +14,7 @@ Replayability keeps the game fresh and valuable beyond the first run. In the cas
 
 **How we apply it:**  
 - [Variations in level design](Level-Variation-System). Core level design with slight variations to keep things fresh. 
-- Multiple character builds in the form of 2-3 [rare upgrades](Rare-Build-Changing-Evocations) that change the players abilities drastically.
+- Multiple character builds in the form of 2-3 [rare evocations](Rare-Build-Changing-Evocations) that change the players abilities drastically.
 
 ---
 
