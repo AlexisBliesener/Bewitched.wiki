@@ -30,4 +30,7 @@ These are the notes from the design team on 11/19/2025 while trying to lock down
   - Grand finale is maybe too strong?
     - Grand finale increases the continuous damage the player takes when at 0 enemy health
 
+<img width="764" height="734" alt="image" src="https://github.com/user-attachments/assets/dca7991d-f450-448b-9c9e-8bc14e87f486" />
+<img width="739" height="769" alt="image" src="https://github.com/user-attachments/assets/ceaf2111-ccad-4537-ba66-e6985f26a79a" />
+
 
