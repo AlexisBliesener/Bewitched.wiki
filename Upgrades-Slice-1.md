@@ -5,7 +5,7 @@
 | Shielding Spirits  | Rare   | Witch Augment    | When possessing an enemy, grant a temporary shield. Lasts for 5 seconds. (Baseline shield starts at half of a goblin's health    | The shield lasts longer and grows larger  | 2 Days  | Yes | 50 | 25 |
 | Vampirism   | Rare   | Enemy Augment  | Damaging an enemy while possessing an enemy will regain a small amount of Hag health, scaling with damage done | Increase percentage healed from damage    | 3 Days | Yes | 50 | 25 |
 | Adrenaline  | Rare  | Enemy Augment | Increase the damage buff granted from swapping to a new enemy  | Increase damage multiplier | 1 Day | Yes | 40 | 20 |
-| Get Off of Me | Rare | Universal Augment | All knockback effects are increased  | Knockback effects are continually multiplied   | 1 Day | No | 40 | 20 |
+| Get Off of Me | Rare | Universal Augment | All knockback effects are increased  | Knockback effects are continually multiplied   | 1 Day | Yes | 40 | 20 |
 | Smarter Control  | Rare  | Enemy Augment   | Lowers the rate at which enemies' health depletes. Can not be 0   | Health lowers even slower. Halves current tick, so more of these upgrades will not be as impactful  | 2 Hours  | Yes | 45 | 25 |
 | Enhanced Magic  | Common  | Witch Augment  | Increase the range of the Witch's possession range by 15%  | Continue to increase by same percentage | 1 Hour  | No | 30 | 15 |
 | Off Guard | Rare  | Enemy Augment  | Increase the damage and stun effect when hitting an enemy that is winding up for an attack  | Further increase the damage and stun effect | 1 Hour | No | 45 | 25 |
