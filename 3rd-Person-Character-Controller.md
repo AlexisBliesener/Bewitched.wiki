@@ -29,8 +29,10 @@ This system provides a solid, responsive foundation for gameplay that feels flui
 - Pause screen: esc, select
 - Interact: F, controller bottom button
 - Aim: Left Trigger, Left shift button
-- [Possess/Counter](Possession): Right trigger, R
-- Leave possession: Top button
+- [Possess](Possession): Right trigger, R
+- Leave possession/Dodge: Top button
+  - If the player uses this option while possessing an enemy, they end possession and dodge in a direction chosen by the player
+  - If an enemy is attacking, the player can use this ability to dodge attacks. If the player, in their base form, attempts to use this when an enemy is not attacking, the move cannot be used again for 0.3 seconds (designer tunable). If the player presses the input during this lockout window, the timer restarts. This lockout does not apply if the player successfully dodges an attack.
 
 ---
 
