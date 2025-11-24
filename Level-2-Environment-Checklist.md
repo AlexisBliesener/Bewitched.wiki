@@ -16,21 +16,21 @@ Please see the concept art for level 2 on the moodboard\!
 - [x] Large Crystal Clusters (at least 2\) - Height of 4 Units, Length of 2 Units, Width of 2 Units 
   - [x] Model
   - [x] Texture 
-- [ ] Mudstone Rocks (at least 2\) - Height of 3 units, Length of 3 Units, Width of 2 Units (I imagine one being a big rock and the other being a pile of smaller rocks)  
-  - [x] Model
-  - [ ] Texture 
-- [ ] Slate Rocks (at least 2\) - Height of 2.5 Units, Length of 3.5 Units, Width of 1.5 Units (Similar in size to the mudstone rocks, but a little more squished looking) 
-  - [ ] Model
-  - [ ] Texture 
-
-- [ ] Cavern Ruins Entrance (frame and “door”) - Height of 10 Units, Length of 6 Units, Width of 2 Units (I imagine this one as a little taller and possibly thinner than the mineshaft entrance) 
+- [x] Mudstone Rocks (at least 2\) - Height of 3 units, Length of 3 Units, Width of 2 Units (I imagine one being a big rock and the other being a pile of smaller rocks)  
   - [x] Model
   - [x] Texture 
-- [ ] Ruin Pillars (variations are more ruined versions) - Height of 6 Units (Around 4 When ruined), Length of 2 Units, Width of 2 Units 
+- [x] Slate Rocks (at least 2\) - Height of 2.5 Units, Length of 3.5 Units, Width of 1.5 Units (Similar in size to the mudstone rocks, but a little more squished looking) 
+  - [x] Model
+  - [x] Texture 
+
+- [x] Cavern Ruins Entrance (frame and “door”) - Height of 10 Units, Length of 6 Units, Width of 2 Units (I imagine this one as a little taller and possibly thinner than the mineshaft entrance) 
+  - [x] Model
+  - [x] Texture 
+- [x] Ruin Pillars (variations are more ruined versions) - Height of 6 Units (Around 4 When ruined), Length of 2 Units, Width of 2 Units 
   - [x] Model
   - [x] Texture 
 - [ ] Ruin Bricks (variations in size and destruction) - General rules: Height of around 2 Units, Length of around 2 Units, and Width of around 1-1.5 Units (Everything here can be changed by up to 1 Unit for variations and should generally be smaller if more ruined) 
-  - [ ] Model
+  - [x] Model
   - [ ] Texture 
 - [ ] Rubble (at least 2\) - Height of 4-6 Units, Length of 5 Units, Width of 6.5 Units (Smaller overall area than the Prison but with bigger chunks in them is what I envision) 
   - [ ] Model
