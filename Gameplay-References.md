@@ -39,7 +39,7 @@ All of the games in the Batman: Arkham series feature a fast and fluid combat sy
 ## *Risk of Rain 2*
 
 **Mechanic(s) or Feature(s) Referenced:**  
-- [Upgrade system](In-Game-Upgrades)
+- [Evocation system](In-Game-Evocations)
 - [Random level selection (variations of level)](Level-Variation-System)
 - [Character controller](3rd-Person-Character-Controller)
 
