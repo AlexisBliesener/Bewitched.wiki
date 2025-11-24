@@ -6,7 +6,7 @@ Lines here will be organized by how they appear in the game, with a summary at t
 
 ### Pillar Procession/Start
 - I'm getting out. . . I'm getting out!
-- Practice aside, I'm getting out!
+- Traditions be damned, I'm getting out of here!
 
 ### Guard Hall
 - This goes against everything they taught me... but I have to.
