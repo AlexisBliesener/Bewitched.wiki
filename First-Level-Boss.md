@@ -1,3 +1,6 @@
+## Boss Name:
+### Something Bone-snapper
+
 ## Leading up to Boss fight:
 - The Ogre in the first boss fight arena has been described as the ring-leader of a gladiator pit, allowed to have more control than others in this area, having a small sense of ownership over some of the other enemies and monsters. 
   - To show this, he would have a different colored crystal placed in his chest/person, such as orange rather than the regular purple that others have.
