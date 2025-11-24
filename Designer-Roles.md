@@ -1,10 +1,11 @@
-## Tristan: Upgrades Designer
+## Tristan: Upgrades Designer / Technical Writer / Narrative Designer
 - Upgrade system overall (initial design)
   - drops
   - shops
   - soul 
 - Every smaller upgrade as a system itself
 - Technical Writing and documentation
+- Narrative writing and implementation
 
 ## June: Level Designer -> System Designer
 - levels -> Now taken over by Art
