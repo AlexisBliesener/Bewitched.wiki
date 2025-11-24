@@ -5,8 +5,7 @@
 - **Level Name**: Caverns
 - **Stage Number**: 2
 - **Estimated Time to Clear**:  
-- **Art Room Designs**: [Room Descriptions](https://drive.google.com/file/d/1md1I68ACL9yT6rPuY00bSXhDKxuWjKLt/view?usp=sharing)
-<img width="720" height="834" alt="image" src="https://github.com/user-attachments/assets/f373597f-f3b7-4488-a188-81700f5f41c7" />
+<img width="1560" height="1894" alt="image" src="https://github.com/user-attachments/assets/1ca36c27-7ddb-4fe9-805d-53cea0cf5ada" />
 
 ### Description
 The second level, located higher than the prisons. An expanse of winding mine tunnels and caves, dug out by interred prisoners, that seep into wild, sometimes overgrown natural caves. Entrances nearest to the main prison maintain semblance of its architecture, but the farther out, the more the regular caves peak through, with vines and roots weaving through into underground lakes. In the caverns, there are few hints of man presence. A camp fire or two shows potential previous inhabitance, but it's sparse. Roots and other natural occurrences, such as small pools of water, and a single large root network show that this is the area underneath many trees and other natural formations. The player should feel more at ease here, though it is still dark, making it hard to see when not around a light source. Glowing berries or underground water light the area.
