@@ -13,3 +13,5 @@ Use what you want from this! Just to generate ideas.
 [Drop System](https://github.com/AlexisBliesener/Bewitched/wiki/Drop-System)
 
 [Torch Brightness System](https://github.com/AlexisBliesener/Bewitched/wiki/Torch-Brightness-System)
+
+[Narrative State Popup System](https://github.com/AlexisBliesener/Bewitched/wiki/Narrative-State-Popup-System)
