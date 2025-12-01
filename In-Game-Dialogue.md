@@ -26,3 +26,10 @@ Lines here will be organized by how they appear in the game, with a summary at t
 
 ### Event Room
 - What is all this destruction... what came through here...
+
+## Event trigger dialogue
+- Eleth Starts taking damage while in an enemy
+  - "I've used up this thing's life force. . ."
+  - "It's starting to take a toll on me!"
+- Possessing the event enemy becomes available
+  - "He seems weak now. Maybe I can take control of him now!"
