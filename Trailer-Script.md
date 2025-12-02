@@ -20,4 +20,4 @@ End on a fade out of our player running towards the boss enemy.
 
 ## Speaking lines for over gameplay
 
-"Bewitched is a single-player game
+"Bewitched is a single-player game where you play as a crippled and deranged witch, forced to use your soul sorcery powers to take control of enemies around you and use their own skills against them. This fast-paced RPG won't pull it's punches as you fight to gather new abilities and escape whatever hell you've now found yourself in."
