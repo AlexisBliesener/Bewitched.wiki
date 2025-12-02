@@ -1,7 +1,7 @@
 | Name of Upgrade | Rarity | Type of Upgrade | Description | How Stacking Works | Scope | Complete | Buy Price | Sell Price |
 |:----------------|:-------|:----------------|:------------|:-------------------|:------|:---------|:----------|:-----------|
 |  ~~Clear Focus~~  |  Common  |  Witch Augment |  Decreases the time taken to focus the possession cone to a specific enemy to possess | further speeds up the shrinkage of the cone | 1 hour  | Yes | 25 | 10 |
-| Backup plan  | Common  |  Witch Augment | Decrease the time it takes for the possession ability to recharge when knocked out of an enemy | Multiplier, so exponential decay effect  | 1 hour  | Yes | 30 | 15 |
+| Backup plan  | Uncommon  |  Witch Augment | Decrease the time it takes for the possession ability to recharge when knocked out of an enemy | Multiplier, so exponential decay effect  | 1 hour  | Yes | 40 | 20 |
 | Shielding Spirits  | Uncommon   | Witch Augment    | When possessing an enemy, grant a temporary shield. Lasts for 5 seconds. (Baseline shield starts at half of a goblin's health    | The shield lasts longer and grows larger  | 2 Days  | Yes | 40 | 20 |
 | Vampirism   | Rare   | Enemy Augment  | Damaging an enemy while possessing an enemy will regain a small amount of Hag health, scaling with damage done | Increase percentage healed from damage    | 3 Days | Yes | 55 | 30 |
 | Adrenaline  | Common  | Enemy Augment | Increase the damage buff granted from swapping to a new enemy  | Increase damage multiplier | 1 Day | Yes | 30 | 15 |
