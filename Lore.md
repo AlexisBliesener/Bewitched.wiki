@@ -13,4 +13,4 @@ The mineshafts are tunnels and chambers dug by prisoners by order of the Violet,
 
 ## [First Level Boss](First-Level-Boss)
 ## [Second Level Boss](Second-Level-Boss)
-## [Trailer Script](Trailer-Script_
+## [Trailer Script](Trailer-Script)
