@@ -35,6 +35,9 @@ Lines here will be organized by how they appear in the game, with a summary at t
   - "He seems weak now. Maybe I can take control of him now!"
 
 ## Narrative State Popups
+### Player Possession Draining Texts
+- "This body is out of power. I'm being drained.
+I need to get out of this body."
 
 ### Ogre Possession Available Texts
 - "He's weak! I have to take control of him now!"
