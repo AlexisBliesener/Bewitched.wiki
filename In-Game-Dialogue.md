@@ -33,3 +33,17 @@ Lines here will be organized by how they appear in the game, with a summary at t
   - "It's starting to take a toll on me!"
 - Possessing the event enemy becomes available
   - "He seems weak now. Maybe I can take control of him now!"
+
+## Narrative State Popups
+
+### Ogre Possession Available Texts
+- "He's weak! I have to take control of him now!"
+
+### Room Doors Opened Texts
+- "A way out opened. Forward..."
+- "A new pathway is available now"
+- "One more down. How many more?"
+- "Got to find that door that just opened."
+
+### Break Wall Activated Texts
+- "That arch looks weak. I can smash my way out through there"
