@@ -28,9 +28,9 @@ _How does the player interact with it?_
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
-- [In Game Evocations](In-Game-Evocations): Picked up upgrades will appear on screen to show the player what they have. Bought upgrades will go into their hud/inventory, and sold upgrades will disappear.
-- [HUD UI](HUD-UI-System): Changes to upgrades will be reflected in the upgrades HUD. If player salvages, changes to health bar will be reflected. Upgrades will stack (and not count to the 5 upgrade limit) if they are the exact same upgrade.
-- [Shop UI](Shop-UI-Wireframe): Upgrades picked up in the pick-up screen is reflected in the sell options in the shop.
+- [In Game Evocations](In-Game-Evocations): Picked up evocations will appear on screen to show the player what they have. Bought evocations will go into their hud/inventory, and sold evocations will disappear.
+- [HUD UI](HUD-UI-System): Changes to evocations will be reflected in the evocations HUD. If player salvages, changes to health bar will be reflected. Evocations will stack (and not count to the 5 evocation limit) if they are the exact same evocation.
+- [Shop UI](Shop-UI-Wireframe): Evocations picked up in the pick-up screen is reflected in the sell options in the shop.
 
 ---
 
