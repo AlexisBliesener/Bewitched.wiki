@@ -24,7 +24,7 @@ _How does the player interact with it?_
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
-- [In Game Upgrades](In-Game-Upgrades): Affects the upgrade log.
+- [In Game Evocations](In-Game-Evocations): Affects the upgrade log.
 
 ---
 
