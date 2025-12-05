@@ -26,7 +26,7 @@ _How does the player interact with it?_
 
 ### System Interaction  
 _What other mechanics or systems does this connect to?_  
-- [In Game Upgrades](In-Game-Upgrades): Picked up upgrades will appear in the upgrades UI.
+- [In Game Evocations](In-Game-Evocations): Picked up evocations will appear in the upgrades UI.
 - [Health System](Health-System): Show health bar for player.
 - [Possession](Possession): Show health bar for possessed enemy, UI icon with cooldown for possession.
 - [Room System](Room-System): Show if room is locked via UI.
