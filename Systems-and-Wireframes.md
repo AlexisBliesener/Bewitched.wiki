@@ -5,6 +5,7 @@ Systems (Wireframes linked in each page)
 - [Menus UI System](Menus-UI-System)
 - [Shop UI System](Shop-UI-Wireframe)
 - [Upgrades Pick-Up System](Upgrade-Pick‐Up-Wireframe)
+- [Controller Layout](Controller-Layout)
 
 ---
 Art Asset Figmas
